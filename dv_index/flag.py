@@ -8,9 +8,11 @@ Rules (see CODEBOOK.md, "How terms are weighted", for where the weights come fro
               relationship + abuse pattern), or two or more supporting terms
     INDIRECT  not DIRECT, and either an `area_strong` term matches, or at least
               one `area` term matches AND the summed weight of anchors (`anchor`
-              terms plus any `direct` terms) is >= --anchor-threshold (default 2)
+              terms plus any `direct` terms) is >= --anchor-threshold (default 2).
+              `area_tag` terms don't count as the area term here.
     NONE      otherwise
-Impact areas are every area whose terms matched. Population tags are reported
+Impact areas are every area whose terms matched. `area_tag` terms name an
+area for the tags but don't count toward INDIRECT. Population tags are reported
 but do not change the label. Phrases of kind `exclude` are deleted from the
 text before matching.
 
@@ -32,7 +34,7 @@ import pandas as pd
 
 HERE = Path(__file__).parent
 DEFAULT_LEXICON = HERE / "lexicon.csv"
-KINDS = {"direct", "anchor", "area", "area_strong", "population", "exclude"}
+KINDS = {"direct", "anchor", "area", "area_strong", "area_tag", "population", "exclude"}
 
 
 @dataclass
@@ -95,7 +97,7 @@ def classify(text, lexicon, direct_threshold=3.0, anchor_threshold=2.0):
         label = "none"
 
     areas = sorted({t.area for t in hits
-                    if t.area and t.kind in ("direct", "area", "area_strong")})
+                    if t.area and t.kind in ("direct", "area", "area_strong", "area_tag")})
     populations = sorted({t.area for t in hits if t.kind == "population"})
     score = sum(t.weight for t in hits if t.kind != "population")
     return {

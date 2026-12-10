@@ -544,7 +544,7 @@ function federal() {
 }
 
 /* ---------- Codebook ---------- */
-const KIND_NAMES = { direct: "Direct", anchor: "Victim or safety", area: "Impact area", area_strong: "Impact area (strong)", population: "Who it reaches", exclude: "Excluded phrase" };
+const KIND_NAMES = { direct: "Direct", anchor: "Victim or safety", area: "Impact area", area_strong: "Impact area (strong)", area_tag: "Impact area (tag only)", population: "Who it reaches", exclude: "Excluded phrase" };
 function terms() {
   const q = ($("term-q").value || "").toLowerCase();
   const rows = (DATA.lexicon || []).filter(t => !q || `${t.term} ${t.kind} ${KIND_NAMES[t.kind]} ${t.area} ${ID_NAME[t.area] || ""} ${AREA_NAMES[t.area] || ""} ${t.note}`.toLowerCase().includes(q));

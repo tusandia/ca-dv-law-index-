@@ -43,6 +43,22 @@ Three cautions, which belong in the write-up:
 
 Effect on 2025–26 (summaries only): direct stays 59 (54 by core name, 5 by statutory term); indirect goes from 73 to 46, mostly bills whose only signal was "victim."
 
+### Revisions from hand-coding
+
+Changes made after comparing the tool with the hand-coded sample. Each one
+follows a pattern in the coder's labels and notes, not a single bill. Rows used
+to make a change can't also test it, so scores on those rows are optimistic;
+rows coded afterward are the held-out check.
+
+| Date | Based on | Change | Effect on the coded rows |
+|---|---|---|---|
+| 2026-12-10 | rows 1–65 | "human trafficking" no longer counts as victim/safety language (weight 0): trafficking alone isn't DV in the coding (AB 1918, AB 704, AB 2384). | 3 false alarms removed; 1 bill coded `direct` (AB 2451) lost |
+| 2026-12-10 | rows 1–65 | "bail", "sentenc*", "probation", "diversion" tag the Courts area but no longer count toward `indirect` (new kind `area_tag`): criminal procedure plus "victim" isn't a survivor law in the coding (AB 2727). | precision up, no relevant bill lost |
+| 2026-12-10 | rows 1–65 | "workplace" tags Employment but no longer counts toward `indirect`: workplace-violence restraining orders aren't DV (AB 394, AB 1961). | 2 false alarms removed |
+
+Rows 1–65 after these changes: relevant precision 0.67 → 0.83, recall 0.94 → 0.88;
+direct unchanged at 0.85 / 0.79. Across all 4,262 bills, see the "Latest changes" log on the website.
+
 ## 2. `areas` (any that apply, separated by `;`)
 
 Code every area the law *changes* for survivors. Use these exact codes so they

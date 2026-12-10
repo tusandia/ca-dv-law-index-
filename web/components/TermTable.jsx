@@ -4,7 +4,7 @@ import { useState } from "react";
 import { AREA_NAMES, ID_NAME } from "@/lib/labels";
 
 const KIND_NAMES = {
-  direct: "Direct", anchor: "Victim or safety", area: "Impact area", area_strong: "Impact area (strong)",
+  direct: "Direct", anchor: "Victim or safety", area: "Impact area", area_strong: "Impact area (strong)", area_tag: "Impact area (tag only)",
   population: "Who it reaches",
 };
 

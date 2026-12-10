@@ -63,7 +63,7 @@ victim*,anchor,,1,the core signal for indirect laws,4,56.35,38.51,0.0275,in 4/4 
 survivor*,anchor,,1,see excludes for pension 'survivor benefits',3,48.4,33.17,0.0080,victim/safety language in 3/4 sources
 abuse*,anchor,,1,see excludes for substance abuse etc.,4,191.41,54.42,0.0282,in 4/4 sources but 2.8% of bills: too common for extra weight
 sexual assault,anchor,,1,,3,8.64,11.44,0.0054,victim/safety language in 3/4 sources
-human trafficking,anchor,,1,,1,1.49,0.27,0.0110,victim/safety language in 1/4 sources
+human trafficking,anchor,,0,"hand coding: trafficking alone is not DV (coder notes, AB 1918, AB 704, AB 2384)",1,1.49,0.27,0.0110,victim/safety language in 1/4 sources
 harassment,anchor,,1,,0,0.0,-0.62,0.0070,victim/safety language in 0/4 sources
 perpetrator*,anchor,,1,,3,11.06,17.0,0.0012,victim/safety language in 3/4 sources
 fleeing,anchor,,1,,0,0.0,-0.13,0.0007,victim/safety language in 0/4 sources
@@ -173,10 +173,10 @@ legal services,area,courts,1,,1,0.16,0.52,0.0054,
 self-help,area,courts,1,,0,0.0,-0.11,0.0002,
 remote appearance*,area,courts,1,,0,0.0,-0.21,0.0009,
 pretrial release,area,courts,1,,0,0.0,-0.08,0.0002,
-bail,area,courts,1,,1,1.77,0.12,0.0031,
-sentenc*,area,courts,1,,1,1.77,-0.55,0.0183,
-probation,area,courts,1,,1,3.54,-0.3,0.0192,
-diversion,area,courts,1,,0,0.0,-0.92,0.0129,
+bail,area_tag,courts,1,"hand coding: criminal procedure + ""victim"" is not a survivor law (AB 2727)",1,1.77,0.12,0.0031,
+sentenc*,area_tag,courts,1,"hand coding: criminal procedure + ""victim"" is not a survivor law (AB 2727)",1,1.77,-0.55,0.0183,
+probation,area_tag,courts,1,"hand coding: criminal procedure + ""victim"" is not a survivor law (AB 2727)",1,3.54,-0.3,0.0192,
+diversion,area_tag,courts,1,"hand coding: criminal procedure + ""victim"" is not a survivor law (AB 2727)",0,0.0,-0.92,0.0129,
 hearsay,area,courts,1,,0,0.0,-0.08,0.0002,
 testimony,area,courts,1,,1,3.54,2.45,0.0059,
 safe at home,area_strong,privacy,1,address confidentiality program,0,0.0,0.05,0.0000,
@@ -194,7 +194,7 @@ electronic surveillance,area,privacy,1,,0,0.0,-0.15,0.0007,
 spyware,area,privacy,1,,0,0.0,0.05,0.0000,
 data broker*,area,privacy,1,,0,0.0,-0.44,0.0009,
 doxing,area,privacy,1,,0,0.0,0.05,0.0000,
-workplace,area,employment,1,,0,0.0,-0.62,0.0068,
+workplace,area_tag,employment,1,"hand coding: workplace-violence orders are not DV (AB 394, AB 1961)",0,0.0,-0.62,0.0068,
 leave of absence,area,employment,1,,0,0.0,-0.59,0.0028,
 employment discrimination,area,employment,1,,0,0.0,-0.08,0.0002,
 unpaid leave,area,employment,1,,0,0.0,-0.11,0.0002,
