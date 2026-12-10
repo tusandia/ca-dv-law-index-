@@ -1,11 +1,54 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
+import { REPO, checkToken, getToken, latestReviews, saveReview, setToken } from "@/lib/reviews";
 import { AREA_NAMES, ICONS, IDS, ID_NAME, fmtDate } from "@/lib/labels";
 
 const STAGES = ["Introduced", "Amended", "Enrolled", "Chaptered"];
 const stageOf = (v) => (v === "Chaptered" ? 4 : v === "Enrolled" ? 3 : v.startsWith("Amended") ? 2 : 1);
 const hasIds = (b, ids) => [...ids].every((i) => b.p.includes(i));
+
+function ReviewerBar({ token, login, onSignIn, onSignOut, status }) {
+  const [open, setOpen] = useState(false);
+  const [val, setVal] = useState("");
+  const [err, setErr] = useState("");
+  const [busy, setBusy] = useState(false);
+  if (token) {
+    return (
+      <div className="reviewer-bar on">
+        <span><b>Review mode</b>{login ? ` · signed in as ${login}` : ""}. Each bill has a Review button; saved reviews update the site in about two minutes.</span>
+        {status && <span className="review-status" role="status">{status}</span>}
+        <button type="button" className="btn-plain" onClick={onSignOut}>Sign out</button>
+      </div>
+    );
+  }
+  if (!open) {
+    return <div className="reviewer-bar"><button type="button" className="btn-plain" onClick={() => setOpen(true)}>Reviewer sign-in</button></div>;
+  }
+  const submit = async (e) => {
+    e.preventDefault(); setBusy(true); setErr("");
+    try { await onSignIn(val.trim()); setVal(""); setOpen(false); } catch (x) { setErr(x.message); }
+    setBusy(false);
+  };
+  return (
+    <form className="reviewer-bar signin" onSubmit={submit}>
+      <p><b>Reviewer sign-in.</b> Reviews are saved to the repository {REPO}, so you need a GitHub token that can edit it:</p>
+      <ol>
+        <li>Open <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">GitHub → new fine-grained token</a>.</li>
+        <li>Repository access: <b>Only select repositories</b> → {REPO.split("/")[1]}.</li>
+        <li>Permissions → Repository → <b>Contents: Read and write</b>. Nothing else.</li>
+        <li>Generate, copy, and paste it here. It stays in this browser only.</li>
+      </ol>
+      <label htmlFor="rv-token" className="visually-hidden">GitHub token</label>
+      <div className="signin-row">
+        <input id="rv-token" type="password" autoComplete="off" placeholder="github_pat_…" value={val} onChange={(e) => setVal(e.target.value)} />
+        <button type="submit" className="btn-primary" disabled={busy || !val.trim()}>{busy ? "Checking…" : "Sign in"}</button>
+        <button type="button" className="btn-plain" onClick={() => setOpen(false)}>Cancel</button>
+      </div>
+      {err && <p className="review-err" role="alert">{err}</p>}
+    </form>
+  );
+}
 
 function IdentityPicker({ bills, ids, toggle, related }) {
   const sel = IDS.filter((i) => ids.has(i.id));
@@ -143,16 +186,66 @@ function WhyForIdentity({ b, ids }) {
   );
 }
 
-function Bill({ b, ids }) {
+function ReviewForm({ b, onSave, onCancel }) {
+  const [to, setTo] = useState(b.l === "none" ? "none" : b.l === "direct" ? "indirect" : "none");
+  const [why, setWhy] = useState("");
+  const [busy, setBusy] = useState(false);
+  const [err, setErr] = useState("");
+  const submit = async (e) => {
+    e.preventDefault();
+    if (!why.trim()) { setErr("Add a short reason: it's what the site learns from."); return; }
+    setBusy(true); setErr("");
+    try { await onSave(b, to, why.trim()); } catch (x) { setErr(`Not saved: ${x.message}`); setBusy(false); }
+  };
+  return (
+    <form className="review-form" onSubmit={submit}>
+      <fieldset>
+        <legend>Your label for {b.m}</legend>
+        {["direct", "indirect", "none"].map((v) => (
+          <label key={v} className="review-opt">
+            <input type="radio" name={`rv-${b.id}`} value={v} checked={to === v} onChange={() => setTo(v)} />
+            <span className={`pill ${v}`}>{v}</span>
+            {v === (b.tool || b.l) && <span className="review-hint">tool&apos;s label</span>}
+          </label>
+        ))}
+      </fieldset>
+      <label className="review-why">
+        <span>Why?</span>
+        <textarea rows={3} value={why} onChange={(e) => setWhy(e.target.value)} id={`rv-why-${b.id}`}
+          placeholder="e.g. Workplace-violence order, not a domestic relationship." />
+      </label>
+      {err && <p className="review-err" role="alert">{err}</p>}
+      <div className="review-actions">
+        <button type="submit" className="btn-primary" disabled={busy}>{busy ? "Saving…" : "Save review"}</button>
+        <button type="button" className="btn-plain" onClick={onCancel} disabled={busy}>Cancel</button>
+      </div>
+    </form>
+  );
+}
+
+function Bill({ b, ids, reviewer, onSave }) {
   const st = stageOf(b.v);
   const law = b.v === "Chaptered";
+  const [open, setOpen] = useState(false);
   return (
-    <article className="bill">
+    <article className={`bill ${b.rv && b.l === "none" ? "excluded" : ""}`}>
       <div className="bill-top">
         <span className="measure"><a href={b.u} target="_blank" rel="noopener">{b.m}</a></span>
         <span className={`pill ${b.l}`}>{b.l}</span>
+        {b.rv && <span className="reviewed-tag" title={`Tool's label: ${b.tool}`}>reviewed</span>}
         <span className="subject">{b.s || b.t}</span>
+        {reviewer && !open && (
+          <button type="button" className="btn-review" onClick={() => setOpen(true)}>{b.rv ? "Change review" : "Review"}</button>
+        )}
       </div>
+      {b.rv && (
+        <p className="review-note">
+          <b>Reviewed {fmtDate(b.rv.date)}:</b> {b.rv.to === b.rv.from ? `confirmed ${b.rv.to}` : `${b.rv.from} → ${b.rv.to}`}.{" "}
+          {b.rv.why && <>“{b.rv.why}”</>}
+          {b.tool !== b.l && <span className="review-hint"> The tool says {b.tool}.</span>}
+        </p>
+      )}
+      {open && <ReviewForm b={b} onCancel={() => setOpen(false)} onSave={async (...a) => { await onSave(...a); setOpen(false); }} />}
       <div className="bill-meta">
         <span className={`stage ${law ? "law" : ""}`} title={STAGES.slice(0, st).join(" → ")}>
           <span className="stage-track">{STAGES.map((_, i) => <i key={i} className={i < st ? "on" : ""} />)}</span>
@@ -181,7 +274,34 @@ function Bill({ b, ids }) {
   );
 }
 
-export default function CaliforniaExplorer({ bills, related }) {
+export default function CaliforniaExplorer({ bills: toolBills, related, reviews = [] }) {
+  const [saved, setSaved] = useState(reviews);
+  const [token, setTok] = useState("");
+  const [login, setLogin] = useState("");
+  const [rvStatus, setRvStatus] = useState("");
+  const [showExcluded, setShowExcluded] = useState(false);
+  useEffect(() => {
+    const t = getToken();
+    if (!t) return;
+    setTok(t);
+    checkToken(t).then(setLogin).catch(() => { setToken(""); setTok(""); });
+  }, []);
+  const signIn = async (t) => { const who = await checkToken(t); setToken(t); setTok(t); setLogin(who); };
+  const signOut = () => { setToken(""); setTok(""); setLogin(""); };
+  const onSave = async (b, to, why) => {
+    const review = { id: b.id, m: b.m, from: b.tool || b.l, to, why, by: login, date: new Date().toISOString().slice(0, 10),
+                     terms: b.k };
+    const list = await saveReview(token, review);
+    setSaved(list);
+    setRvStatus(`Saved ${b.m} as ${to}. The public site updates in about two minutes.`);
+  };
+  const latest = useMemo(() => latestReviews(saved), [saved]);
+  const all = useMemo(() => toolBills.map((b) => {
+    const r = latest[b.id];
+    return r ? { ...b, l: r.to, tool: b.l, rv: r } : { ...b, tool: b.l };
+  }), [toolBills, latest]);
+  const excluded = all.filter((b) => b.l === "none");
+  const bills = showExcluded ? all : all.filter((b) => b.l !== "none");
   const [q, setQ] = useState("");
   const [label, setLabel] = useState("all");
   const [status, setStatus] = useState("all");
@@ -222,6 +342,7 @@ export default function CaliforniaExplorer({ bills, related }) {
       <IdentityPicker bills={bills} ids={ids} toggle={toggle} related={related} />
       <AreaBars bills={bills} area={area} setArea={setArea} />
       <section aria-label="Bills" id="bills">
+        <ReviewerBar token={token} login={login} onSignIn={signIn} onSignOut={signOut} status={rvStatus} />
         <div className="filters">
           <input type="search" aria-label="Search bills" placeholder="Search bill number, subject or summary"
             autoComplete="off" value={q} onChange={(e) => setQ(e.target.value)} />
@@ -246,10 +367,14 @@ export default function CaliforniaExplorer({ bills, related }) {
             {rows.length} of {bills.length} bills
             {ids.size > 0 && ` reaching ${[...ids].map((i) => ID_NAME[i]).join(" + ")}`}
             {filtered ? <> · <button type="button" className="clear" onClick={clear}>Clear filters</button></> : null}
+            {excluded.length > 0 && (
+              <> · <button type="button" className="clear" onClick={() => setShowExcluded((v) => !v)}>
+                {showExcluded ? "Hide" : "Show"} {excluded.length} excluded by review</button></>
+            )}
           </span>
         </div>
         <div className="list">
-          {rows.length ? rows.map((b) => <Bill key={b.id || b.m} b={b} ids={ids} />)
+          {rows.length ? rows.map((b) => <Bill key={b.id || b.m} b={b} ids={ids} reviewer={!!token} onSave={onSave} />)
             : <p className="empty">No flagged bills match these filters. Try fewer identities or clear the filters.</p>}
         </div>
       </section>

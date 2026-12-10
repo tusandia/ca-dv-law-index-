@@ -22,3 +22,4 @@ export const getFederal = () => read("federal.json", []);
 export const getLexicon = () => read("lexicon.json", []);
 export const getCodebookHtml = () => read("codebook.html", "");
 export const getNews = () => read("news.json", []);
+export const getReviews = () => read("reviews.json", []);

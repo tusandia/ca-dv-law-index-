@@ -143,7 +143,12 @@ call went to `none`. These notes are what you'll use to revise the lexicon.
 2. After two weeks, re-code a random 15% of rows in a fresh copy of the sheet
    and run `evaluate.py --recode` for intra-coder agreement (Cohen's kappa).
 3. Keep a log of rule changes; if a rule changes, re-check rows already coded.
-4. Outside check: `python legiscan_check.py` runs LegiScan's full-text search for
+4. Reviews on the website: corrections made with the site's Review button are
+   saved to `web/data/reviews.json` and override the tool's label on the site.
+   `review_report.py` turns them into suggested term changes; apply a change
+   only when a pattern holds, and log it under "Revisions from hand-coding".
+   Reviews aren't a random sample, so don't count them in precision or recall.
+5. Outside check: `python legiscan_check.py` runs LegiScan's full-text search for
    each codebook concept and lists bills it finds that the tool did not flag.
    Code those bills by these same rules. A relevant one means a missing term or
    rule: add it to `lexicon.csv` and note it in the change log. LegiScan is a

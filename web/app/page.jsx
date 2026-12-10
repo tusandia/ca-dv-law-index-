@@ -1,10 +1,16 @@
 import CaliforniaExplorer from "@/components/CaliforniaExplorer";
-import { getBills, getGaps, getMeta, getRelated, getUpdates } from "@/lib/data";
+import { getBills, getGaps, getMeta, getRelated, getReviews, getUpdates } from "@/lib/data";
+import { latestReviews } from "@/lib/reviews";
 import { fmtDate } from "@/lib/labels";
 
 export default function CaliforniaPage() {
   const meta = getMeta();
-  const bills = getBills();
+  const toolBills = getBills();
+  const reviews = getReviews();
+  const latest = latestReviews(reviews);
+  // Counts use the reviewer's label where there is one; bills reviewed as "none" are excluded.
+  const bills = toolBills.map((b) => (latest[b.id] ? { ...b, l: latest[b.id].to } : b)).filter((b) => b.l !== "none");
+  const nReviewed = Object.keys(latest).length;
   const updates = getUpdates().slice(0, 15);
   const gaps = getGaps();
   return (
@@ -14,9 +20,10 @@ export default function CaliforniaPage() {
           {[
             [(meta.total || 0).toLocaleString("en-US"), "bills read"],
             [bills.length, "flagged as relevant"],
-            [meta.direct ?? bills.filter((b) => b.l === "direct").length, "direct"],
-            [bills.length - (meta.direct ?? 0), "indirect"],
+            [bills.filter((b) => b.l === "direct").length, "direct"],
+            [bills.filter((b) => b.l === "indirect").length, "indirect"],
             [meta.became_law ?? 0, "became law"],
+            ...(nReviewed ? [[nReviewed, "reviewed by hand"]] : []),
           ].map(([n, t]) => <div key={t}><b>{n}</b><span>{t}</span></div>)}
         </div>
         <p className="define">
@@ -52,7 +59,7 @@ export default function CaliforniaPage() {
         )}
       </section>
 
-      <CaliforniaExplorer bills={bills} related={getRelated()} />
+      <CaliforniaExplorer bills={toolBills} related={getRelated()} reviews={reviews} />
 
       <section className="gaps" aria-labelledby="gaps-h">
         <h2 id="gaps-h">What the session didn&apos;t address</h2>

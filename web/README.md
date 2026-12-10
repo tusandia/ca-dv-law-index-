@@ -46,6 +46,25 @@ the build settings as they are. Vercel rebuilds on every push, including the
 bot's daily data commit. Then delete the `deploy` job from the workflow so the
 site isn't deployed twice.
 
+## Reviewing bills on the site
+
+Above the bill list there's a **Reviewer sign-in** link. Signing in turns on a
+**Review** button on every bill: choose direct, indirect or none, say why, and
+save. The review is committed to `web/data/reviews.json` in this repository,
+and the site redeploys with it in about two minutes.
+
+- Your label replaces the tool's. Bills you mark *none* are hidden from the
+  list and the counts ("Show N excluded by review" brings them back). Each
+  reviewed bill shows your label, your reason, and what the tool said.
+- Sign-in needs a GitHub **fine-grained token** limited to this one repository
+  with **Contents: Read and write**. It's kept only in your browser, and is
+  sent only to GitHub. Set an expiry; to stop, click Sign out and delete the
+  token on GitHub. Everyone else sees the reviews but no Review buttons.
+- Reasons are published on the site with the review.
+- Each morning `dv_index/review_report.py` writes
+  `dv_index/results/review_report.md`: which terms keep leading to labels you
+  override, as suggestions for `lexicon.csv`. It never edits the lexicon itself.
+
 ## Working on it locally
 
 ```bash
