@@ -62,8 +62,7 @@ direct unchanged at 0.85 / 0.79. Across all 4,262 bills, see the "Latest changes
 ### Automatic tuning from human labels
 
 Every label a person gives is training data: the hand-coded sample and every
-review on the website. The latest review wins over a coded label, and the
-owner's reviews win over visitors'. Each weekly full rebuild runs
+review on the website. The latest review wins over a coded label. Each weekly full rebuild runs
 `auto_tune.py` before re-scoring the bills:
 
 - For each term, it counts how often bills containing the term got a label the
@@ -171,7 +170,8 @@ call went to `none`. These notes are what you'll use to revise the lexicon.
    and run `evaluate.py --recode` for intra-coder agreement (Cohen's kappa).
 3. Keep a log of rule changes; if a rule changes, re-check rows already coded.
 4. Reviews on the website: corrections made with the site's Review button are
-   saved to `web/data/reviews.json` and override the tool's label on the site.
+   saved to the review sheet (copied daily to `web/data/visitor_reviews.json`)
+   and override the tool's label on the site.
    `review_report.py` turns them into suggested term changes; apply a change
    only when a pattern holds, and log it under "Revisions from hand-coding".
    Reviews aren't a random sample, so don't count them in precision or recall.

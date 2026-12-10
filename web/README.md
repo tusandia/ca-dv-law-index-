@@ -48,22 +48,15 @@ site isn't deployed twice.
 
 ## Reviewing bills on the site
 
-Above the bill list there's a **Reviewer sign-in** link. Signing in turns on a
-**Review** button on every bill: choose direct, indirect or none, say why, and
-save. The review is committed to `web/data/reviews.json` in this repository,
-and the site redeploys with it in about two minutes.
+Every bill has a **Review** button: choose direct, indirect or none, add an
+optional comment, and save. The review is stored in a Google Sheet you own
+(set it up once: `review-backend/README.md`) and changes the bill's label on
+the site at once. Bills reviewed as *none* leave the list and the counts
+("Show N excluded by review" brings them back).
 
-- Your label replaces the tool's. Bills you mark *none* are hidden from the
-  list and the counts ("Show N excluded by review" brings them back). Each
-  reviewed bill shows your label, your reason, and what the tool said.
-- Sign-in needs a GitHub **fine-grained token** limited to this one repository
-  with **Contents: Read and write**. It's kept only in your browser, and is
-  sent only to GitHub. Set an expiry; to stop, click Sign out and delete the
-  token on GitHub. Everyone else sees the reviews but no Review buttons.
-- Reasons are published on the site with the review.
-- Each morning `dv_index/review_report.py` writes
-  `dv_index/results/review_report.md`: which terms keep leading to labels you
-  override, as suggestions for `lexicon.csv`. It never edits the lexicon itself.
+Reviews are copied into `web/data/visitor_reviews.json` each morning and, with
+the hand-coded sample, tune the lexicon weekly (`dv_index/auto_tune.py`; see
+CODEBOOK.md, "Automatic tuning from human labels"). Comments are shown on the site.
 
 ## Working on it locally
 

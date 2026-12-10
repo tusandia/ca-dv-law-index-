@@ -41,9 +41,7 @@ into the public site.
 
 - A visitor's review changes the bill's label at once. A bill set to *none*
   leaves the main list ("Show N excluded by review" brings it back).
-- **Owner reviews win.** Reviews you make while signed in as owner (the
-  "Owner sign-in" link above the bill list) take precedence over visitor
-  reviews, so you can always correct or undo a visitor's change.
+- The latest review of a bill wins, so you can change your mind by reviewing it again.
 - Every review is a row in the sheet's **reviews** tab. To remove spam, delete
   the row; the site follows the sheet.
 - Each morning the daily job copies the sheet into

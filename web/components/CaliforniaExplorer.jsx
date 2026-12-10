@@ -1,60 +1,12 @@
 "use client";
 
 import { useEffect, useMemo, useState } from "react";
-import { REPO, checkToken, clientId, combineReviews, fetchVisitorReviews, getToken, normalizeVisitor, saveReview,
-  setToken, submitVisitorReview } from "@/lib/reviews";
+import { clientId, combineReviews, fetchVisitorReviews, normalizeVisitor, submitVisitorReview } from "@/lib/reviews";
 import { AREA_NAMES, ICONS, IDS, ID_NAME, fmtDate } from "@/lib/labels";
 
 const STAGES = ["Introduced", "Amended", "Enrolled", "Chaptered"];
 const stageOf = (v) => (v === "Chaptered" ? 4 : v === "Enrolled" ? 3 : v.startsWith("Amended") ? 2 : 1);
 const hasIds = (b, ids) => [...ids].every((i) => b.p.includes(i));
-
-function ReviewerBar({ token, login, onSignIn, onSignOut, status }) {
-  const [open, setOpen] = useState(false);
-  const [val, setVal] = useState("");
-  const [err, setErr] = useState("");
-  const [busy, setBusy] = useState(false);
-  if (token) {
-    return (
-      <div className="reviewer-bar on">
-        <span><b>Owner mode</b>{login ? ` · signed in as ${login}` : ""}. Your reviews take precedence over visitors&apos; and update the site in about two minutes.</span>
-        {status && <span className="review-status" role="status">{status}</span>}
-        <button type="button" className="btn-plain" onClick={onSignOut}>Sign out</button>
-      </div>
-    );
-  }
-  if (!open) {
-    return (
-      <div className="reviewer-bar">
-        {status && <span className="review-status" role="status">{status}</span>}
-        <button type="button" className="btn-link" onClick={() => setOpen(true)}>Owner sign-in</button>
-      </div>
-    );
-  }
-  const submit = async (e) => {
-    e.preventDefault(); setBusy(true); setErr("");
-    try { await onSignIn(val.trim()); setVal(""); setOpen(false); } catch (x) { setErr(x.message); }
-    setBusy(false);
-  };
-  return (
-    <form className="reviewer-bar signin" onSubmit={submit}>
-      <p><b>Owner sign-in.</b> For the site&apos;s owner: owner reviews take precedence over visitors&apos; and are saved to the repository {REPO}, so you need a GitHub token that can edit it:</p>
-      <ol>
-        <li>Open <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">GitHub → new fine-grained token</a>.</li>
-        <li>Repository access: <b>Only select repositories</b> → {REPO.split("/")[1]}.</li>
-        <li>Permissions → Repository → <b>Contents: Read and write</b>. Nothing else.</li>
-        <li>Generate, copy, and paste it here. It stays in this browser only.</li>
-      </ol>
-      <label htmlFor="rv-token" className="visually-hidden">GitHub token</label>
-      <div className="signin-row">
-        <input id="rv-token" type="password" autoComplete="off" placeholder="github_pat_…" value={val} onChange={(e) => setVal(e.target.value)} />
-        <button type="submit" className="btn-primary" disabled={busy || !val.trim()}>{busy ? "Checking…" : "Sign in"}</button>
-        <button type="button" className="btn-plain" onClick={() => setOpen(false)}>Cancel</button>
-      </div>
-      {err && <p className="review-err" role="alert">{err}</p>}
-    </form>
-  );
-}
 
 function IdentityPicker({ bills, ids, toggle, related }) {
   const sel = IDS.filter((i) => ids.has(i.id));
@@ -249,7 +201,7 @@ function Bill({ b, ids, reviewer, onSave }) {
       </div>
       {b.rv && (
         <p className="review-note">
-          <b>Reviewed by {String(b.rv.by || "").includes("owner") ? "the site owner" : "a visitor"}, {fmtDate(b.rv.date)}:</b>{" "}
+          <b>Reviewed {fmtDate(b.rv.date)}:</b>{" "}
           {b.rv.to === b.rv.from ? `confirmed ${b.rv.to}` : `${b.rv.from} → ${b.rv.to}`}.{" "}
           {b.rv.why && <>“{b.rv.why}”</>}
           {b.tool !== b.l && <span className="review-hint"> The tool says {b.tool}.</span>}
@@ -291,25 +243,13 @@ export default function CaliforniaExplorer({ bills: toolBills, related, reviews 
     if (!endpoint) return;
     fetchVisitorReviews(endpoint).then(setVisitor).catch(() => { /* keep the copy built into the page */ });
   }, [endpoint]);
-  const [token, setTok] = useState("");
-  const [login, setLogin] = useState("");
   const [rvStatus, setRvStatus] = useState("");
   const [showExcluded, setShowExcluded] = useState(false);
-  useEffect(() => {
-    const t = getToken();
-    if (!t) return;
-    setTok(t);
-    checkToken(t).then(setLogin).catch(() => { setToken(""); setTok(""); });
-  }, []);
-  const signIn = async (t) => { const who = await checkToken(t); setToken(t); setTok(t); setLogin(who); };
-  const signOut = () => { setToken(""); setTok(""); setLogin(""); };
   const onSave = async (b, to, why, trap = "") => {
     const now = new Date().toISOString();
-    if (token) {   // owner: committed to the repository
-      const review = { id: b.id, m: b.m, from: b.tool || b.l, to, why, by: login, date: now.slice(0, 10), terms: b.k };
-      setSaved(await saveReview(token, review));
-      setRvStatus(`Saved ${b.m} as ${to}. Visitors see it after the site updates, in about two minutes.`);
-      return;
+    if (!endpoint) {
+      throw new Error("reviews aren't connected yet. The Google Sheet that stores them needs setting up " +
+                      "(see review-backend/README.md in the repository).");
     }
     const review = { id: b.id, m: b.m, from: b.tool || b.l, to, why, client: clientId(), website: trap };
     await submitVisitorReview(endpoint, review);
@@ -363,7 +303,7 @@ export default function CaliforniaExplorer({ bills: toolBills, related, reviews 
       <IdentityPicker bills={bills} ids={ids} toggle={toggle} related={related} />
       <AreaBars bills={bills} area={area} setArea={setArea} />
       <section aria-label="Bills" id="bills">
-        <ReviewerBar token={token} login={login} onSignIn={signIn} onSignOut={signOut} status={rvStatus} />
+        {rvStatus && <p className="review-status" role="status">{rvStatus}</p>}
         <div className="filters">
           <input type="search" aria-label="Search bills" placeholder="Search bill number, subject or summary"
             autoComplete="off" value={q} onChange={(e) => setQ(e.target.value)} />
@@ -395,7 +335,7 @@ export default function CaliforniaExplorer({ bills: toolBills, related, reviews 
           </span>
         </div>
         <div className="list">
-          {rows.length ? rows.map((b) => <Bill key={b.id || b.m} b={b} ids={ids} reviewer={!!token || !!endpoint} onSave={onSave} />)
+          {rows.length ? rows.map((b) => <Bill key={b.id || b.m} b={b} ids={ids} reviewer onSave={onSave} />)
             : <p className="empty">No flagged bills match these filters. Try fewer identities or clear the filters.</p>}
         </div>
       </section>
