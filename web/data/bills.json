@@ -154,38 +154,6 @@
   }
  },
  {
-  "id": "202520260AB1845",
-  "m": "AB 1845",
-  "session": "2025-26",
-  "l": "direct",
-  "s": "Student safety: human trafficking.",
-  "t": "An act to amend Sections 67380, 67381, and 67383 of, to add Section 66281.85 to, and to repeal and add Section 67381.1 of, the Education Code, relating to postsecondary education.",
-  "a": [
-   "education",
-   "services"
-  ],
-  "p": [],
-  "v": "Chaptered",
-  "vid": "20250AB184595CHP",
-  "d": "2026-09-30",
-  "u": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB1845",
-  "x": "(1) Existing federal law, known as Title IX, prohibits a person, on the basis of sex, from being excluded from participation in, being denied the benefits of, or being subject to discrimination under any educational program or activity receiving federal financial assistance. A portion of the Donahoe Higher Education Act, known as the Equity in Higher Education Act, requires the appropriate governing board or body of each campus of the University of California, the California State University, and the California Community Colleges, private postsecondary educational institutions, and independent institutions of higher education, as a condition of receiving state financial assistance, to, …",
-  "k": [
-   "domestic violence",
-   "dating violence",
-   "stalk",
-   "victim",
-   "sexual assault",
-   "human trafficking",
-   "harassment",
-   "violent crime",
-   "grant program",
-   "title ix"
-  ],
-  "sc": 17.0,
-  "rs": {}
- },
- {
   "id": "202520260AB2470",
   "m": "AB 2470",
   "session": "2025-26",
@@ -299,6 +267,38 @@
   }
  },
  {
+  "id": "202520260AB1845",
+  "m": "AB 1845",
+  "session": "2025-26",
+  "l": "direct",
+  "s": "Student safety: human trafficking.",
+  "t": "An act to amend Sections 67380, 67381, and 67383 of, to add Section 66281.85 to, and to repeal and add Section 67381.1 of, the Education Code, relating to postsecondary education.",
+  "a": [
+   "education",
+   "services"
+  ],
+  "p": [],
+  "v": "Chaptered",
+  "vid": "20250AB184595CHP",
+  "d": "2026-09-30",
+  "u": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB1845",
+  "x": "(1) Existing federal law, known as Title IX, prohibits a person, on the basis of sex, from being excluded from participation in, being denied the benefits of, or being subject to discrimination under any educational program or activity receiving federal financial assistance. A portion of the Donahoe Higher Education Act, known as the Equity in Higher Education Act, requires the appropriate governing board or body of each campus of the University of California, the California State University, and the California Community Colleges, private postsecondary educational institutions, and independent institutions of higher education, as a condition of receiving state financial assistance, to, …",
+  "k": [
+   "domestic violence",
+   "dating violence",
+   "stalk",
+   "victim",
+   "sexual assault",
+   "human trafficking",
+   "harassment",
+   "violent crime",
+   "grant program",
+   "title ix"
+  ],
+  "sc": 16.0,
+  "rs": {}
+ },
+ {
   "id": "202520260AB924",
   "m": "AB 924",
   "session": "2025-26",
@@ -328,41 +328,13 @@
    "landlord",
    "lease"
   ],
-  "sc": 17.0,
+  "sc": 16.0,
   "rs": {
    "elder_dependent_adult": {
     "w": "dependent adult",
     "q": "…household member, or immediate family member, as defined, was a victim of an act of domestic violence, sexual assault, stalking, human trafficking, abuse of an elder or a dependent adult, or of other specified crimes, and that the tenant intends to terminate the tenancy. Existing law prohibits a landlord from, due to the termination, requiring a tenant who…"
    }
   }
- },
- {
-  "id": "202720280SB15",
-  "m": "SB 15",
-  "session": "2027-28",
-  "l": "direct",
-  "s": "Domestic Violence Prevention Act.",
-  "t": "An act to add Article 1.5 (commencing with Section 6328) to Chapter 2 of Part 4 of Division 10 of the Family Code, relating to domestic violence.",
-  "a": [
-   "courts",
-   "custody"
-  ],
-  "p": [],
-  "v": "Introduced",
-  "vid": "20270SB1599INT",
-  "d": "2026-12-07",
-  "u": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280SB15",
-  "x": "Existing law establishes the Domestic Violence Prevention Act for the purpose of preventing acts of domestic violence, abuse, and sexual abuse and providing for a separation of the persons involved in the domestic violence for a period sufficient to enable those persons to seek a resolution of the causes of the violence. This bill would establish a continuous electronic monitoring system, as defined, and would require the court to administer the system pursuant to written contracts with public or private agencies or entities, as specified. The bill would also require that each county or municipality enter into a written agreement with qualified contract service providers and designate an …",
-  "k": [
-   "domestic violence",
-   "domestic violence prevention act",
-   "strangulation",
-   "code section citation",
-   "abuse",
-   "family code"
-  ],
-  "sc": 15.0,
-  "rs": {}
  },
  {
   "id": "202520260SB871",
@@ -512,73 +484,6 @@
   "rs": {}
  },
  {
-  "id": "202520260SB1018",
-  "m": "SB 1018",
-  "session": "2025-26",
-  "l": "direct",
-  "s": "Human trafficking: specialized license plates.",
-  "t": "An act to add Section 13822 to the Penal Code, and to add Section 5156.6 to the Vehicle Code, relating to crime.",
-  "a": [
-   "services"
-  ],
-  "p": [],
-  "v": "Amended Senate",
-  "vid": "20250SB101898AMD",
-  "d": "2026-04-09",
-  "u": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB1018",
-  "x": "Existing law authorizes the Department of Motor Vehicles (DMV) to issue specialized license plates. Under existing law, a state agency is authorized to apply to the DMV to sponsor a specialized license plate program, and the DMV is required to issue those license plates if the agency meets certain requirements. The DMV is required to charge specified fees for certain services related to the issuance of those plates. Existing law requires the Office of Emergency Services (OES) to apply to the DMV to sponsor a domestic violence and sexual assault awareness license plate program, and establishes the California Domestic Violence Prevention Fund in the State Treasury for the deposit of the …",
-  "k": [
-   "domestic violence",
-   "family violence",
-   "survivor",
-   "sexual assault",
-   "human trafficking",
-   "office of emergency services",
-   "grant program"
-  ],
-  "sc": 11.0,
-  "rs": {}
- },
- {
-  "id": "202520260SB841",
-  "m": "SB 841",
-  "session": "2025-26",
-  "l": "direct",
-  "s": "Immigration enforcement.",
-  "t": "An act to add Section 17974.7 to the Health and Safety Code, to add Section 13837.5 to the Penal Code, and to add Section 18296.5 to the Welfare and Institutions Code, relating to immigration.",
-  "a": [
-   "housing",
-   "immigration",
-   "services"
-  ],
-  "p": [
-   "immigrant_vawa"
-  ],
-  "v": "Amended Assembly",
-  "vid": "20250SB84195AMD",
-  "d": "2025-06-19",
-  "u": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB841",
-  "x": "The State Housing Law, among other things, requires the Department of Housing and Community Development to adopt, amend, or repeal rules and regulations for the protection of the health, safety, and general welfare of the occupant and the public relating to specified residential structures. Existing law provides for the inspection of homeless shelters and makes a violation of these provisions a crime. Existing law requires the Office of Emergency Services to, in collaboration with an advisory committee, administer sexual assault/rape crisis center victim services programs and provide grants to proposed and existing sexual assault services programs that are operating a local rape victim …",
-  "k": [
-   "domestic violence",
-   "victim",
-   "sexual assault",
-   "human trafficking",
-   "immigra",
-   "homeless",
-   "shelter",
-   "office of emergency services",
-   "crisis center"
-  ],
-  "sc": 11.0,
-  "rs": {
-   "immigrant_vawa": {
-    "w": "immigration",
-    "q": "…family justice center, or human trafficking service provider from allowing access to the nonpublic areas of those facilities, except as required by state or federal law, for immigration enforcement activity, as defined, unless specified criteria are met, including a valid judicial warrant. This bill would provide that its provisions are severable. By creating…"
-   }
-  }
- },
- {
   "id": "202520260AB292",
   "m": "AB 292",
   "session": "2025-26",
@@ -603,64 +508,29 @@
   "rs": {}
  },
  {
-  "id": "202520260SB1395",
-  "m": "SB 1395",
+  "id": "202520260SB1018",
+  "m": "SB 1018",
   "session": "2025-26",
   "l": "direct",
-  "s": "Criminal procedure: protective orders.",
-  "t": "An act to amend Section 6383 of the Family Code, and to amend Sections 136.2, 1203.4, 1203.4a, 1203.4b, 1203.41, and 1203.425 of the Penal Code, relating to criminal procedure.",
+  "s": "Human trafficking: specialized license plates.",
+  "t": "An act to add Section 13822 to the Penal Code, and to add Section 5156.6 to the Vehicle Code, relating to crime.",
   "a": [
-   "courts",
-   "custody"
-  ],
-  "p": [
-   "youth"
-  ],
-  "v": "Amended Assembly",
-  "vid": "20250SB139595AMD",
-  "d": "2026-08-13",
-  "u": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB1395",
-  "x": "Existing law allows the court to issue a protective order restraining a defendant from any contact with the victim if the defendant has been convicted of a crime of domestic violence, human trafficking, a crime in furtherance of a criminal street gang, or a registerable sex offense. Under existing law, the protective order may be valid for up to 10 years, as determined by the court. Beginning July 1, 2027, this bill would additionally allow the court to issue a protective order, valid for up to the later of 10 years or until the minor victim reaches 18 years of age, restraining a defendant from any contact with a victim if the defendant has been convicted of a registerable sex offense …",
-  "k": [
-   "domestic violence",
-   "protective order",
-   "code section citation",
-   "victim",
-   "human trafficking",
-   "family code"
-  ],
-  "sc": 10.0,
-  "rs": {
-   "youth": {
-    "w": "minor",
-    "q": "…determined by the court. Beginning July 1, 2027, this bill would additionally allow the court to issue a protective order, valid for up to the later of 10 years or until the minor victim reaches 18 years of age, restraining a defendant from any contact with a victim if the defendant has been convicted of a registerable sex offense involving a minor…"
-   }
-  }
- },
- {
-  "id": "202520260SB421",
-  "m": "SB 421",
-  "session": "2025-26",
-  "l": "direct",
-  "s": "Criminal procedure: protective orders.",
-  "t": "An act to amend Section 6383 of the Family Code, and to amend Sections 136.2, 1203.4, 1203.4a, 1203.4b, 1203.41, and 1203.425 of the Penal Code, relating to criminal procedure.",
-  "a": [
-   "courts",
-   "custody"
+   "services"
   ],
   "p": [],
-  "v": "Introduced",
-  "vid": "20250SB42199INT",
-  "d": "2025-02-18",
-  "u": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB421",
-  "x": "Existing law allows the court to issue a protective order restraining a defendant from any contact with the victim if the defendant has been convicted of a crime of domestic violence, human trafficking, a crime in furtherance of a criminal street gang, or a registerable sex offense. Under existing law, the protective order may be valid for up to 10 years, as determined by the court. This bill would additionally allow the court to issue a permanent protective order restraining a defendant from any contact with the victim if the defendant has been convicted of any serious or violent felony, as defined, or any felony requiring registration as a sex offender. The bill would also authorize the …",
+  "v": "Amended Senate",
+  "vid": "20250SB101898AMD",
+  "d": "2026-04-09",
+  "u": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB1018",
+  "x": "Existing law authorizes the Department of Motor Vehicles (DMV) to issue specialized license plates. Under existing law, a state agency is authorized to apply to the DMV to sponsor a specialized license plate program, and the DMV is required to issue those license plates if the agency meets certain requirements. The DMV is required to charge specified fees for certain services related to the issuance of those plates. Existing law requires the Office of Emergency Services (OES) to apply to the DMV to sponsor a domestic violence and sexual assault awareness license plate program, and establishes the California Domestic Violence Prevention Fund in the State Treasury for the deposit of the …",
   "k": [
    "domestic violence",
-   "protective order",
-   "code section citation",
-   "victim",
+   "family violence",
+   "survivor",
+   "sexual assault",
    "human trafficking",
-   "family code"
+   "office of emergency services",
+   "grant program"
   ],
   "sc": 10.0,
   "rs": {}
@@ -694,6 +564,45 @@
   ],
   "sc": 10.0,
   "rs": {}
+ },
+ {
+  "id": "202520260SB841",
+  "m": "SB 841",
+  "session": "2025-26",
+  "l": "direct",
+  "s": "Immigration enforcement.",
+  "t": "An act to add Section 17974.7 to the Health and Safety Code, to add Section 13837.5 to the Penal Code, and to add Section 18296.5 to the Welfare and Institutions Code, relating to immigration.",
+  "a": [
+   "housing",
+   "immigration",
+   "services"
+  ],
+  "p": [
+   "immigrant_vawa"
+  ],
+  "v": "Amended Assembly",
+  "vid": "20250SB84195AMD",
+  "d": "2025-06-19",
+  "u": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB841",
+  "x": "The State Housing Law, among other things, requires the Department of Housing and Community Development to adopt, amend, or repeal rules and regulations for the protection of the health, safety, and general welfare of the occupant and the public relating to specified residential structures. Existing law provides for the inspection of homeless shelters and makes a violation of these provisions a crime. Existing law requires the Office of Emergency Services to, in collaboration with an advisory committee, administer sexual assault/rape crisis center victim services programs and provide grants to proposed and existing sexual assault services programs that are operating a local rape victim …",
+  "k": [
+   "domestic violence",
+   "victim",
+   "sexual assault",
+   "human trafficking",
+   "immigra",
+   "homeless",
+   "shelter",
+   "office of emergency services",
+   "crisis center"
+  ],
+  "sc": 10.0,
+  "rs": {
+   "immigrant_vawa": {
+    "w": "immigration",
+    "q": "…family justice center, or human trafficking service provider from allowing access to the nonpublic areas of those facilities, except as required by state or federal law, for immigration enforcement activity, as defined, unless specified criteria are met, including a valid judicial warrant. This bill would provide that its provisions are severable. By creating…"
+   }
+  }
  },
  {
   "id": "202520260AB134",
@@ -737,114 +646,6 @@
     "q": "…requires the Board of State and Community Corrections to conduct a biennial inspection of each jail, juvenile hall, lockup, special purpose juvenile hall, camp, ranch, or secure youth treatment facility, as specified. Existing law specifies that a juvenile facility is unsuitable for the confinement of juveniles if the facility is not in compliance with…"
    }
   }
- },
- {
-  "id": "202520260AB1375",
-  "m": "AB 1375",
-  "session": "2025-26",
-  "l": "direct",
-  "s": "Consideration when determining child custody: human trafficking.",
-  "t": "An act to add Section 3040.5 to the Family Code, relating to child custody.",
-  "a": [
-   "custody"
-  ],
-  "p": [],
-  "v": "Chaptered",
-  "vid": "20250AB137593CHP",
-  "d": "2025-10-07",
-  "u": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB1375",
-  "x": "Existing law governs the determination of child custody and visitation in contested proceedings. Under existing law, upon a finding by the court that a party seeking custody of a child has perpetrated domestic violence against the child, the other party seeking custody of the child, or others, as specified, there is a rebuttable presumption that granting custody to the party who perpetrated domestic violence is detrimental to the best interest of the child. Under existing law, this presumption may only be rebutted by a preponderance of the evidence. This bill would require, when making a determination of the best interests of a child, a court to consider any relevant, admissible evidence …",
-  "k": [
-   "domestic violence",
-   "human trafficking",
-   "child custody",
-   "custody of the child",
-   "visitation",
-   "best interest of the child",
-   "family code"
-  ],
-  "sc": 9.0,
-  "rs": {}
- },
- {
-  "id": "202520260AB1889",
-  "m": "AB 1889",
-  "session": "2025-26",
-  "l": "direct",
-  "s": "Protective orders.",
-  "t": "An act to amend Sections 136.2 and 273.5 of the Penal Code, relating to protective orders.",
-  "a": [
-   "courts"
-  ],
-  "p": [],
-  "v": "Enrolled",
-  "vid": "20250AB188995ENR",
-  "d": "2026-09-01",
-  "u": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB1889",
-  "x": "Existing law allows the court to issue a protective order restraining a defendant from any contact with the victim if the defendant has been convicted of a crime of domestic violence, human trafficking, a crime in furtherance of a criminal street gang, or a registerable sex offense. Under existing law, the protective order may be valid for up to 10 years, as determined by the court. This bill would authorize those orders to be valid for up to 10 years, or one year after the person’s release from the state prison or a county jail, whichever is later. Existing law authorizes a protective order restraining a person convicted of the crime of battery of specified persons, including a spouse or …",
-  "k": [
-   "domestic violence",
-   "protective order",
-   "code section citation",
-   "victim",
-   "human trafficking"
-  ],
-  "sc": 9.0,
-  "rs": {}
- },
- {
-  "id": "202520260AB910",
-  "m": "AB 910",
-  "session": "2025-26",
-  "l": "direct",
-  "s": "Criminal procedure: sentencing.",
-  "t": "An act to amend Sections 236.14, 236.15, 236.23, and 236.24 of the Penal Code, relating to criminal procedure.",
-  "a": [
-   "courts"
-  ],
-  "p": [],
-  "v": "Amended Senate",
-  "vid": "20250AB91095AMD",
-  "d": "2026-06-15",
-  "u": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB910",
-  "x": "Existing law allows a person who was arrested or convicted of a nonviolent offense while they were a victim of human trafficking, intimate partner violence, or sexual violence, to petition the court, under penalty of perjury, for vacatur relief. Existing law requires, to receive that relief, that the crime for which the person was arrested or convicted was a nonviolent offense and that the person establish, by clear and convincing evidence, that the arrest or conviction was the direct result of being a victim of human trafficking, intimate partner violence, or sexual violence. Existing law authorizes the court to vacate the conviction if it concludes that the petitioner was a victim of one …",
-  "k": [
-   "intimate partner violence",
-   "intimate partner",
-   "victim",
-   "human trafficking",
-   "sentenc",
-   "probation"
-  ],
-  "sc": 9.0,
-  "rs": {}
- },
- {
-  "id": "202520260AB938",
-  "m": "AB 938",
-  "session": "2025-26",
-  "l": "direct",
-  "s": "Criminal procedure: sentencing.",
-  "t": "An act to amend Sections 236.14, 236.15, 236.23, and 236.24 of the Penal Code, relating to criminal procedure.",
-  "a": [
-   "courts"
-  ],
-  "p": [],
-  "v": "Amended Senate",
-  "vid": "20250AB93896AMD",
-  "d": "2025-07-09",
-  "u": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB938",
-  "x": "Existing law allows a person who was arrested or convicted of a nonviolent offense while they were a victim of human trafficking, intimate partner violence, or sexual violence, to petition the court, under penalty of perjury, for vacatur relief. Existing law requires, to receive that relief, that the crime for which the person was arrested or convicted was a nonviolent offense and that the person establish, by clear and convincing evidence, that the arrest or conviction was the direct result of being a victim of human trafficking, intimate partner violence, or sexual violence. Existing law authorizes the court to vacate the conviction if it concludes that the petitioner was a victim of one …",
-  "k": [
-   "intimate partner violence",
-   "intimate partner",
-   "victim",
-   "human trafficking",
-   "sentenc",
-   "probation"
-  ],
-  "sc": 9.0,
-  "rs": {}
  },
  {
   "id": "202520260AB969",
@@ -923,6 +724,97 @@
   }
  },
  {
+  "id": "202520260SB1395",
+  "m": "SB 1395",
+  "session": "2025-26",
+  "l": "direct",
+  "s": "Criminal procedure: protective orders.",
+  "t": "An act to amend Section 6383 of the Family Code, and to amend Sections 136.2, 1203.4, 1203.4a, 1203.4b, 1203.41, and 1203.425 of the Penal Code, relating to criminal procedure.",
+  "a": [
+   "courts",
+   "custody"
+  ],
+  "p": [
+   "youth"
+  ],
+  "v": "Amended Assembly",
+  "vid": "20250SB139595AMD",
+  "d": "2026-08-13",
+  "u": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB1395",
+  "x": "Existing law allows the court to issue a protective order restraining a defendant from any contact with the victim if the defendant has been convicted of a crime of domestic violence, human trafficking, a crime in furtherance of a criminal street gang, or a registerable sex offense. Under existing law, the protective order may be valid for up to 10 years, as determined by the court. Beginning July 1, 2027, this bill would additionally allow the court to issue a protective order, valid for up to the later of 10 years or until the minor victim reaches 18 years of age, restraining a defendant from any contact with a victim if the defendant has been convicted of a registerable sex offense …",
+  "k": [
+   "domestic violence",
+   "protective order",
+   "code section citation",
+   "victim",
+   "human trafficking",
+   "family code"
+  ],
+  "sc": 9.0,
+  "rs": {
+   "youth": {
+    "w": "minor",
+    "q": "…determined by the court. Beginning July 1, 2027, this bill would additionally allow the court to issue a protective order, valid for up to the later of 10 years or until the minor victim reaches 18 years of age, restraining a defendant from any contact with a victim if the defendant has been convicted of a registerable sex offense involving a minor…"
+   }
+  }
+ },
+ {
+  "id": "202520260SB421",
+  "m": "SB 421",
+  "session": "2025-26",
+  "l": "direct",
+  "s": "Criminal procedure: protective orders.",
+  "t": "An act to amend Section 6383 of the Family Code, and to amend Sections 136.2, 1203.4, 1203.4a, 1203.4b, 1203.41, and 1203.425 of the Penal Code, relating to criminal procedure.",
+  "a": [
+   "courts",
+   "custody"
+  ],
+  "p": [],
+  "v": "Introduced",
+  "vid": "20250SB42199INT",
+  "d": "2025-02-18",
+  "u": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB421",
+  "x": "Existing law allows the court to issue a protective order restraining a defendant from any contact with the victim if the defendant has been convicted of a crime of domestic violence, human trafficking, a crime in furtherance of a criminal street gang, or a registerable sex offense. Under existing law, the protective order may be valid for up to 10 years, as determined by the court. This bill would additionally allow the court to issue a permanent protective order restraining a defendant from any contact with the victim if the defendant has been convicted of any serious or violent felony, as defined, or any felony requiring registration as a sex offender. The bill would also authorize the …",
+  "k": [
+   "domestic violence",
+   "protective order",
+   "code section citation",
+   "victim",
+   "human trafficking",
+   "family code"
+  ],
+  "sc": 9.0,
+  "rs": {}
+ },
+ {
+  "id": "202520260AB1375",
+  "m": "AB 1375",
+  "session": "2025-26",
+  "l": "direct",
+  "s": "Consideration when determining child custody: human trafficking.",
+  "t": "An act to add Section 3040.5 to the Family Code, relating to child custody.",
+  "a": [
+   "custody"
+  ],
+  "p": [],
+  "v": "Chaptered",
+  "vid": "20250AB137593CHP",
+  "d": "2025-10-07",
+  "u": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB1375",
+  "x": "Existing law governs the determination of child custody and visitation in contested proceedings. Under existing law, upon a finding by the court that a party seeking custody of a child has perpetrated domestic violence against the child, the other party seeking custody of the child, or others, as specified, there is a rebuttable presumption that granting custody to the party who perpetrated domestic violence is detrimental to the best interest of the child. Under existing law, this presumption may only be rebutted by a preponderance of the evidence. This bill would require, when making a determination of the best interests of a child, a court to consider any relevant, admissible evidence …",
+  "k": [
+   "domestic violence",
+   "human trafficking",
+   "child custody",
+   "custody of the child",
+   "visitation",
+   "best interest of the child",
+   "family code"
+  ],
+  "sc": 8.0,
+  "rs": {}
+ },
+ {
   "id": "202520260AB146",
   "m": "AB 146",
   "session": "2025-26",
@@ -958,6 +850,32 @@
     "q": "…risk of, homelessness, including, among other programs, the CalWORKs Housing Support Program, the Home Safe Program, the Bringing Families Home Program, and the Housing and Disability Income Advocacy Program. This bill would require counties opting to participate in any of those programs to have written program policies and make them available to the public,…"
    }
   }
+ },
+ {
+  "id": "202520260AB1889",
+  "m": "AB 1889",
+  "session": "2025-26",
+  "l": "direct",
+  "s": "Protective orders.",
+  "t": "An act to amend Sections 136.2 and 273.5 of the Penal Code, relating to protective orders.",
+  "a": [
+   "courts"
+  ],
+  "p": [],
+  "v": "Enrolled",
+  "vid": "20250AB188995ENR",
+  "d": "2026-09-01",
+  "u": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB1889",
+  "x": "Existing law allows the court to issue a protective order restraining a defendant from any contact with the victim if the defendant has been convicted of a crime of domestic violence, human trafficking, a crime in furtherance of a criminal street gang, or a registerable sex offense. Under existing law, the protective order may be valid for up to 10 years, as determined by the court. This bill would authorize those orders to be valid for up to 10 years, or one year after the person’s release from the state prison or a county jail, whichever is later. Existing law authorizes a protective order restraining a person convicted of the crime of battery of specified persons, including a spouse or …",
+  "k": [
+   "domestic violence",
+   "protective order",
+   "code section citation",
+   "victim",
+   "human trafficking"
+  ],
+  "sc": 8.0,
+  "rs": {}
  },
  {
   "id": "202520260AB1978",
@@ -1029,6 +947,33 @@
   }
  },
  {
+  "id": "202520260AB910",
+  "m": "AB 910",
+  "session": "2025-26",
+  "l": "direct",
+  "s": "Criminal procedure: sentencing.",
+  "t": "An act to amend Sections 236.14, 236.15, 236.23, and 236.24 of the Penal Code, relating to criminal procedure.",
+  "a": [
+   "courts"
+  ],
+  "p": [],
+  "v": "Amended Senate",
+  "vid": "20250AB91095AMD",
+  "d": "2026-06-15",
+  "u": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB910",
+  "x": "Existing law allows a person who was arrested or convicted of a nonviolent offense while they were a victim of human trafficking, intimate partner violence, or sexual violence, to petition the court, under penalty of perjury, for vacatur relief. Existing law requires, to receive that relief, that the crime for which the person was arrested or convicted was a nonviolent offense and that the person establish, by clear and convincing evidence, that the arrest or conviction was the direct result of being a victim of human trafficking, intimate partner violence, or sexual violence. Existing law authorizes the court to vacate the conviction if it concludes that the petitioner was a victim of one …",
+  "k": [
+   "intimate partner violence",
+   "intimate partner",
+   "victim",
+   "human trafficking",
+   "sentenc",
+   "probation"
+  ],
+  "sc": 8.0,
+  "rs": {}
+ },
+ {
   "id": "202520260AB919",
   "m": "AB 919",
   "session": "2025-26",
@@ -1050,6 +995,33 @@
    "victim",
    "sexual assault",
    "address confidentiality"
+  ],
+  "sc": 8.0,
+  "rs": {}
+ },
+ {
+  "id": "202520260AB938",
+  "m": "AB 938",
+  "session": "2025-26",
+  "l": "direct",
+  "s": "Criminal procedure: sentencing.",
+  "t": "An act to amend Sections 236.14, 236.15, 236.23, and 236.24 of the Penal Code, relating to criminal procedure.",
+  "a": [
+   "courts"
+  ],
+  "p": [],
+  "v": "Amended Senate",
+  "vid": "20250AB93896AMD",
+  "d": "2025-07-09",
+  "u": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB938",
+  "x": "Existing law allows a person who was arrested or convicted of a nonviolent offense while they were a victim of human trafficking, intimate partner violence, or sexual violence, to petition the court, under penalty of perjury, for vacatur relief. Existing law requires, to receive that relief, that the crime for which the person was arrested or convicted was a nonviolent offense and that the person establish, by clear and convincing evidence, that the arrest or conviction was the direct result of being a victim of human trafficking, intimate partner violence, or sexual violence. Existing law authorizes the court to vacate the conviction if it concludes that the petitioner was a victim of one …",
+  "k": [
+   "intimate partner violence",
+   "intimate partner",
+   "victim",
+   "human trafficking",
+   "sentenc",
+   "probation"
   ],
   "sc": 8.0,
   "rs": {}
@@ -1120,39 +1092,6 @@
    "youth": {
     "w": "youth",
     "q": "…internet website, and notify school districts, county offices of education, and charter schools of the availability of, a list of statewide resources that provide support to youth, and their families, who have been subjected to school-based discrimination, harassment, intimidation, or bullying. This bill would require the Superintendent, by July 1,…"
-   }
-  }
- },
- {
-  "id": "202520260AB1573",
-  "m": "AB 1573",
-  "session": "2025-26",
-  "l": "direct",
-  "s": "Land use: housing elements: target population.",
-  "t": "An act to amend Section 65582 of the Government Code, relating to land use.",
-  "a": [
-   "housing"
-  ],
-  "p": [
-   "disability"
-  ],
-  "v": "Chaptered",
-  "vid": "20250AB157395CHP",
-  "d": "2026-09-27",
-  "u": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB1573",
-  "x": "The Planning and Zoning Law requires a city or county to adopt a general plan for land use development that includes, among other things, a housing element containing specified information, including an analysis of its special housing, emergency shelter, and supportive housing needs, as defined. Existing law defines the term “target population” for purposes of requirements applicable to the housing element to include certain persons, including persons with low incomes who have one or more disabilities and individuals eligible for specified developmental disability services. This bill, the Unseen and Unheard Housing Act, would provide that the definition of the term “target population” for …",
-  "k": [
-   "domestic violence",
-   "victim",
-   "sexual assault",
-   "human trafficking",
-   "shelter"
-  ],
-  "sc": 7.0,
-  "rs": {
-   "disability": {
-    "w": "disabilities",
-    "q": "…term “target population” for purposes of requirements applicable to the housing element to include certain persons, including persons with low incomes who have one or more disabilities and individuals eligible for specified developmental disability services. This bill, the Unseen and Unheard Housing Act, would provide that the definition of the term “target…"
    }
   }
  },
@@ -1274,78 +1213,6 @@
   "rs": {}
  },
  {
-  "id": "202520260AB633",
-  "m": "AB 633",
-  "session": "2025-26",
-  "l": "direct",
-  "s": "Human trafficking: vacatur relief for victims.",
-  "t": "An act to amend Section 236.14 of the Penal Code, relating to crimes.",
-  "a": [],
-  "p": [],
-  "v": "Introduced",
-  "vid": "20250AB63399INT",
-  "d": "2025-02-13",
-  "u": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB633",
-  "x": "Existing law allows a person who was arrested or convicted of a nonviolent offense while they were a victim of human trafficking to petition the court, under penalty of perjury, for vacatur relief. To receive that relief, existing law requires that the person establish, by clear and convincing evidence, that the arrest or conviction was the direct result of being a victim of human trafficking, intimate partner violence, or sexual violence, which demonstrates that the person lacked the requisite intent to commit the offense. Existing law requires the court, under those circumstances, to find that the person lacked the requisite intent to commit the offense and to vacate the conviction as …",
-  "k": [
-   "intimate partner violence",
-   "intimate partner",
-   "victim",
-   "human trafficking"
-  ],
-  "sc": 7.0,
-  "rs": {}
- },
- {
-  "id": "202520260SB623",
-  "m": "SB 623",
-  "session": "2025-26",
-  "l": "direct",
-  "s": "Automobile accidents: civil actions: transportation network companies.",
-  "t": "An act to add Section 3333.9 to the Civil Code, and to amend Section 5445.2 of, and to add Section 5451 to, the Public Utilities Code, relating to transportation.",
-  "a": [
-   "health",
-   "immigration"
-  ],
-  "p": [
-   "disability",
-   "faith",
-   "immigrant_vawa",
-   "women_gender"
-  ],
-  "v": "Chaptered",
-  "vid": "20250SB62394CHP",
-  "d": "2026-06-25",
-  "u": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB623",
-  "x": "(1) Existing law provides that in an action for the breach of an obligation not arising from contract, the measure of damages, except as provided, is the amount that will compensate for all the detriment proximately caused thereby, whether it could have been anticipated or not. This bill, with respect to a civil case, claim, action, or arbitration against a network company, its subsidiary, or an app-based driver, as defined, arising from an automobile accident, would, except as specified, prohibit the maximum recovery of a plaintiff for damages for any medical expense for services rendered by a lien-based provider, as defined, from exceeding the 70th percentile of FAIR Health, Inc.’s billed …",
-  "k": [
-   "domestic violence",
-   "human trafficking",
-   "immigra",
-   "immigration status",
-   "health care"
-  ],
-  "sc": 7.0,
-  "rs": {
-   "disability": {
-    "w": "disability",
-    "q": "…entitled to full and equal accommodations in all business establishments of every kind whatsoever, regardless of their sex, race, color, religion, ancestry, national origin, disability, medical condition, genetic information, marital status, sexual orientation, citizenship, primary language, or immigration status. This bill would provide that notwithstanding…"
-   },
-   "immigrant_vawa": {
-    "w": "immigration",
-    "q": "…race, color, religion, ancestry, national origin, disability, medical condition, genetic information, marital status, sexual orientation, citizenship, primary language, or immigration status. This bill would provide that notwithstanding that act, a transportation network company or charter-party carrier of passengers, as defined, may allow a woman passenger…"
-   },
-   "women_gender": {
-    "w": "woman",
-    "q": "…immigration status. This bill would provide that notwithstanding that act, a transportation network company or charter-party carrier of passengers, as defined, may allow a woman passenger on its online-enabled application or platform or a participating woman driver to indicate a preference to be matched with a woman driver or woman passenger, respectively,…"
-   },
-   "faith": {
-    "w": "religion",
-    "q": "…the jurisdiction of this state are entitled to full and equal accommodations in all business establishments of every kind whatsoever, regardless of their sex, race, color, religion, ancestry, national origin, disability, medical condition, genetic information, marital status, sexual orientation, citizenship, primary language, or immigration status.…"
-   }
-  }
- },
- {
   "id": "202520260SB768",
   "m": "SB 768",
   "session": "2025-26",
@@ -1465,6 +1332,39 @@
   "rs": {}
  },
  {
+  "id": "202520260AB1573",
+  "m": "AB 1573",
+  "session": "2025-26",
+  "l": "direct",
+  "s": "Land use: housing elements: target population.",
+  "t": "An act to amend Section 65582 of the Government Code, relating to land use.",
+  "a": [
+   "housing"
+  ],
+  "p": [
+   "disability"
+  ],
+  "v": "Chaptered",
+  "vid": "20250AB157395CHP",
+  "d": "2026-09-27",
+  "u": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB1573",
+  "x": "The Planning and Zoning Law requires a city or county to adopt a general plan for land use development that includes, among other things, a housing element containing specified information, including an analysis of its special housing, emergency shelter, and supportive housing needs, as defined. Existing law defines the term “target population” for purposes of requirements applicable to the housing element to include certain persons, including persons with low incomes who have one or more disabilities and individuals eligible for specified developmental disability services. This bill, the Unseen and Unheard Housing Act, would provide that the definition of the term “target population” for …",
+  "k": [
+   "domestic violence",
+   "victim",
+   "sexual assault",
+   "human trafficking",
+   "shelter"
+  ],
+  "sc": 6.0,
+  "rs": {
+   "disability": {
+    "w": "disabilities",
+    "q": "…term “target population” for purposes of requirements applicable to the housing element to include certain persons, including persons with low incomes who have one or more disabilities and individuals eligible for specified developmental disability services. This bill, the Unseen and Unheard Housing Act, would provide that the definition of the term “target…"
+   }
+  }
+ },
+ {
   "id": "202520260AB1877",
   "m": "AB 1877",
   "session": "2025-26",
@@ -1522,31 +1422,6 @@
   }
  },
  {
-  "id": "202520260AB2261",
-  "m": "AB 2261",
-  "session": "2025-26",
-  "l": "direct",
-  "s": "Protective orders.",
-  "t": "An act to amend Section 136.2 of the Penal Code, relating to protective orders.",
-  "a": [
-   "courts"
-  ],
-  "p": [],
-  "v": "Chaptered",
-  "vid": "20250AB226193CHP",
-  "d": "2026-09-27",
-  "u": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB2261",
-  "x": "Existing law allows the court to issue a protective order restraining a defendant from any contact with the victim if the defendant has been convicted of specified crimes, including a crime involving domestic violence, human trafficking, a crime in furtherance of a criminal street gang, or a registerable sex offense. This bill would additionally authorize the court to consider issuing an order restraining the defendant from contact with any person who is a member of the victim’s family, as defined, or household. By authorizing the issuance of protective orders in certain circumstances and the extension of certain protective orders, a violation of which is punishable as a crime, this bill …",
-  "k": [
-   "domestic violence",
-   "protective order",
-   "victim",
-   "human trafficking"
-  ],
-  "sc": 6.0,
-  "rs": {}
- },
- {
   "id": "202520260AB285",
   "m": "AB 285",
   "session": "2025-26",
@@ -1594,6 +1469,29 @@
   "rs": {}
  },
  {
+  "id": "202520260AB633",
+  "m": "AB 633",
+  "session": "2025-26",
+  "l": "direct",
+  "s": "Human trafficking: vacatur relief for victims.",
+  "t": "An act to amend Section 236.14 of the Penal Code, relating to crimes.",
+  "a": [],
+  "p": [],
+  "v": "Introduced",
+  "vid": "20250AB63399INT",
+  "d": "2025-02-13",
+  "u": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB633",
+  "x": "Existing law allows a person who was arrested or convicted of a nonviolent offense while they were a victim of human trafficking to petition the court, under penalty of perjury, for vacatur relief. To receive that relief, existing law requires that the person establish, by clear and convincing evidence, that the arrest or conviction was the direct result of being a victim of human trafficking, intimate partner violence, or sexual violence, which demonstrates that the person lacked the requisite intent to commit the offense. Existing law requires the court, under those circumstances, to find that the person lacked the requisite intent to commit the offense and to vacate the conviction as …",
+  "k": [
+   "intimate partner violence",
+   "intimate partner",
+   "victim",
+   "human trafficking"
+  ],
+  "sc": 6.0,
+  "rs": {}
+ },
+ {
   "id": "202520260AB779",
   "m": "AB 779",
   "session": "2025-26",
@@ -1619,6 +1517,55 @@
   "rs": {}
  },
  {
+  "id": "202520260SB623",
+  "m": "SB 623",
+  "session": "2025-26",
+  "l": "direct",
+  "s": "Automobile accidents: civil actions: transportation network companies.",
+  "t": "An act to add Section 3333.9 to the Civil Code, and to amend Section 5445.2 of, and to add Section 5451 to, the Public Utilities Code, relating to transportation.",
+  "a": [
+   "health",
+   "immigration"
+  ],
+  "p": [
+   "disability",
+   "faith",
+   "immigrant_vawa",
+   "women_gender"
+  ],
+  "v": "Chaptered",
+  "vid": "20250SB62394CHP",
+  "d": "2026-06-25",
+  "u": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB623",
+  "x": "(1) Existing law provides that in an action for the breach of an obligation not arising from contract, the measure of damages, except as provided, is the amount that will compensate for all the detriment proximately caused thereby, whether it could have been anticipated or not. This bill, with respect to a civil case, claim, action, or arbitration against a network company, its subsidiary, or an app-based driver, as defined, arising from an automobile accident, would, except as specified, prohibit the maximum recovery of a plaintiff for damages for any medical expense for services rendered by a lien-based provider, as defined, from exceeding the 70th percentile of FAIR Health, Inc.’s billed …",
+  "k": [
+   "domestic violence",
+   "human trafficking",
+   "immigra",
+   "immigration status",
+   "health care"
+  ],
+  "sc": 6.0,
+  "rs": {
+   "disability": {
+    "w": "disability",
+    "q": "…entitled to full and equal accommodations in all business establishments of every kind whatsoever, regardless of their sex, race, color, religion, ancestry, national origin, disability, medical condition, genetic information, marital status, sexual orientation, citizenship, primary language, or immigration status. This bill would provide that notwithstanding…"
+   },
+   "immigrant_vawa": {
+    "w": "immigration",
+    "q": "…race, color, religion, ancestry, national origin, disability, medical condition, genetic information, marital status, sexual orientation, citizenship, primary language, or immigration status. This bill would provide that notwithstanding that act, a transportation network company or charter-party carrier of passengers, as defined, may allow a woman passenger…"
+   },
+   "women_gender": {
+    "w": "woman",
+    "q": "…immigration status. This bill would provide that notwithstanding that act, a transportation network company or charter-party carrier of passengers, as defined, may allow a woman passenger on its online-enabled application or platform or a participating woman driver to indicate a preference to be matched with a woman driver or woman passenger, respectively,…"
+   },
+   "faith": {
+    "w": "religion",
+    "q": "…the jurisdiction of this state are entitled to full and equal accommodations in all business establishments of every kind whatsoever, regardless of their sex, race, color, religion, ancestry, national origin, disability, medical condition, genetic information, marital status, sexual orientation, citizenship, primary language, or immigration status.…"
+   }
+  }
+ },
+ {
   "id": "202520260AB1363",
   "m": "AB 1363",
   "session": "2025-26",
@@ -1639,6 +1586,31 @@
    "protective order",
    "code section citation",
    "family code"
+  ],
+  "sc": 5.0,
+  "rs": {}
+ },
+ {
+  "id": "202520260AB2261",
+  "m": "AB 2261",
+  "session": "2025-26",
+  "l": "direct",
+  "s": "Protective orders.",
+  "t": "An act to amend Section 136.2 of the Penal Code, relating to protective orders.",
+  "a": [
+   "courts"
+  ],
+  "p": [],
+  "v": "Chaptered",
+  "vid": "20250AB226193CHP",
+  "d": "2026-09-27",
+  "u": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB2261",
+  "x": "Existing law allows the court to issue a protective order restraining a defendant from any contact with the victim if the defendant has been convicted of specified crimes, including a crime involving domestic violence, human trafficking, a crime in furtherance of a criminal street gang, or a registerable sex offense. This bill would additionally authorize the court to consider issuing an order restraining the defendant from contact with any person who is a member of the victim’s family, as defined, or household. By authorizing the issuance of protective orders in certain circumstances and the extension of certain protective orders, a violation of which is punishable as a crime, this bill …",
+  "k": [
+   "domestic violence",
+   "protective order",
+   "victim",
+   "human trafficking"
   ],
   "sc": 5.0,
   "rs": {}
@@ -1745,34 +1717,6 @@
   "rs": {}
  },
  {
-  "id": "202520260AB1656",
-  "m": "AB 1656",
-  "session": "2025-26",
-  "l": "direct",
-  "s": "Human trafficking case continuances.",
-  "t": "An act to amend Section 1050 of the Penal Code, relating to human trafficking.",
-  "a": [],
-  "p": [
-   "youth"
-  ],
-  "v": "Chaptered",
-  "vid": "20250AB165694CHP",
-  "d": "2026-09-30",
-  "u": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB1656",
-  "x": "Existing law makes a person who deprives or violates the personal liberty of another with the intent to obtain forced labor or services, or to effect or maintain a violation of various felony or misdemeanor offenses, including offenses relating to prostitution, child pornography, as specified, or extortion, as defined, guilty of human trafficking. Existing law makes a person who causes, induces, or persuades, or attempts to cause, induce, or persuade, a person who is a minor at the time of commission of the offense to engage in a commercial sex act, with the intent to effect or maintain a violation of various felony or misdemeanor offenses, also guilty of human trafficking. Existing law …",
-  "k": [
-   "domestic violence",
-   "human trafficking"
-  ],
-  "sc": 4.0,
-  "rs": {
-   "youth": {
-    "w": "minor",
-    "q": "…extortion, as defined, guilty of human trafficking. Existing law makes a person who causes, induces, or persuades, or attempts to cause, induce, or persuade, a person who is a minor at the time of commission of the offense to engage in a commercial sex act, with the intent to effect or maintain a violation of various felony or misdemeanor offenses, also…"
-   }
-  }
- },
- {
   "id": "202520260AB2052",
   "m": "AB 2052",
   "session": "2025-26",
@@ -1822,6 +1766,34 @@
   "rs": {}
  },
  {
+  "id": "202520260AB1656",
+  "m": "AB 1656",
+  "session": "2025-26",
+  "l": "direct",
+  "s": "Human trafficking case continuances.",
+  "t": "An act to amend Section 1050 of the Penal Code, relating to human trafficking.",
+  "a": [],
+  "p": [
+   "youth"
+  ],
+  "v": "Chaptered",
+  "vid": "20250AB165694CHP",
+  "d": "2026-09-30",
+  "u": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB1656",
+  "x": "Existing law makes a person who deprives or violates the personal liberty of another with the intent to obtain forced labor or services, or to effect or maintain a violation of various felony or misdemeanor offenses, including offenses relating to prostitution, child pornography, as specified, or extortion, as defined, guilty of human trafficking. Existing law makes a person who causes, induces, or persuades, or attempts to cause, induce, or persuade, a person who is a minor at the time of commission of the offense to engage in a commercial sex act, with the intent to effect or maintain a violation of various felony or misdemeanor offenses, also guilty of human trafficking. Existing law …",
+  "k": [
+   "domestic violence",
+   "human trafficking"
+  ],
+  "sc": 3.0,
+  "rs": {
+   "youth": {
+    "w": "minor",
+    "q": "…extortion, as defined, guilty of human trafficking. Existing law makes a person who causes, induces, or persuades, or attempts to cause, induce, or persuade, a person who is a minor at the time of commission of the offense to engage in a commercial sex act, with the intent to effect or maintain a violation of various felony or misdemeanor offenses, also…"
+   }
+  }
+ },
+ {
   "id": "202520260SB1246",
   "m": "SB 1246",
   "session": "2025-26",
@@ -1839,7 +1811,7 @@
    "domestic violence",
    "human trafficking"
   ],
-  "sc": 4.0,
+  "sc": 3.0,
   "rs": {}
  },
  {
@@ -2034,49 +2006,11 @@
    "grant program",
    "hotline"
   ],
-  "sc": 9.0,
+  "sc": 8.0,
   "rs": {
    "youth": {
     "w": "minor",
     "q": "…$10,000 or as a felony by imprisonment in the county jail for 16 months or 2 or 3 years. This bill would additionally make that increased punishment applicable if the solicited minor was more than 3 years younger than the defendant at the time of the offense. The bill would require a defendant subject to that increased punishment, if granted probation,…"
-   }
-  }
- },
- {
-  "id": "202720280AB16",
-  "m": "AB 16",
-  "session": "2027-28",
-  "l": "indirect",
-  "s": "Survivors of gun violence: pilot program.",
-  "t": "An act relating to gun violence.",
-  "a": [
-   "benefits",
-   "firearms",
-   "health",
-   "privacy"
-  ],
-  "p": [
-   "youth"
-  ],
-  "v": "Introduced",
-  "vid": "20270AB1699INT",
-  "d": "2026-12-07",
-  "u": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB16",
-  "x": "Existing law generally provides for the compensation of victims and derivative victims of specified types of crimes by the California Victim Compensation Board from the Restitution Fund, a continuously appropriated fund, for specified losses suffered as a result of those crimes. Existing law sets forth eligibility requirements and limits on the amount of compensation that the board may award, and requires the application for compensation to be verified under penalty of perjury. This bill would state the intent of the Legislature to enact legislation establishing a pilot program, administered by the State Department of Health Care Services, to provide grants to fund mental health and …",
-  "k": [
-   "victim",
-   "survivor",
-   "gun",
-   "victim compensation",
-   "personal information",
-   "health care",
-   "mental health"
-  ],
-  "sc": 7.0,
-  "rs": {
-   "youth": {
-    "w": "youth",
-    "q": "…legislation establishing a pilot program, administered by the State Department of Health Care Services, to provide grants to fund mental health and counseling services for youth survivors of gun violence and to reduce barriers to accessing these services. The bill would further state the intent of the Legislature to enact legislation establishing…"
    }
   }
  },
@@ -2106,35 +2040,6 @@
    "ammunition",
    "gun violence restraining order",
    "mental health",
-   "juvenile court"
-  ],
-  "sc": 7.0,
-  "rs": {}
- },
- {
-  "id": "202520260AB2451",
-  "m": "AB 2451",
-  "session": "2025-26",
-  "l": "indirect",
-  "s": "Dependency: victims of human trafficking.",
-  "t": "An act to amend Sections 300, 306, 16501.1, 16501.35, 16501.45, 16524.6, 16524.7, 16524.8, 16524.9, and 16524.10 of, and to repeal Section 16524.11 of, the Welfare and Institutions Code, relating to human trafficking.",
-  "a": [
-   "child_welfare",
-   "housing"
-  ],
-  "p": [],
-  "v": "Introduced",
-  "vid": "20250AB245199INT",
-  "d": "2026-02-20",
-  "u": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB2451",
-  "x": "Existing law defines human trafficking to include both sex trafficking and labor trafficking. Existing law allows a child who is sexually trafficked, or who receives food or shelter in exchange for, or who is paid to perform, sexual acts, and whose parent or guardian has failed or was unable to protect the child, to be adjudged a dependent of the juvenile court. This bill would instead authorize a child who is or was a victim of human trafficking, and whose parent or guardian has failed or was unable to protect the child, to be adjudged a dependent of the juvenile court, thereby expanding the bases on which a child can be adjudged a dependent child of the juvenile court to explicitly …",
-  "k": [
-   "victim",
-   "human trafficking",
-   "shelter",
-   "child welfare",
-   "dependency",
-   "foster",
    "juvenile court"
   ],
   "sc": 7.0,
@@ -2599,44 +2504,6 @@
   }
  },
  {
-  "id": "202520260SB334",
-  "m": "SB 334",
-  "session": "2025-26",
-  "l": "indirect",
-  "s": "Pupil instruction: sexual harassment, sexual assault, and sexual abuse prevention: safety.",
-  "t": "An act to amend Section 51934 of, to add Sections 221.62 and 33546.6 to, and to add Article 9 (commencing with Section 49398) to Chapter 8 of Part 27 of Division 4 of Title 2 of, the Education Code, relating to pupil instruction.",
-  "a": [
-   "education"
-  ],
-  "p": [
-   "disability",
-   "youth"
-  ],
-  "v": "Amended Assembly",
-  "vid": "20250SB33495AMD",
-  "d": "2025-07-07",
-  "u": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB334",
-  "x": "(1) Existing federal law, known as Title IX, prohibits a person, on the basis of sex, from being excluded from participation in, being denied the benefits of, or being subject to discrimination under, any education program or activity receiving federal financial assistance. Existing state law, the Sex Equity in Education Act, requires public schools, private schools that receive federal funds and are subject to the requirements of Title IX, school districts, county offices of education, and charter schools to post in a prominent and conspicuous location on their internet websites specified information relating to Title IX. This bill would require the State Department of Education to, on or …",
-  "k": [
-   "abuse",
-   "sexual assault",
-   "human trafficking",
-   "harassment",
-   "title ix"
-  ],
-  "sc": 5.0,
-  "rs": {
-   "youth": {
-    "w": "Youth",
-    "q": "…Quality Commission and requires the commission to, among other things, recommend curriculum frameworks to the State Board of Education. Existing law, the California Healthy Youth Act, requires school districts, charter schools, county boards of education, county superintendents of schools, the California School for the Deaf, and the California School…"
-   },
-   "disability": {
-    "w": "Deaf",
-    "q": "…the California Healthy Youth Act, requires school districts, charter schools, county boards of education, county superintendents of schools, the California School for the Deaf, and the California School for the Blind to ensure that all pupils in grades 7 to 12, inclusive, receive comprehensive sexual health education and human immunodeficiency…"
-   }
-  }
- },
- {
   "id": "202520260AB1100",
   "m": "AB 1100",
   "session": "2025-26",
@@ -2733,32 +2600,6 @@
   }
  },
  {
-  "id": "202520260AB1961",
-  "m": "AB 1961",
-  "session": "2025-26",
-  "l": "indirect",
-  "s": "Civil actions: protective orders: workplace violence.",
-  "t": "An act to amend Section 527.8 of the Code of Civil Procedure, relating to protective orders.",
-  "a": [
-   "courts",
-   "employment"
-  ],
-  "p": [],
-  "v": "Chaptered",
-  "vid": "20250AB196193CHP",
-  "d": "2026-09-30",
-  "u": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB1961",
-  "x": "Existing law authorizes an employer or collective bargaining representative of an employee who has suffered harassment, unlawful violence, or a credible threat of violence from any individual, to seek a workplace violence restraining order on behalf of the employee and, at the discretion of the court, any number of other employees at the workplace or at other workplaces of the employer. Existing law authorizes one or more representative parties to bring suit for the benefit of a class of parties if the question is one of a common or general interest, of many persons, or when the parties are numerous, and it is impracticable to bring them all before the court. This bill would authorize an …",
-  "k": [
-   "protective order",
-   "restraining order",
-   "harassment",
-   "workplace"
-  ],
-  "sc": 4.0,
-  "rs": {}
- },
- {
   "id": "202520260AB2179",
   "m": "AB 2179",
   "session": "2025-26",
@@ -2804,31 +2645,6 @@
    "intimidat",
    "harassment",
    "student"
-  ],
-  "sc": 4.0,
-  "rs": {}
- },
- {
-  "id": "202520260AB2384",
-  "m": "AB 2384",
-  "session": "2025-26",
-  "l": "indirect",
-  "s": "Crimes: records: sealing.",
-  "t": "An act to add Section 1203.48 to the Penal Code, relating to crimes.",
-  "a": [
-   "courts"
-  ],
-  "p": [],
-  "v": "Amended Assembly",
-  "vid": "20250AB238497AMD",
-  "d": "2026-05-18",
-  "u": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB2384",
-  "x": "Existing law allows a person who was arrested or convicted of a nonviolent offense while they were a victim of human trafficking to petition the court, under penalty of perjury, for vacatur relief. Existing law requires a court that issues an order for relief pursuant to these provisions to also order specified law enforcement agencies to seal and destroy their records of the offense. This bill would authorize a person who has suffered an arrest for, or was charged with, any offense that did not result in conviction or who was convicted of an eligible offense, as defined, to petition the court to have their records of that conviction, charge, or arrest sealed if 4 years have elapsed since …",
-  "k": [
-   "victim",
-   "human trafficking",
-   "probation",
-   "diversion"
   ],
   "sc": 4.0,
   "rs": {}
@@ -2905,32 +2721,6 @@
   }
  },
  {
-  "id": "202520260AB394",
-  "m": "AB 394",
-  "session": "2025-26",
-  "l": "indirect",
-  "s": "Public transportation providers.",
-  "t": "An act to amend Section 527.8 of the Code of Civil Procedure, and to amend Section 243.3 of the Penal Code, relating to public transportation.",
-  "a": [
-   "courts",
-   "employment"
-  ],
-  "p": [],
-  "v": "Chaptered",
-  "vid": "20250AB39492CHP",
-  "d": "2025-10-01",
-  "u": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB394",
-  "x": "Existing law defines a battery as any willful and unlawful use of force or violence upon the person of another. Existing law provides that when a battery is committed against the person of an operator, driver, or passenger on a bus, taxicab, streetcar, cable car, trackless trolley, or other motor vehicle, as specified, and the person who commits the offense knows or reasonably should know that the victim is engaged in the performance of their duties, the penalty is imprisonment in a county jail not exceeding one year, a fine not exceeding $10,000, or both the fine and imprisonment. Existing law also provides that if the victim is injured, the offense would be punished by a fine not …",
-  "k": [
-   "restraining order",
-   "victim",
-   "harassment",
-   "workplace"
-  ],
-  "sc": 4.0,
-  "rs": {}
- },
- {
   "id": "202520260AB406",
   "m": "AB 406",
   "session": "2025-26",
@@ -2951,31 +2741,6 @@
    "abuse",
    "time off",
    "code section citation"
-  ],
-  "sc": 4.0,
-  "rs": {}
- },
- {
-  "id": "202520260AB704",
-  "m": "AB 704",
-  "session": "2025-26",
-  "l": "indirect",
-  "s": "Criminal records: destruction.",
-  "t": "An act to add Section 1203.48 to the Penal Code, relating to criminal records.",
-  "a": [
-   "courts"
-  ],
-  "p": [],
-  "v": "Amended Assembly",
-  "vid": "20250AB70498AMD",
-  "d": "2025-03-20",
-  "u": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB704",
-  "x": "Existing law allows a person who was arrested or convicted of a nonviolent offense while they were a victim of human trafficking to petition the court, under penalty of perjury, for vacatur relief. Existing law requires a court that issues an order for relief pursuant to these provisions to also order specified law enforcement agencies to seal and destroy their records of the offense. This bill would authorize a person arrested for or convicted of an eligible offense, as defined, before the person was 26 years of age to petition the court to have their records of that conviction or arrest sealed and destroyed if 4 years have elapsed since the date on which the person was arrested or …",
-  "k": [
-   "victim",
-   "human trafficking",
-   "sentenc",
-   "probation"
   ],
   "sc": 4.0,
   "rs": {}
@@ -3076,31 +2841,6 @@
   }
  },
  {
-  "id": "202520260SB1022",
-  "m": "SB 1022",
-  "session": "2025-26",
-  "l": "indirect",
-  "s": "Human trafficking: California Multidisciplinary Alliance to Stop Trafficking Act.",
-  "t": "An act to add Title 6.7 (commencing with Section 13990) to Part 4 of the Penal Code, relating to human trafficking.",
-  "a": [
-   "services"
-  ],
-  "p": [],
-  "v": "Amended Assembly",
-  "vid": "20250SB102295AMD",
-  "d": "2026-06-15",
-  "u": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB1022",
-  "x": "Under existing law, a person who deprives or violates the personal liberty of another with the intent to obtain forced labor or services, or for the purpose of prostitution or sexual exploitation, is guilty of the crime of human trafficking and subject to imprisonment. This bill would, upon appropriation by the Legislature, establish the California Multidisciplinary Alliance to Stop Trafficking Act (California MAST) task force to review collaborative models between governmental and nongovernmental organizations for protecting victims and survivors of trafficking, among other related duties. The task force would be composed of specified state officials or their designees and specified …",
-  "k": [
-   "victim",
-   "survivor",
-   "human trafficking",
-   "office of emergency services"
-  ],
-  "sc": 4.0,
-  "rs": {}
- },
- {
   "id": "202520260SB124",
   "m": "SB 124",
   "session": "2025-26",
@@ -3126,29 +2866,42 @@
   "rs": {}
  },
  {
-  "id": "202520260SB848",
-  "m": "SB 848",
+  "id": "202520260SB334",
+  "m": "SB 334",
   "session": "2025-26",
   "l": "indirect",
-  "s": "Pupil safety: school employee misconduct: child abuse prevention.",
-  "t": "An act to amend Sections 32280, 32281, 32282, 44010, 44242.5, 44830.1, 44939.5, and 51950 of, to amend, repeal, and add Section 44691 of, to add Sections 44051 and 44052 to, and to add Article 10 (commencing with Section 32100) to Chapter 1 of Part 19 of Division 1 of Title 1 of, the Education Code, and to amend Section 11165.7 of the Penal Code, relating to pupil safety.",
+  "s": "Pupil instruction: sexual harassment, sexual assault, and sexual abuse prevention: safety.",
+  "t": "An act to amend Section 51934 of, to add Sections 221.62 and 33546.6 to, and to add Article 9 (commencing with Section 49398) to Chapter 8 of Part 27 of Division 4 of Title 2 of, the Education Code, relating to pupil instruction.",
   "a": [
-   "courts"
+   "education"
   ],
-  "p": [],
-  "v": "Chaptered",
-  "vid": "20250SB84891CHP",
-  "d": "2025-10-07",
-  "u": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB848",
-  "x": "(1) Under existing law, each school district and county office of education is responsible for the overall development, as specified, of a comprehensive school safety plan for each of its schools operating kindergarten or any of grades 1 to 12, inclusive. Existing law requires that the plan include, among other things, child abuse reporting procedures, as specified. This bill would require a comprehensive school plan to instead include child abuse or neglect reporting procedures and would additionally require a comprehensive school safety plan, when it is next reviewed and updated, or by no later than July 1, 2026, to include procedures specifically designed to address the supervision and …",
+  "p": [
+   "disability",
+   "youth"
+  ],
+  "v": "Amended Assembly",
+  "vid": "20250SB33495AMD",
+  "d": "2025-07-07",
+  "u": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB334",
+  "x": "(1) Existing federal law, known as Title IX, prohibits a person, on the basis of sex, from being excluded from participation in, being denied the benefits of, or being subject to discrimination under, any education program or activity receiving federal financial assistance. Existing state law, the Sex Equity in Education Act, requires public schools, private schools that receive federal funds and are subject to the requirements of Title IX, school districts, county offices of education, and charter schools to post in a prominent and conspicuous location on their internet websites specified information relating to Title IX. This bill would require the State Department of Education to, on or …",
   "k": [
    "abuse",
+   "sexual assault",
    "human trafficking",
-   "violent crime",
-   "probation"
+   "harassment",
+   "title ix"
   ],
   "sc": 4.0,
-  "rs": {}
+  "rs": {
+   "youth": {
+    "w": "Youth",
+    "q": "…Quality Commission and requires the commission to, among other things, recommend curriculum frameworks to the State Board of Education. Existing law, the California Healthy Youth Act, requires school districts, charter schools, county boards of education, county superintendents of schools, the California School for the Deaf, and the California School…"
+   },
+   "disability": {
+    "w": "Deaf",
+    "q": "…the California Healthy Youth Act, requires school districts, charter schools, county boards of education, county superintendents of schools, the California School for the Deaf, and the California School for the Blind to ensure that all pupils in grades 7 to 12, inclusive, receive comprehensive sexual health education and human immunodeficiency…"
+   }
+  }
  },
  {
   "id": "202520260AB1566",
@@ -3170,30 +2923,6 @@
    "victim",
    "abuse",
    "shelter"
-  ],
-  "sc": 3.0,
-  "rs": {}
- },
- {
-  "id": "202520260AB1918",
-  "m": "AB 1918",
-  "session": "2025-26",
-  "l": "indirect",
-  "s": "Human trafficking: body art practitioners.",
-  "t": "An act to amend Section 52.6 of the Civil Code, relating to human trafficking.",
-  "a": [
-   "services"
-  ],
-  "p": [],
-  "v": "Chaptered",
-  "vid": "20250AB191894CHP",
-  "d": "2026-09-30",
-  "u": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB1918",
-  "x": "Existing law requires certain businesses or establishments to post a notice relating to slavery and human trafficking, including hotlines and available services and support information. Existing law requires certain businesses or establishments to provide certain employees at least 20 minutes of training on human trafficking, as specified. Under existing law, the training must cover certain subjects, including how to recognize human trafficking. The training may also include information and material utilized by private nonprofit organizations that represent the interests of human trafficking victims and the Department of Justice, among other things. This bill would additionally require body …",
-  "k": [
-   "victim",
-   "human trafficking",
-   "hotline"
   ],
   "sc": 3.0,
   "rs": {}
@@ -3255,30 +2984,6 @@
   "rs": {}
  },
  {
-  "id": "202520260AB464",
-  "m": "AB 464",
-  "session": "2025-26",
-  "l": "indirect",
-  "s": "Sexual assault in prison.",
-  "t": "An act to amend Section 352.1 of the Code of Civil Procedure, and to amend Section 2639 of, and to add Article 4 (commencing with Section 2646) to Chapter 3 of Title 1 of Part 3 of, the Penal Code, relating to prisons.",
-  "a": [
-   "courts"
-  ],
-  "p": [],
-  "v": "Enrolled",
-  "vid": "20250AB46494ENR",
-  "d": "2026-09-01",
-  "u": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB464",
-  "x": "(1) Existing law tolls the periods of limitation to bring specific civil actions for up to 2 years, if during that time that the claimant is imprisoned on a criminal charge, as specified. However, under existing law these tolling provisions do not apply to an action brought against a public entity or public employee, as specified. This bill would, notwithstanding any other law, provide that the period for bringing an action for sexual assault against a public entity or public employee that is alleged to have occurred while the claimant was imprisoned on a criminal charge, or in execution under the sentence of a criminal court, is tolled during the entire period of the claimant’s …",
-  "k": [
-   "abuse",
-   "sexual assault",
-   "sentenc"
-  ],
-  "sc": 3.0,
-  "rs": {}
- },
- {
   "id": "202520260AB871",
   "m": "AB 871",
   "session": "2025-26",
@@ -3310,25 +3015,26 @@
   }
  },
  {
-  "id": "202520260SB337",
-  "m": "SB 337",
+  "id": "202520260SB1022",
+  "m": "SB 1022",
   "session": "2025-26",
   "l": "indirect",
-  "s": "Prisons.",
-  "t": "An act to amend Sections 289.6, 2639, and 6065 of, and to add Sections 2608, 2610, 2635.1, 5003.7, 6054, and 6126.1 to, the Penal Code, relating to prisons.",
+  "s": "Human trafficking: California Multidisciplinary Alliance to Stop Trafficking Act.",
+  "t": "An act to add Title 6.7 (commencing with Section 13990) to Part 4 of the Penal Code, relating to human trafficking.",
   "a": [
-   "courts"
+   "services"
   ],
   "p": [],
-  "v": "Chaptered",
-  "vid": "20250SB33792CHP",
-  "d": "2026-09-27",
-  "u": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB337",
-  "x": "(1) Existing law establishes the Department of Corrections and Rehabilitation (department) and sets forth its powers and duties regarding the administration of correctional facilities and the care and custody of inmates. Existing law requires law enforcement agencies to consider specified best practices when establishing policies and procedures for downloading and storing data from body-worn cameras, including, among other things, prohibiting the unauthorized use, duplication, or distribution of the data, and establishing storage periods for evidentiary and nonevidentiary data, as defined. This bill would require the department, by July 1, 2027, to establish policies and procedures that …",
+  "v": "Amended Assembly",
+  "vid": "20250SB102295AMD",
+  "d": "2026-06-15",
+  "u": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB1022",
+  "x": "Under existing law, a person who deprives or violates the personal liberty of another with the intent to obtain forced labor or services, or for the purpose of prostitution or sexual exploitation, is guilty of the crime of human trafficking and subject to imprisonment. This bill would, upon appropriation by the Legislature, establish the California Multidisciplinary Alliance to Stop Trafficking Act (California MAST) task force to review collaborative models between governmental and nongovernmental organizations for protecting victims and survivors of trafficking, among other related duties. The task force would be composed of specified state officials or their designees and specified …",
   "k": [
-   "abuse",
-   "harassment",
-   "sentenc"
+   "victim",
+   "survivor",
+   "human trafficking",
+   "office of emergency services"
   ],
   "sc": 3.0,
   "rs": {}

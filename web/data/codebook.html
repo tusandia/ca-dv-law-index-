@@ -78,6 +78,43 @@ bill text. Code <strong>what the law does</strong>, not what its author says it 
 <li><strong>Forms of abuse from other sources lose weight.</strong> Dowry, transnational abandonment and immigration-related abuse (Bhandari 2025; Tabibi et al. 2018) aren't in these four sources, so they now count 1 each, as supporting terms. They no longer make a bill direct on their own, but they still count toward route (d).</li>
 </ol>
 <p>Effect on 2025–26 (summaries only): direct stays 59 (54 by core name, 5 by statutory term); indirect goes from 73 to 46, mostly bills whose only signal was "victim."</p>
+<h3>Revisions from hand-coding</h3>
+<p>Changes made after comparing the tool with the hand-coded sample. Each one
+follows a pattern in the coder's labels and notes, not a single bill. Rows used
+to make a change can't also test it, so scores on those rows are optimistic;
+rows coded afterward are the held-out check.</p>
+<table>
+<thead>
+<tr>
+<th>Date</th>
+<th>Based on</th>
+<th>Change</th>
+<th>Effect on the coded rows</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2026-12-10</td>
+<td>rows 1–65</td>
+<td>"human trafficking" no longer counts as victim/safety language (weight 0): trafficking alone isn't DV in the coding (AB 1918, AB 704, AB 2384).</td>
+<td>3 false alarms removed; 1 bill coded <code>direct</code> (AB 2451) lost</td>
+</tr>
+<tr>
+<td>2026-12-10</td>
+<td>rows 1–65</td>
+<td>"bail", "sentenc*", "probation", "diversion" tag the Courts area but no longer count toward <code>indirect</code> (new kind <code>area_tag</code>): criminal procedure plus "victim" isn't a survivor law in the coding (AB 2727).</td>
+<td>precision up, no relevant bill lost</td>
+</tr>
+<tr>
+<td>2026-12-10</td>
+<td>rows 1–65</td>
+<td>"workplace" tags Employment but no longer counts toward <code>indirect</code>: workplace-violence restraining orders aren't DV (AB 394, AB 1961).</td>
+<td>2 false alarms removed</td>
+</tr>
+</tbody>
+</table>
+<p>Rows 1–65 after these changes: relevant precision 0.67 → 0.83, recall 0.94 → 0.88;
+direct unchanged at 0.85 / 0.79. Across all 4,262 bills, see the "Latest changes" log on the website.</p>
 <h2>2. <code>areas</code> (any that apply, separated by <code>;</code>)</h2>
 <p>Code every area the law <em>changes</em> for survivors. Use these exact codes so they
 can be compared with the tool's predictions:</p>
