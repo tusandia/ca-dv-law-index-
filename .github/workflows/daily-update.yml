@@ -99,17 +99,20 @@ jobs:
         working-directory: dv_index
         run: python news.py ${{ inputs.reset_news && '--reset' || '' }}
 
-      - name: Update the review report
+      - name: Copy visitor reviews and update the review report
         if: steps.when.outputs.skip != 'true'
         working-directory: dv_index
-        run: python review_report.py
+        run: |
+          python pull_visitor_reviews.py
+          python review_report.py
 
       - name: Commit changed data
         if: steps.when.outputs.skip != 'true'
         run: |
           git config user.name "dv-index-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add web/data dv_index/results/review_report.md
+          git add web/data dv_index/results/review_report.md dv_index/lexicon.csv
+          [ -f dv_index/reference/tuning_log.json ] && git add dv_index/reference/tuning_log.json
           if git diff --cached --quiet; then
             echo "No data changes today."
           else

@@ -128,6 +128,8 @@ def main():
     p.add_argument("--full", action="store_true", help="rebuild from the whole session files")
     p.add_argument("--session", type=int, nargs="+", default=None,
                    help="first year of each session to rebuild (default: the current and the previous session)")
+    p.add_argument("--no-tune", action="store_true",
+                   help="with --full: don't let human labels adjust the lexicon first (see auto_tune.py)")
     p.add_argument("--force", action="store_true",
                    help="save a full rebuild even if it would drop more than half of the flagged bills")
     p.add_argument("--zip", nargs="+", help="use these pubinfo zips instead of downloading (for testing)")
@@ -190,6 +192,13 @@ def main():
         if kept:
             print(f"kept {len(kept)} bills from sessions with no session-file data: "
                   f"{sorted({b[:8] for b in kept})}")
+    if args.full and not args.no_tune and not bills.empty:
+        # Learn from human labels (coded sample + website reviews) before re-scoring.
+        from auto_tune import tune
+        texts = dict(zip(bills["bill_id"], bills["title"].fillna("") + "\n" + bills["subject"].fillna("")
+                         + "\n" + bills["digest"].fillna("")))
+        if tune(texts, dt.date.fromisoformat(args.today)):
+            lexicon = load_lexicon()
     log = apply(bills, state, flagged, args.today, lexicon, args.full)
 
     if args.full:  # log against what the site showed before (nothing, on a first build)

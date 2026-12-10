@@ -24,10 +24,21 @@ RANK = {"none": 0, "indirect": 1, "direct": 2}
 
 
 def main():
-    reviews = json.loads((DATA / "reviews.json").read_text()) if (DATA / "reviews.json").exists() else []
+    load = lambda n: json.loads((DATA / n).read_text()) if (DATA / n).exists() else []  # noqa: E731
+    owner = [dict(r, source="owner") for r in load("reviews.json")]
+    visitor = [dict(r, source="visitor", date=r.get("time", "")[:10]) for r in load("visitor_reviews.json")]
+    visitor.sort(key=lambda r: r.get("time", ""))
+    reviews = owner + visitor
+    # Same rule as the site: the owner's latest review wins; otherwise the latest visitor review.
     latest = {}
-    for r in reviews:
-        latest[r["id"]] = r                       # later entries win
+    for r in visitor:
+        latest[r["id"]] = r
+    for r in owner:
+        latest[r["id"]] = r
+    bills = {b["id"]: b for b in load("bills.json")}
+    for r in latest.values():          # visitor reviews don't carry the matched terms
+        if not r.get("terms") and r["id"] in bills:
+            r["terms"] = bills[r["id"]]["k"]
     rows = list(latest.values())
     down = [r for r in rows if RANK[r["to"]] < RANK[r["from"]]]
     up = [r for r in rows if RANK[r["to"]] > RANK[r["from"]]]
@@ -40,10 +51,11 @@ def main():
             stats[t][kind] += 1
 
     lines = ["# What the reviews teach", "",
-             f"{len(reviews)} review(s) saved; {len(rows)} bill(s) reviewed: "
+             f"{len(reviews)} review(s) saved ({len(owner)} by the owner, {len(visitor)} by visitors); "
+             f"{len(rows)} bill(s) reviewed: "
              f"{len(down)} lowered, {len(up)} raised, {len(same)} confirmed.", ""]
     if not rows:
-        lines.append("No reviews yet. Sign in on the website (Reviewer sign-in, above the bill list) to start.")
+        lines.append("No reviews yet. Anyone can click Review on a bill on the website.")
     else:
         lines += ["## Terms behind overridden labels", "",
                   "A term that often appears in bills you lower, and rarely in bills you confirm, is a candidate "
@@ -58,9 +70,10 @@ def main():
         for title, group in (("Lowered", down), ("Raised", up), ("Confirmed", same)):
             if not group:
                 continue
-            lines += ["", f"## {title} ({len(group)})", "", "| Bill | Tool → you | Reason | Date | By |", "|---|---|---|---|---|"]
+            lines += ["", f"## {title} ({len(group)})", "", "| Bill | Tool → review | Comment | Date | By |", "|---|---|---|---|---|"]
             for r in sorted(group, key=lambda r: r["date"], reverse=True):
-                lines.append(f"| {r['m']} | {r['from']} → {r['to']} | {r.get('why', '').replace('|', '/')} | {r['date']} | {r.get('by', '')} |")
+                who = r.get("by") or "owner" if r["source"] == "owner" else "visitor"
+                lines.append(f"| {r['m']} | {r['from']} → {r['to']} | {r.get('why', '').replace('|', '/')} | {r['date']} | {who} |")
     out = HERE / "results" / "review_report.md"
     out.parent.mkdir(exist_ok=True)
     out.write_text("\n".join(lines) + "\n", encoding="utf-8")

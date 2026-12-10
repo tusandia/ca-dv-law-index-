@@ -59,6 +59,33 @@ rows coded afterward are the held-out check.
 Rows 1–65 after these changes: relevant precision 0.67 → 0.83, recall 0.94 → 0.88;
 direct unchanged at 0.85 / 0.79. Across all 4,262 bills, see the "Latest changes" log on the website.
 
+### Automatic tuning from human labels
+
+Every label a person gives is training data: the hand-coded sample and every
+review on the website. The latest review wins over a coded label, and the
+owner's reviews win over visitors'. Each weekly full rebuild runs
+`auto_tune.py` before re-scoring the bills:
+
+- For each term, it counts how often bills containing the term got a label the
+  person rejected: flagged but labeled *none* (a false alarm), or unflagged but
+  labeled relevant (a miss). Rates are smoothed as (k+1)/(n+2), so a few labels
+  can't move a term.
+- A term moves **one step** only with at least **5** labeled bills on that side
+  and a smoothed rate of at least **0.65**. One step means a weight −1 or +1, or
+  an impact-area term switching between counting toward `indirect` and tag-only.
+  After a move, the term waits **28 days** before it can move again. At most **3**
+  terms move per week.
+- **Protected terms never move automatically:** core names for DV, statutory
+  terms, and the relationship + abuse patterns. Changing those is a codebook
+  decision.
+- Every move is noted on the term's row in `lexicon.csv` and logged with its
+  evidence in `reference/tuning_log.json`. To undo one, edit the row back and
+  delete the log entry.
+
+Because tuning uses the coded sample, scores on that sample become optimistic
+over time. Keep a held-out set (rows coded after a change) for the evaluation
+you report.
+
 ## 2. `areas` (any that apply, separated by `;`)
 
 Code every area the law *changes* for survivors. Use these exact codes so they

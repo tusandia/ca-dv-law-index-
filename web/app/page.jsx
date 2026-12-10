@@ -1,13 +1,15 @@
 import CaliforniaExplorer from "@/components/CaliforniaExplorer";
-import { getBills, getGaps, getMeta, getRelated, getReviews, getUpdates } from "@/lib/data";
-import { latestReviews } from "@/lib/reviews";
+import { getBills, getConfig, getGaps, getMeta, getRelated, getReviews, getUpdates, getVisitorReviews } from "@/lib/data";
+import { combineReviews, normalizeVisitor } from "@/lib/reviews";
 import { fmtDate } from "@/lib/labels";
 
 export default function CaliforniaPage() {
   const meta = getMeta();
   const toolBills = getBills();
   const reviews = getReviews();
-  const latest = latestReviews(reviews);
+  const visitorReviews = getVisitorReviews();
+  const endpoint = getConfig().review_endpoint || "";
+  const latest = combineReviews(reviews, normalizeVisitor(visitorReviews));
   // Counts use the reviewer's label where there is one; bills reviewed as "none" are excluded.
   const bills = toolBills.map((b) => (latest[b.id] ? { ...b, l: latest[b.id].to } : b)).filter((b) => b.l !== "none");
   const nReviewed = Object.keys(latest).length;
@@ -23,7 +25,7 @@ export default function CaliforniaPage() {
             [bills.filter((b) => b.l === "direct").length, "direct"],
             [bills.filter((b) => b.l === "indirect").length, "indirect"],
             [meta.became_law ?? 0, "became law"],
-            ...(nReviewed ? [[nReviewed, "reviewed by hand"]] : []),
+            ...(nReviewed ? [[nReviewed, "reviewed"]] : []),
           ].map(([n, t]) => <div key={t}><b>{n}</b><span>{t}</span></div>)}
         </div>
         <p className="define">
@@ -33,8 +35,8 @@ export default function CaliforniaPage() {
           benefits, and use victim or safety language.
         </p>
         <p className="notice">
-          These labels are predictions from a keyword-and-theme tool, not yet checked against hand coding. Read the bill
-          before relying on a label.
+          Labels are predictions from a keyword-and-theme tool, except where someone has reviewed the bill: anyone can
+          click <b>Review</b> on a bill to correct its label. Read the bill before relying on a label.
         </p>
       </section>
 
@@ -59,7 +61,8 @@ export default function CaliforniaPage() {
         )}
       </section>
 
-      <CaliforniaExplorer bills={toolBills} related={getRelated()} reviews={reviews} />
+      <CaliforniaExplorer bills={toolBills} related={getRelated()} reviews={reviews}
+        visitorReviews={visitorReviews} endpoint={endpoint} />
 
       <section className="gaps" aria-labelledby="gaps-h">
         <h2 id="gaps-h">What the session didn&apos;t address</h2>
@@ -84,7 +87,7 @@ export default function CaliforniaPage() {
           <div><h3>Source</h3><p>The Legislature&apos;s official bulk data (downloads.leginfo.legislature.ca.gov). For each AB and SB bill, the tool reads the latest version&apos;s title, subject and Legislative Counsel&apos;s Digest.</p></div>
           <div><h3>Direct</h3><p>The bill names domestic, intimate partner, dating or family violence, or cites a section of the Domestic Violence Prevention Act (Family Code §§6200–6409).</p></div>
           <div><h3>Indirect</h3><p>The bill touches an impact area (housing, immigration, custody, firearms and so on) and uses victim or safety language. Some citations count on their own, such as Civil Code §1946.7, which lets victims end a lease.</p></div>
-          <div><h3>Updates</h3><p>Every morning the site reads the day&apos;s change files and re-flags any bill with a new version. Once a week it rebuilds from the full session file.</p></div>
+          <div><h3>Updates and learning</h3><p>Every morning the site reads the day&apos;s change files and re-flags any bill with a new version. Once a week it rebuilds from the full session files, after first adjusting term weights from people&apos;s labels: the hand-coded sample and every review on this site. Terms move one small step at a time, and only with consistent evidence.</p></div>
         </div>
       </section>
     </div>

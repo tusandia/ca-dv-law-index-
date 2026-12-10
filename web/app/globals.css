@@ -314,3 +314,4 @@ footer { color: var(--muted); font-size: 0.82rem; }
 :root { --danger: #b3261e; }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --danger: #f2a49c; } }
 :root[data-theme="dark"] { --danger: #f2a49c; }
+.btn-link { font: inherit; font-size: 0.82rem; background: none; border: 0; padding: 0; color: var(--muted); text-decoration: underline; cursor: pointer; margin-left: auto; }

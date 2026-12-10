@@ -195,6 +195,25 @@ def test_news_filter(tmp):
     assert news.judge(story, lex, california_source=True)[0] is not None
 
 
+def test_auto_tune_rules():
+    """One step at a time, enough evidence, protected terms and cooldown respected."""
+    import datetime as dt
+    import auto_tune as a
+    rows = [["term", "kind", "area", "weight", "note", "", "", "", "", "weight_rule"],
+            ["noisy*", "anchor", "", "2", "", "", "", "", "", "victim/safety language"],
+            ["domestic violence", "direct", "", "3", "", "", "", "", "", "core name for DV in 4/4 sources"],
+            ["landlord*", "area", "housing", "1", "", "", "", "", "", ""],
+            ["rare", "anchor", "", "1", "", "", "", "", "", ""]]
+    bad = {"flagged": 6, "false_alarm": 6, "unflagged": 0, "miss": 0, "bills": []}
+    stats = {"noisy*": bad, "domestic violence": bad, "landlord*": bad,
+             "rare": {"flagged": 2, "false_alarm": 2, "unflagged": 0, "miss": 0, "bills": []}}
+    today = dt.date(2026, 12, 13)
+    got = {c[1]: (c[2], c[3], c[4]) for c in a.propose(stats, rows, [], today)}
+    assert got == {"noisy*": ("lower", "anchor", "1"), "landlord*": ("lower", "area_tag", "1")}, got  # protected, too little evidence: no change
+    log = [{"date": "2026-12-01", "term": "noisy*"}]
+    assert "noisy*" not in {c[1] for c in a.propose(stats, rows, log, today)}   # cooldown
+
+
 if __name__ == "__main__":
     with tempfile.TemporaryDirectory() as d:
         tmp = Path(d)
@@ -204,4 +223,5 @@ if __name__ == "__main__":
         test_sample_evaluate_monitor(tmp)
         test_update_incremental(tmp)
         test_news_filter(tmp)
+        test_auto_tune_rules()
     print("all tests passed")

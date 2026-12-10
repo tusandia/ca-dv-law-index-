@@ -1,7 +1,8 @@
 "use client";
 
 import { useEffect, useMemo, useState } from "react";
-import { REPO, checkToken, getToken, latestReviews, saveReview, setToken } from "@/lib/reviews";
+import { REPO, checkToken, clientId, combineReviews, fetchVisitorReviews, getToken, normalizeVisitor, saveReview,
+  setToken, submitVisitorReview } from "@/lib/reviews";
 import { AREA_NAMES, ICONS, IDS, ID_NAME, fmtDate } from "@/lib/labels";
 
 const STAGES = ["Introduced", "Amended", "Enrolled", "Chaptered"];
@@ -16,14 +17,19 @@ function ReviewerBar({ token, login, onSignIn, onSignOut, status }) {
   if (token) {
     return (
       <div className="reviewer-bar on">
-        <span><b>Review mode</b>{login ? ` · signed in as ${login}` : ""}. Each bill has a Review button; saved reviews update the site in about two minutes.</span>
+        <span><b>Owner mode</b>{login ? ` · signed in as ${login}` : ""}. Your reviews take precedence over visitors&apos; and update the site in about two minutes.</span>
         {status && <span className="review-status" role="status">{status}</span>}
         <button type="button" className="btn-plain" onClick={onSignOut}>Sign out</button>
       </div>
     );
   }
   if (!open) {
-    return <div className="reviewer-bar"><button type="button" className="btn-plain" onClick={() => setOpen(true)}>Reviewer sign-in</button></div>;
+    return (
+      <div className="reviewer-bar">
+        {status && <span className="review-status" role="status">{status}</span>}
+        <button type="button" className="btn-link" onClick={() => setOpen(true)}>Owner sign-in</button>
+      </div>
+    );
   }
   const submit = async (e) => {
     e.preventDefault(); setBusy(true); setErr("");
@@ -32,7 +38,7 @@ function ReviewerBar({ token, login, onSignIn, onSignOut, status }) {
   };
   return (
     <form className="reviewer-bar signin" onSubmit={submit}>
-      <p><b>Reviewer sign-in.</b> Reviews are saved to the repository {REPO}, so you need a GitHub token that can edit it:</p>
+      <p><b>Owner sign-in.</b> For the site&apos;s owner: owner reviews take precedence over visitors&apos; and are saved to the repository {REPO}, so you need a GitHub token that can edit it:</p>
       <ol>
         <li>Open <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">GitHub → new fine-grained token</a>.</li>
         <li>Repository access: <b>Only select repositories</b> → {REPO.split("/")[1]}.</li>
@@ -191,11 +197,11 @@ function ReviewForm({ b, onSave, onCancel }) {
   const [why, setWhy] = useState("");
   const [busy, setBusy] = useState(false);
   const [err, setErr] = useState("");
+  const [trap, setTrap] = useState("");
   const submit = async (e) => {
     e.preventDefault();
-    if (!why.trim()) { setErr("Add a short reason: it's what the site learns from."); return; }
     setBusy(true); setErr("");
-    try { await onSave(b, to, why.trim()); } catch (x) { setErr(`Not saved: ${x.message}`); setBusy(false); }
+    try { await onSave(b, to, why.trim(), trap); } catch (x) { setErr(`Not saved: ${x.message}`); setBusy(false); }
   };
   return (
     <form className="review-form" onSubmit={submit}>
@@ -210,9 +216,12 @@ function ReviewForm({ b, onSave, onCancel }) {
         ))}
       </fieldset>
       <label className="review-why">
-        <span>Why?</span>
-        <textarea rows={3} value={why} onChange={(e) => setWhy(e.target.value)} id={`rv-why-${b.id}`}
-          placeholder="e.g. Workplace-violence order, not a domestic relationship." />
+        <span>Comment <span className="review-hint">(optional, shown on the site)</span></span>
+        <textarea rows={3} maxLength={1000} value={why} onChange={(e) => setWhy(e.target.value)} id={`rv-why-${b.id}`}
+          placeholder="Why? e.g. Workplace-violence order, not a domestic relationship." />
+      </label>
+      <label className="visually-hidden" aria-hidden="true">Website
+        <input tabIndex={-1} autoComplete="off" value={trap} onChange={(e) => setTrap(e.target.value)} name="website" />
       </label>
       {err && <p className="review-err" role="alert">{err}</p>}
       <div className="review-actions">
@@ -240,7 +249,8 @@ function Bill({ b, ids, reviewer, onSave }) {
       </div>
       {b.rv && (
         <p className="review-note">
-          <b>Reviewed {fmtDate(b.rv.date)}:</b> {b.rv.to === b.rv.from ? `confirmed ${b.rv.to}` : `${b.rv.from} → ${b.rv.to}`}.{" "}
+          <b>Reviewed by {String(b.rv.by || "").includes("owner") ? "the site owner" : "a visitor"}, {fmtDate(b.rv.date)}:</b>{" "}
+          {b.rv.to === b.rv.from ? `confirmed ${b.rv.to}` : `${b.rv.from} → ${b.rv.to}`}.{" "}
           {b.rv.why && <>“{b.rv.why}”</>}
           {b.tool !== b.l && <span className="review-hint"> The tool says {b.tool}.</span>}
         </p>
@@ -274,8 +284,13 @@ function Bill({ b, ids, reviewer, onSave }) {
   );
 }
 
-export default function CaliforniaExplorer({ bills: toolBills, related, reviews = [] }) {
+export default function CaliforniaExplorer({ bills: toolBills, related, reviews = [], visitorReviews = [], endpoint = "" }) {
   const [saved, setSaved] = useState(reviews);
+  const [visitor, setVisitor] = useState(() => normalizeVisitor(visitorReviews));
+  useEffect(() => {   // the latest visitor reviews, straight from the sheet
+    if (!endpoint) return;
+    fetchVisitorReviews(endpoint).then(setVisitor).catch(() => { /* keep the copy built into the page */ });
+  }, [endpoint]);
   const [token, setTok] = useState("");
   const [login, setLogin] = useState("");
   const [rvStatus, setRvStatus] = useState("");
@@ -288,14 +303,20 @@ export default function CaliforniaExplorer({ bills: toolBills, related, reviews 
   }, []);
   const signIn = async (t) => { const who = await checkToken(t); setToken(t); setTok(t); setLogin(who); };
   const signOut = () => { setToken(""); setTok(""); setLogin(""); };
-  const onSave = async (b, to, why) => {
-    const review = { id: b.id, m: b.m, from: b.tool || b.l, to, why, by: login, date: new Date().toISOString().slice(0, 10),
-                     terms: b.k };
-    const list = await saveReview(token, review);
-    setSaved(list);
-    setRvStatus(`Saved ${b.m} as ${to}. The public site updates in about two minutes.`);
+  const onSave = async (b, to, why, trap = "") => {
+    const now = new Date().toISOString();
+    if (token) {   // owner: committed to the repository
+      const review = { id: b.id, m: b.m, from: b.tool || b.l, to, why, by: login, date: now.slice(0, 10), terms: b.k };
+      setSaved(await saveReview(token, review));
+      setRvStatus(`Saved ${b.m} as ${to}. Visitors see it after the site updates, in about two minutes.`);
+      return;
+    }
+    const review = { id: b.id, m: b.m, from: b.tool || b.l, to, why, client: clientId(), website: trap };
+    await submitVisitorReview(endpoint, review);
+    setVisitor((v) => [...v, { ...review, time: now, date: now.slice(0, 10), by: "visitor" }]);
+    setRvStatus(`Thanks. ${b.m} is now listed as ${to}.`);
   };
-  const latest = useMemo(() => latestReviews(saved), [saved]);
+  const latest = useMemo(() => combineReviews(saved, visitor), [saved, visitor]);
   const all = useMemo(() => toolBills.map((b) => {
     const r = latest[b.id];
     return r ? { ...b, l: r.to, tool: b.l, rv: r } : { ...b, tool: b.l };
@@ -374,7 +395,7 @@ export default function CaliforniaExplorer({ bills: toolBills, related, reviews 
           </span>
         </div>
         <div className="list">
-          {rows.length ? rows.map((b) => <Bill key={b.id || b.m} b={b} ids={ids} reviewer={!!token} onSave={onSave} />)
+          {rows.length ? rows.map((b) => <Bill key={b.id || b.m} b={b} ids={ids} reviewer={!!token || !!endpoint} onSave={onSave} />)
             : <p className="empty">No flagged bills match these filters. Try fewer identities or clear the filters.</p>}
         </div>
       </section>
