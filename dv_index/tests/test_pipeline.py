@@ -136,6 +136,14 @@ def test_update_incremental(tmp):
     assert [(u["change"], u["m"], u["v"]) for u in log] == [("UPDATED", "AB 9999", "Amended Senate")], log
     meta = json.loads((tmp / "web" / "meta.json").read_text())
     assert meta["flagged"] == 1 and meta["updated"] == "2026-01-03"
+    # a full rebuild that would empty the index is refused (e.g. a new session's nearly empty file)
+    z_empty = tmp / "pubinfo_empty.zip"
+    with zf.ZipFile(z_empty, "w") as e:
+        e.writestr("BILL_ANALYSIS_TBL.dat", "")
+    r = subprocess.run([sys.executable, "update.py", "--full", "--zip", str(z_empty), "--today", "2026-12-09"],
+                       cwd=HERE, capture_output=True, text=True, env=env)
+    assert r.returncode != 0 and "refusing to save" in r.stderr, r.stderr
+    assert json.loads((tmp / "web" / "meta.json").read_text())["flagged"] == 1   # nothing overwritten
     # a quiet week: change files with no bill versions at all must not crash
     z3 = tmp / "pubinfo_c.zip"
     with zf.ZipFile(z3, "w") as c:

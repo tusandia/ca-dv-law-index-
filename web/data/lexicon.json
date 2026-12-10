@@ -363,7 +363,7 @@
   "term": "human trafficking",
   "kind": "anchor",
   "area": "",
-  "note": "hand coding: trafficking alone is not DV (coder notes, AB 1918, AB 704, AB 2384)"
+  "note": ""
  },
  {
   "term": "harassment",
@@ -1015,27 +1015,27 @@
  },
  {
   "term": "bail",
-  "kind": "area_tag",
+  "kind": "area",
   "area": "courts",
-  "note": "hand coding: criminal procedure + \"victim\" is not a survivor law (AB 2727)"
+  "note": ""
  },
  {
   "term": "sentenc*",
-  "kind": "area_tag",
+  "kind": "area",
   "area": "courts",
-  "note": "hand coding: criminal procedure + \"victim\" is not a survivor law (AB 2727)"
+  "note": ""
  },
  {
   "term": "probation",
-  "kind": "area_tag",
+  "kind": "area",
   "area": "courts",
-  "note": "hand coding: criminal procedure + \"victim\" is not a survivor law (AB 2727)"
+  "note": ""
  },
  {
   "term": "diversion",
-  "kind": "area_tag",
+  "kind": "area",
   "area": "courts",
-  "note": "hand coding: criminal procedure + \"victim\" is not a survivor law (AB 2727)"
+  "note": ""
  },
  {
   "term": "hearsay",
@@ -1141,9 +1141,9 @@
  },
  {
   "term": "workplace",
-  "kind": "area_tag",
+  "kind": "area",
   "area": "employment",
-  "note": "hand coding: workplace-violence orders are not DV (AB 394, AB 1961)"
+  "note": ""
  },
  {
   "term": "leave of absence",

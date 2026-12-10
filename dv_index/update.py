@@ -13,9 +13,11 @@ Two modes:
                                 (pubinfo_Mon.zip ... pubinfo_Sun.zip) and re-flags
                                 only bills whose version changed. Safe to run
                                 repeatedly; nothing happens if nothing changed.
-    python update.py --full     rebuild from the whole session file
-                                (pubinfo_YYYY.zip, about 1.2 GB). Run weekly to
-                                self-heal, and whenever the lexicon changes.
+    python update.py --full     rebuild from the whole session files of the
+                                current and previous sessions (pubinfo_YYYY.zip,
+                                about 1.2 GB each). Run weekly to self-heal, and
+                                whenever the lexicon changes. Refuses to save if
+                                the rebuild would drop more than half the index.
 
 Source: https://downloads.leginfo.legislature.ca.gov/ (official, public).
 """
@@ -123,13 +125,19 @@ def write_reference():
 
 def main():
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    p.add_argument("--full", action="store_true", help="rebuild from the whole session file")
-    p.add_argument("--session", type=int, default=None, help="first year of the session (default: current)")
+    p.add_argument("--full", action="store_true", help="rebuild from the whole session files")
+    p.add_argument("--session", type=int, nargs="+", default=None,
+                   help="first year of each session to rebuild (default: the current and the previous session)")
+    p.add_argument("--force", action="store_true",
+                   help="save a full rebuild even if it would drop more than half of the flagged bills")
     p.add_argument("--zip", nargs="+", help="use these pubinfo zips instead of downloading (for testing)")
     p.add_argument("--today", default=dt.date.today().isoformat())
     args = p.parse_args()
 
-    session = args.session or current_session(dt.date.fromisoformat(args.today))
+    session = current_session(dt.date.fromisoformat(args.today))
+    # A full rebuild covers the previous session as well as the current one, so the
+    # index doesn't empty out when a new session opens with only a handful of bills.
+    sessions_to_build = sorted(set(args.session or [session - 2, session]))
     lexicon = load_lexicon()
     state = {} if args.full else read_json("state.json", {})
     flagged = {b["id"]: b for b in read_json("bills.json", [])}
@@ -141,7 +149,14 @@ def main():
     if args.zip:
         zips = [Path(z) for z in args.zip]
     elif args.full:
-        zips = [download(f"pubinfo_{session}.zip")]
+        zips = []
+        for year in sessions_to_build:
+            try:
+                zips.append(download(f"pubinfo_{year}.zip"))
+            except (urllib.error.URLError, OSError) as e:
+                print(f"pubinfo_{year}.zip: {e}, skipped", file=sys.stderr)
+        if not zips:
+            sys.exit("could not download any session file")
     else:
         zips = []
         for day in DAYS:
@@ -170,6 +185,12 @@ def main():
             if bid not in flagged:
                 log.append({"date": args.today, "change": "REMOVED", "id": bid, "m": was["m"], "l": "none",
                             "s": was["s"], "v": "", "u": was["u"]})
+
+    # Guard: a full rebuild that loses most of the index is almost certainly a data
+    # problem (a missing or nearly empty session file), not a real change. Refuse to save it.
+    if args.full and old_flagged and len(flagged) < 0.5 * len(old_flagged) and not args.force:
+        sys.exit(f"refusing to save: full rebuild flags {len(flagged)} bills, down from {len(old_flagged)}. "
+                 "Check the session files; rerun with --force if the drop is real.")
 
     updates = (log + updates)[:MAX_UPDATES]
     ordered = sorted(flagged.values(), key=lambda b: (b["l"] != "direct", -b["sc"], b["m"]))
