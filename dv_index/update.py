@@ -157,6 +157,13 @@ def main():
                 print(f"pubinfo_{year}.zip: {e}, skipped", file=sys.stderr)
         if not zips:
             sys.exit("could not download any session file")
+        # Also this week's change files: a session that has just opened may have
+        # bills only there, before the Legislature fills in its session file.
+        for day in DAYS:
+            try:
+                zips.append(download(f"pubinfo_{day}.zip", fresh=True))
+            except (urllib.error.URLError, OSError) as e:
+                print(f"pubinfo_{day}.zip: {e}, skipped", file=sys.stderr)
     else:
         zips = []
         for day in DAYS:
@@ -169,6 +176,20 @@ def main():
 
     bills = fetch_changes(zips)
     print(f"{len(bills)} bill versions in {len(zips)} file(s)")
+    if args.full:
+        # Keep bills from sessions the downloads didn't cover at all (e.g. a new
+        # session whose file is still empty and whose bills arrived in change
+        # files more than a week ago). They keep their last scoring.
+        covered = {b[:8] for b in bills["bill_id"]} if not bills.empty else set()
+        old_state = read_json("state.json", {})
+        kept = [b for b in old_state if b[:8] not in covered]
+        for b in kept:
+            state[b] = old_state[b]
+            if b in old_flagged:
+                flagged[b] = old_flagged[b]
+        if kept:
+            print(f"kept {len(kept)} bills from sessions with no session-file data: "
+                  f"{sorted({b[:8] for b in kept})}")
     log = apply(bills, state, flagged, args.today, lexicon, args.full)
 
     if args.full:  # log against what the site showed before (nothing, on a first build)

@@ -3038,5 +3038,71 @@
   ],
   "sc": 3.0,
   "rs": {}
+ },
+ {
+  "id": "202720280SB15",
+  "m": "SB 15",
+  "session": "2027-28",
+  "l": "direct",
+  "s": "Domestic Violence Prevention Act.",
+  "t": "An act to add Article 1.5 (commencing with Section 6328) to Chapter 2 of Part 4 of Division 10 of the Family Code, relating to domestic violence.",
+  "a": [
+   "courts",
+   "custody"
+  ],
+  "p": [],
+  "v": "Introduced",
+  "vid": "20270SB1599INT",
+  "d": "2026-12-07",
+  "u": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280SB15",
+  "x": "Existing law establishes the Domestic Violence Prevention Act for the purpose of preventing acts of domestic violence, abuse, and sexual abuse and providing for a separation of the persons involved in the domestic violence for a period sufficient to enable those persons to seek a resolution of the causes of the violence. This bill would establish a continuous electronic monitoring system, as defined, and would require the court to administer the system pursuant to written contracts with public or private agencies or entities, as specified. The bill would also require that each county or municipality enter into a written agreement with qualified contract service providers and designate an …",
+  "k": [
+   "domestic violence",
+   "domestic violence prevention act",
+   "strangulation",
+   "code section citation",
+   "abuse",
+   "family code"
+  ],
+  "sc": 15.0,
+  "rs": {}
+ },
+ {
+  "id": "202720280AB16",
+  "m": "AB 16",
+  "session": "2027-28",
+  "l": "indirect",
+  "s": "Survivors of gun violence: pilot program.",
+  "t": "An act relating to gun violence.",
+  "a": [
+   "benefits",
+   "firearms",
+   "health",
+   "privacy"
+  ],
+  "p": [
+   "youth"
+  ],
+  "v": "Introduced",
+  "vid": "20270AB1699INT",
+  "d": "2026-12-07",
+  "u": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB16",
+  "x": "Existing law generally provides for the compensation of victims and derivative victims of specified types of crimes by the California Victim Compensation Board from the Restitution Fund, a continuously appropriated fund, for specified losses suffered as a result of those crimes. Existing law sets forth eligibility requirements and limits on the amount of compensation that the board may award, and requires the application for compensation to be verified under penalty of perjury. This bill would state the intent of the Legislature to enact legislation establishing a pilot program, administered by the State Department of Health Care Services, to provide grants to fund mental health and …",
+  "k": [
+   "victim",
+   "survivor",
+   "gun",
+   "victim compensation",
+   "personal information",
+   "health care",
+   "mental health"
+  ],
+  "sc": 7.0,
+  "rs": {
+   "youth": {
+    "w": "youth",
+    "q": "…legislation establishing a pilot program, administered by the State Department of Health Care Services, to provide grants to fund mental health and counseling services for youth survivors of gun violence and to reduce barriers to accessing these services. The bill would further state the intent of the Legislature to enact legislation establishing…"
+   }
+  }
  }
 ]
