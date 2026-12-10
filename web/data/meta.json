@@ -1,11 +1,12 @@
 {
  "updated": "2026-12-09",
- "total": 4262,
- "flagged": 96,
- "direct": 59,
+ "total": 4371,
+ "flagged": 98,
+ "direct": 60,
  "became_law": 48,
  "sessions": [
-  "2025-26"
+  "2025-26",
+  "2027-28"
  ],
  "current_session": "2027-28",
  "last_full_refresh": "2026-12-09"
