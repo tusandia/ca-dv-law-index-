@@ -40,10 +40,17 @@ def load(sheet_path, key_path, flags_path=None):
     if len(bad):
         raise SystemExit(f"relevance must be one of {LABELS}; bad rows: {bad['row'].tolist()}")
     if flags_path:  # score today's predictions; strata and weights stay as drawn
-        cur = pd.read_csv(flags_path, dtype=str).fillna("")
+        if str(flags_path).endswith(".json"):   # the website's bills.json: flagged bills only
+            import json
+            cur = pd.DataFrame([{"bill_id": b["id"], "pred_label": b["l"], "pred_areas": ";".join(b["a"]),
+                                 "matched_terms": "; ".join(b["k"])} for b in json.load(open(flags_path))])
+        else:
+            cur = pd.read_csv(flags_path, dtype=str).fillna("")
         cur = cur[["bill_id", "pred_label", "pred_areas", "matched_terms"]]
         key = key.drop(columns=["pred_label", "pred_areas", "matched_terms"]).merge(
-            cur, on="bill_id", how="left", validate="one_to_one").fillna("")
+            cur, on="bill_id", how="left", validate="one_to_one")
+        key["pred_label"] = key["pred_label"].fillna("none")   # not in the flagged set
+        key = key.fillna("")
     df = coded.merge(key, on=["row", "bill_id"], how="inner", validate="one_to_one")
     df["weight"] = df["weight"].astype(float)
     return df, len(sheet)
