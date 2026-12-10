@@ -170,8 +170,9 @@ call went to `none`. These notes are what you'll use to revise the lexicon.
    and run `evaluate.py --recode` for intra-coder agreement (Cohen's kappa).
 3. Keep a log of rule changes; if a rule changes, re-check rows already coded.
 4. Reviews on the website: corrections made with the site's Review button are
-   saved to the review sheet (copied daily to `web/data/visitor_reviews.json`)
-   and override the tool's label on the site.
+   committed to `web/data/reviews.json` (or, if a review sheet is connected,
+   copied daily to `web/data/visitor_reviews.json`) and override the tool's
+   label on the site.
    `review_report.py` turns them into suggested term changes; apply a change
    only when a pattern holds, and log it under "Revisions from hand-coding".
    Reviews aren't a random sample, so don't count them in precision or recall.

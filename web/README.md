@@ -49,14 +49,24 @@ site isn't deployed twice.
 ## Reviewing bills on the site
 
 Every bill has a **Review** button: choose direct, indirect or none, add an
-optional comment, and save. The review is stored in a Google Sheet you own
-(set it up once: `review-backend/README.md`) and changes the bill's label on
-the site at once. Bills reviewed as *none* leave the list and the counts
-("Show N excluded by review" brings them back).
+optional comment, and save. The review changes the bill's label at once, and
+is committed into this repository as `web/data/reviews.json`, so reviews live
+with the code. Bills reviewed as *none* leave the list and the counts ("Show N
+excluded by review" brings them back). New bills added each day get the button
+automatically.
 
-Reviews are copied into `web/data/visitor_reviews.json` each morning and, with
-the hand-coded sample, tune the lexicon weekly (`dv_index/auto_tune.py`; see
-CODEBOOK.md, "Automatic tuning from human labels"). Comments are shown on the site.
+The first review in a browser asks, inside the form, for a GitHub
+**fine-grained token** limited to this repository with **Contents: Read and
+write**. The browser keeps it (only there) and every later review just saves.
+If the token expires, the form asks again.
+
+Reviews, with the hand-coded sample, tune the lexicon weekly
+(`dv_index/auto_tune.py`; see CODEBOOK.md, "Automatic tuning from human
+labels"). Comments are shown on the site.
+
+*Optional:* to let people without GitHub access review, connect a Google Sheet
+(`review-backend/README.md`). When `web/data/site_config.json` names its
+address, reviews go there instead and need no token.
 
 ## Working on it locally
 

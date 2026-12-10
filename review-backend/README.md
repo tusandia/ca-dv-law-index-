@@ -1,4 +1,8 @@
-# Visitor reviews: setup (about 5 minutes)
+# Optional: reviews without a GitHub key (Google Sheet)
+
+By default the site saves reviews straight into the repository and needs no
+sheet. Set this up only if you want people without access to the repository to
+review bills.
 
 The website's **Review** button sends each review to a Google Sheet you own,
 through a small Google Apps Script (`Code.gs`). The site then reads the sheet

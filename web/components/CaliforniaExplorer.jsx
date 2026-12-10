@@ -1,7 +1,8 @@
 "use client";
 
 import { useEffect, useMemo, useState } from "react";
-import { clientId, combineReviews, fetchVisitorReviews, normalizeVisitor, submitVisitorReview } from "@/lib/reviews";
+import { REPO, checkToken, clientId, combineReviews, fetchVisitorReviews, getToken, normalizeVisitor, saveReview, setToken,
+  submitVisitorReview } from "@/lib/reviews";
 import { AREA_NAMES, ICONS, IDS, ID_NAME, fmtDate } from "@/lib/labels";
 
 const STAGES = ["Introduced", "Amended", "Enrolled", "Chaptered"];
@@ -150,10 +151,19 @@ function ReviewForm({ b, onSave, onCancel }) {
   const [busy, setBusy] = useState(false);
   const [err, setErr] = useState("");
   const [trap, setTrap] = useState("");
+  const [needKey, setNeedKey] = useState(false);
+  const [key, setKey] = useState("");
   const submit = async (e) => {
     e.preventDefault();
     setBusy(true); setErr("");
-    try { await onSave(b, to, why.trim(), trap); } catch (x) { setErr(`Not saved: ${x.message}`); setBusy(false); }
+    try {
+      if (needKey) { await checkToken(key.trim()); setToken(key.trim()); setNeedKey(false); setKey(""); }
+      await onSave(b, to, why.trim(), trap);
+    } catch (x) {
+      if (x.code === "NEED_KEY") setNeedKey(true);
+      else setErr(`Not saved: ${x.message}`);
+      setBusy(false);
+    }
   };
   return (
     <form className="review-form" onSubmit={submit}>
@@ -175,9 +185,23 @@ function ReviewForm({ b, onSave, onCancel }) {
       <label className="visually-hidden" aria-hidden="true">Website
         <input tabIndex={-1} autoComplete="off" value={trap} onChange={(e) => setTrap(e.target.value)} name="website" />
       </label>
+      {needKey && (
+        <div className="review-key">
+          <p><b>One-time step:</b> reviews are saved into the project&apos;s code on GitHub ({REPO}), so this browser needs
+            a GitHub key once. After that, every review just saves.</p>
+          <ol>
+            <li>Open <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">GitHub → new fine-grained token</a>.</li>
+            <li>Repository access: <b>Only select repositories</b> → {REPO.split("/")[1]}.</li>
+            <li>Permissions → Repository → <b>Contents: Read and write</b>. Nothing else.</li>
+            <li>Generate it, copy it, and paste it below. It stays in this browser.</li>
+          </ol>
+          <input type="password" autoComplete="off" placeholder="github_pat_…" aria-label="GitHub key"
+            value={key} onChange={(e) => setKey(e.target.value)} />
+        </div>
+      )}
       {err && <p className="review-err" role="alert">{err}</p>}
       <div className="review-actions">
-        <button type="submit" className="btn-primary" disabled={busy}>{busy ? "Saving…" : "Save review"}</button>
+        <button type="submit" className="btn-primary" disabled={busy || (needKey && !key.trim())}>{busy ? "Saving…" : "Save review"}</button>
         <button type="button" className="btn-plain" onClick={onCancel} disabled={busy}>Cancel</button>
       </div>
     </form>
@@ -247,9 +271,20 @@ export default function CaliforniaExplorer({ bills: toolBills, related, reviews 
   const [showExcluded, setShowExcluded] = useState(false);
   const onSave = async (b, to, why, trap = "") => {
     const now = new Date().toISOString();
-    if (!endpoint) {
-      throw new Error("reviews aren't connected yet. The Google Sheet that stores them needs setting up " +
-                      "(see review-backend/README.md in the repository).");
+    if (!endpoint) {   // default: commit the review into the repository
+      const token = getToken();
+      if (!token) { const e = new Error("a GitHub key is needed once"); e.code = "NEED_KEY"; throw e; }
+      const review = { id: b.id, m: b.m, from: b.tool || b.l, to, why, date: now.slice(0, 10), time: now, terms: b.k };
+      try {
+        setSaved(await saveReview(token, review));
+      } catch (x) {
+        if (x.status === 401 || x.status === 403 || x.status === 404) {   // key expired or revoked
+          setToken(""); const e = new Error("the GitHub key no longer works"); e.code = "NEED_KEY"; throw e;
+        }
+        throw x;
+      }
+      setRvStatus(`Saved: ${b.m} is now listed as ${to}. Other devices see it after the site updates, in about two minutes.`);
+      return;
     }
     const review = { id: b.id, m: b.m, from: b.tool || b.l, to, why, client: clientId(), website: trap };
     await submitVisitorReview(endpoint, review);

@@ -315,3 +315,7 @@ footer { color: var(--muted); font-size: 0.82rem; }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --danger: #f2a49c; } }
 :root[data-theme="dark"] { --danger: #f2a49c; }
 .btn-link { font: inherit; font-size: 0.82rem; background: none; border: 0; padding: 0; color: var(--muted); text-decoration: underline; cursor: pointer; margin-left: auto; }
+.review-key { display: grid; gap: 6px; font-size: 0.88rem; border-top: 1px dashed var(--line); padding-top: 8px; }
+.review-key p, .review-key ol { margin: 0; }
+.review-key ol { padding-left: 1.2rem; display: grid; gap: 2px; }
+.review-key input { font: inherit; color: var(--ink); background: var(--bg); border: 1px solid var(--line); border-radius: 8px; padding: 7px 10px; }
