@@ -5,7 +5,7 @@
  *
  * Setup: see review-backend/README.md in the repository.
  *
- * POST  {id, m, from, to, why, client, website}   -> appends one row
+ * POST  {id, m, from, to, why, client, groups, tool_groups, website} -> appends one row
  * GET                                              -> all rows as JSON
  *
  * Everything stored here is published on the site. Don't collect anything
@@ -13,7 +13,7 @@
  */
 
 const SHEET = 'reviews';
-const HEADER = ['time', 'id', 'm', 'from', 'to', 'why', 'client'];
+const HEADER = ['time', 'id', 'm', 'from', 'to', 'why', 'client', 'groups', 'tool_groups'];
 const LABELS = ['direct', 'indirect', 'none'];
 
 function sheet_() {
@@ -48,7 +48,7 @@ function doPost(e) {
   lock.waitLock(10000);
   try {
     sheet_().appendRow([new Date().toISOString(), d.id, safe_(d.m, 12), d.from, d.to,
-                        safe_(d.why, 1000), safe_(d.client, 40)]);
+                        safe_(d.why, 1000), safe_(d.client, 40), safe_(d.groups, 300), safe_(d.tool_groups, 300)]);
   } finally {
     lock.releaseLock();
   }

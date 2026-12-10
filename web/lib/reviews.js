@@ -113,6 +113,7 @@ export function normalizeVisitor(rows) {
     id: String(r.id), m: String(r.m || ""), from: String(r.from || ""), to: String(r.to),
     why: String(r.why || ""), time: String(r.time || r.date || ""), date: String(r.time || r.date || "").slice(0, 10),
     by: "visitor", client: String(r.client || ""),
+    groups: r.groups ? String(r.groups).split(";").filter(Boolean) : null,
   }));
 }
 

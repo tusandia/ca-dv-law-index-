@@ -32,7 +32,7 @@ def main():
     except Exception as e:  # noqa: BLE001 - keep the last copy if the sheet is unreachable
         print(f"could not read visitor reviews ({e}); keeping the saved copy", file=sys.stderr)
         return
-    clean = [{k: str(r.get(k, "")) for k in ("time", "id", "m", "from", "to", "why", "client")}
+    clean = [{k: str(r.get(k, "")) for k in ("time", "id", "m", "from", "to", "why", "client", "groups", "tool_groups")}
              for r in rows if isinstance(r, dict) and r.get("to") in LABELS and r.get("id")]
     (DATA / "visitor_reviews.json").write_text(json.dumps(clean, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     print(f"{len(clean)} visitor review(s) -> {DATA / 'visitor_reviews.json'}")

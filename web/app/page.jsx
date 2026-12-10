@@ -12,6 +12,7 @@ export default function CaliforniaPage() {
   const latest = combineReviews(reviews, normalizeVisitor(visitorReviews));
   // Counts use the reviewer's label where there is one; bills reviewed as "none" are excluded.
   const bills = toolBills.map((b) => (latest[b.id] ? { ...b, l: latest[b.id].to } : b)).filter((b) => b.l !== "none");
+  // (identity tags from reviews are applied in the explorer)
   const nReviewed = Object.keys(latest).length;
   const updates = getUpdates().slice(0, 15);
   const gaps = getGaps();

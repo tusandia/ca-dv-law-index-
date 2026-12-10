@@ -9,7 +9,8 @@ For each lexicon term, among the labeled bills it appears in:
   * false-alarm rate: the tool flagged the bill and the person said "none"
   * miss rate: the tool said "none" and the person said "direct" or "indirect"
 Rates are smoothed (Beta(1,1) prior: (k+1)/(n+2)), so a term needs real
-evidence before it moves.
+evidence before it moves. A label whose comment names the term (e.g. "this is
+a workplace order") counts twice for that term: the person said why.
 
 A term moves ONE step, only when:
   * it appears in at least MIN_N labeled bills on that side, and
@@ -53,40 +54,49 @@ PROTECTED_RULES = ("core name for DV", "statutory term", "statutory relationship
 
 
 def human_labels(coding=HERE / "coding" / "coding_sheet.csv"):
-    """bill_id -> (label, source). Reviews override coded labels; the owner's override visitors'."""
+    """bill_id -> (label, source, comment). Reviews override coded labels; the owner's override visitors'."""
     labels = {}
     if Path(coding).exists():
         for r in csv.DictReader(open(coding, newline="", encoding="utf-8")):
             if r.get("relevance") in ("direct", "indirect", "none"):
-                labels[r["bill_id"]] = (r["relevance"], "coded")
+                labels[r["bill_id"]] = (r["relevance"], "coded", r.get("notes", ""))
     load = lambda n: json.loads((DATA / n).read_text()) if (DATA / n).exists() else []  # noqa: E731
     for r in sorted(load("visitor_reviews.json"), key=lambda r: r.get("time", "")):
         if r.get("to") in ("direct", "indirect", "none"):
-            labels[r["id"]] = (r["to"], "review")
+            labels[r["id"]] = (r["to"], "review", r.get("why", ""))
     for r in load("reviews.json"):
         if r.get("to") in ("direct", "indirect", "none"):
-            labels[r["id"]] = (r["to"], "owner review")
+            labels[r["id"]] = (r["to"], "owner review", r.get("why", ""))
     return labels
 
 
+COMMENT_WEIGHT = 2   # a label whose comment names the term counts this many times for that term
+
+
 def evidence(texts, labels, lexicon):
-    """term -> counts, from classifying each labeled bill's text with the current lexicon."""
+    """term -> counts, from classifying each labeled bill's text with the current lexicon.
+    When the person's comment names a matched term (e.g. "workplace order, not domestic"),
+    that bill counts COMMENT_WEIGHT times as evidence about that term."""
+    patterns = {t.term: t.pattern for t in lexicon}
     stats = {}
     for bid, text in texts.items():
         if bid not in labels:
             continue
-        human = labels[bid][0]
+        human, _, comment = labels[bid]
         r = classify(text, lexicon)
         tool = r["pred_label"]
         terms = {re.sub(r"\s*\[[a-z_]+\]$", "", t) for t in r["matched_terms"].split("; ") if t}
         for t in terms:
-            s = stats.setdefault(t, {"flagged": 0, "false_alarm": 0, "unflagged": 0, "miss": 0, "bills": []})
+            w = COMMENT_WEIGHT if comment and t in patterns and patterns[t].search(comment) else 1
+            s = stats.setdefault(t, {"flagged": 0, "false_alarm": 0, "unflagged": 0, "miss": 0, "bills": [],
+                                     "named_in_comments": 0})
             if tool != "none":
-                s["flagged"] += 1
-                s["false_alarm"] += human == "none"
+                s["flagged"] += w
+                s["false_alarm"] += w * (human == "none")
             else:
-                s["unflagged"] += 1
-                s["miss"] += human != "none"
+                s["unflagged"] += w
+                s["miss"] += w * (human != "none")
+            s["named_in_comments"] += w > 1
             s["bills"].append(bid)
     return stats
 

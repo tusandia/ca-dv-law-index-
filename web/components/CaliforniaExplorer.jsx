@@ -132,6 +132,8 @@ function WhyForIdentity({ b, ids }) {
               <>
                 the bill says <Quote q={hit.q} w={hit.w} />
               </>
+            ) : b.rv && !(b.toolP || []).includes(i.id) ? (
+              <>added by review.</>
             ) : (
               <>its text uses this group&apos;s language.</>
             )}
@@ -146,19 +148,26 @@ function WhyForIdentity({ b, ids }) {
 }
 
 function ReviewForm({ b, onSave, onCancel }) {
-  const [to, setTo] = useState(b.l === "none" ? "none" : b.l === "direct" ? "indirect" : "none");
+  const [to, setTo] = useState(b.l);   // starts on the current label
   const [why, setWhy] = useState("");
   const [busy, setBusy] = useState(false);
   const [err, setErr] = useState("");
   const [trap, setTrap] = useState("");
+  const [groups, setGroups] = useState(() => new Set(b.p));
+  const flip = (id) => setGroups((g) => { const n = new Set(g); n.has(id) ? n.delete(id) : n.add(id); return n; });
   const [needKey, setNeedKey] = useState(false);
   const [key, setKey] = useState("");
   const submit = async (e) => {
     e.preventDefault();
+    const sameGroups = groups.size === b.p.length && b.p.every((g) => groups.has(g));
+    if (to === b.l && sameGroups && !why.trim()) {
+      setErr("Nothing to save yet: change the label, change who it applies to, or add a comment.");
+      return;
+    }
     setBusy(true); setErr("");
     try {
       if (needKey) { await checkToken(key.trim()); setToken(key.trim()); setNeedKey(false); setKey(""); }
-      await onSave(b, to, why.trim(), trap);
+      await onSave(b, to, why.trim(), trap, IDS.map((i) => i.id).filter((id) => groups.has(id)));
     } catch (x) {
       if (x.code === "NEED_KEY") setNeedKey(true);
       else setErr(`Not saved: ${x.message}`);
@@ -174,11 +183,21 @@ function ReviewForm({ b, onSave, onCancel }) {
             <input type="radio" name={`rv-${b.id}`} value={v} checked={to === v} onChange={() => setTo(v)} />
             <span className={`pill ${v}`}>{v}</span>
             {v === (b.tool || b.l) && <span className="review-hint">tool&apos;s label</span>}
+            {v === b.l && v !== (b.tool || b.l) && <span className="review-hint">current</span>}
+          </label>
+        ))}
+      </fieldset>
+      <fieldset className="review-groups">
+        <legend>Who does it apply to? <span className="review-hint">(tick all that apply; pre-filled with the tool&apos;s tags)</span></legend>
+        {IDS.map((i) => (
+          <label key={i.id} className="review-group">
+            <input type="checkbox" checked={groups.has(i.id)} onChange={() => flip(i.id)} />
+            <span>{i.name}</span>
           </label>
         ))}
       </fieldset>
       <label className="review-why">
-        <span>Comment <span className="review-hint">(optional, shown on the site)</span></span>
+        <span>Comment <span className="review-hint">(optional; used to improve the weighting, not shown on the site)</span></span>
         <textarea rows={3} maxLength={1000} value={why} onChange={(e) => setWhy(e.target.value)} id={`rv-why-${b.id}`}
           placeholder="Why? e.g. Workplace-violence order, not a domestic relationship." />
       </label>
@@ -226,8 +245,7 @@ function Bill({ b, ids, reviewer, onSave }) {
       {b.rv && (
         <p className="review-note">
           <b>Reviewed {fmtDate(b.rv.date)}:</b>{" "}
-          {b.rv.to === b.rv.from ? `confirmed ${b.rv.to}` : `${b.rv.from} → ${b.rv.to}`}.{" "}
-          {b.rv.why && <>“{b.rv.why}”</>}
+          {b.rv.to === b.rv.from ? `confirmed ${b.rv.to}` : `${b.rv.from} → ${b.rv.to}`}.
           {b.tool !== b.l && <span className="review-hint"> The tool says {b.tool}.</span>}
         </p>
       )}
@@ -269,12 +287,13 @@ export default function CaliforniaExplorer({ bills: toolBills, related, reviews 
   }, [endpoint]);
   const [rvStatus, setRvStatus] = useState("");
   const [showExcluded, setShowExcluded] = useState(false);
-  const onSave = async (b, to, why, trap = "") => {
+  const onSave = async (b, to, why, trap = "", groups = null) => {
     const now = new Date().toISOString();
     if (!endpoint) {   // default: commit the review into the repository
       const token = getToken();
       if (!token) { const e = new Error("a GitHub key is needed once"); e.code = "NEED_KEY"; throw e; }
-      const review = { id: b.id, m: b.m, from: b.tool || b.l, to, why, date: now.slice(0, 10), time: now, terms: b.k };
+      const review = { id: b.id, m: b.m, from: b.tool || b.l, to, why, date: now.slice(0, 10), time: now, terms: b.k,
+                       groups, tool_groups: b.toolP || b.p };
       try {
         setSaved(await saveReview(token, review));
       } catch (x) {
@@ -286,7 +305,8 @@ export default function CaliforniaExplorer({ bills: toolBills, related, reviews 
       setRvStatus(`Saved: ${b.m} is now listed as ${to}. Other devices see it after the site updates, in about two minutes.`);
       return;
     }
-    const review = { id: b.id, m: b.m, from: b.tool || b.l, to, why, client: clientId(), website: trap };
+    const review = { id: b.id, m: b.m, from: b.tool || b.l, to, why, client: clientId(), website: trap,
+                     groups: (groups || []).join(";"), tool_groups: (b.toolP || b.p).join(";") };
     await submitVisitorReview(endpoint, review);
     setVisitor((v) => [...v, { ...review, time: now, date: now.slice(0, 10), by: "visitor" }]);
     setRvStatus(`Thanks. ${b.m} is now listed as ${to}.`);
@@ -294,7 +314,9 @@ export default function CaliforniaExplorer({ bills: toolBills, related, reviews 
   const latest = useMemo(() => combineReviews(saved, visitor), [saved, visitor]);
   const all = useMemo(() => toolBills.map((b) => {
     const r = latest[b.id];
-    return r ? { ...b, l: r.to, tool: b.l, rv: r } : { ...b, tool: b.l };
+    if (!r) return { ...b, tool: b.l, toolP: b.p };
+    const g = Array.isArray(r.groups) ? r.groups : r.groups ? String(r.groups).split(";").filter(Boolean) : null;
+    return { ...b, l: r.to, tool: b.l, rv: r, toolP: b.p, p: g || b.p };
   }), [toolBills, latest]);
   const excluded = all.filter((b) => b.l === "none");
   const bills = showExcluded ? all : all.filter((b) => b.l !== "none");

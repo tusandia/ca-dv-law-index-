@@ -48,8 +48,9 @@ site isn't deployed twice.
 
 ## Reviewing bills on the site
 
-Every bill has a **Review** button: choose direct, indirect or none, add an
-optional comment, and save. The review changes the bill's label at once, and
+Every bill has a **Review** button. Change any one of these and save: the
+label (direct, indirect or none), who it applies to (the 11 identities, as
+checkboxes), or a comment. Saving with nothing changed is refused. The review changes the bill's label at once, and
 is committed into this repository as `web/data/reviews.json`, so reviews live
 with the code. Bills reviewed as *none* leave the list and the counts ("Show N
 excluded by review" brings them back). New bills added each day get the button
@@ -62,7 +63,10 @@ If the token expires, the form asks again.
 
 Reviews, with the hand-coded sample, tune the lexicon weekly
 (`dv_index/auto_tune.py`; see CODEBOOK.md, "Automatic tuning from human
-labels"). Comments are shown on the site.
+labels"). Comments aren't shown on the site; they count toward the weighting,
+and a comment that names a term counts double for that term. They are stored
+in `web/data/reviews.json`, which is readable by anyone while the repository
+is public.
 
 *Optional:* to let people without GitHub access review, connect a Google Sheet
 (`review-backend/README.md`). When `web/data/site_config.json` names its

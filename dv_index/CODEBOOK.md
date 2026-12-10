@@ -68,7 +68,11 @@ review on the website. The latest review wins over a coded label. Each weekly fu
 - For each term, it counts how often bills containing the term got a label the
   person rejected: flagged but labeled *none* (a false alarm), or unflagged but
   labeled relevant (a miss). Rates are smoothed as (k+1)/(n+2), so a few labels
-  can't move a term.
+  can't move a term. A label whose comment names the term counts twice for it.
+- Identity corrections in reviews (ticking or unticking who a bill applies to)
+  replace the bill's identity tags on the site. They don't move weights
+  automatically; `review_report.py` lists the words behind removed tags as
+  candidates for narrowing the population terms.
 - A term moves **one step** only with at least **5** labeled bills on that side
   and a smoothed rate of at least **0.65**. One step means a weight −1 or +1, or
   an impact-area term switching between counting toward `indirect` and tag-only.

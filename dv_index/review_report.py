@@ -67,6 +67,30 @@ def main():
             hint = ("consider lowering" if c["down"] >= 2 and c["down"] > c["confirmed"]
                     else "consider raising" if c["up"] >= 2 and c["up"] > c["confirmed"] else "watch")
             lines.append(f"| {t} | {c['down']} | {c['up']} | {c['confirmed']} | {hint} |")
+        # identity corrections: tags removed or added by the reviewer, and the words that produced removed tags
+        gstats = defaultdict(lambda: {"removed": 0, "added": 0, "words": Counter()})
+        for r in rows:
+            g = r.get("groups")
+            if g is None or g == "":
+                continue
+            new = set(g if isinstance(g, list) else str(g).split(";")) - {""}
+            b = bills.get(r["id"], {})
+            tool = set(r.get("tool_groups") if isinstance(r.get("tool_groups"), list)
+                       else str(r.get("tool_groups") or ";".join(b.get("p", []))).split(";")) - {""}
+            for x in tool - new:
+                gstats[x]["removed"] += 1
+                w = (b.get("rs", {}).get(x) or {}).get("w")
+                if w:
+                    gstats[x]["words"][w.lower()] += 1
+            for x in new - tool:
+                gstats[x]["added"] += 1
+        if gstats:
+            lines += ["", "## Identity corrections", "",
+                      "Tags you removed point to population terms that match too broadly; tags you added point to "
+                      "words the lexicon lacks.", "",
+                      "| Identity | Removed | Added | Words behind removed tags |", "|---|---|---|---|"]
+            for x, c in sorted(gstats.items(), key=lambda kv: -(kv[1]["removed"] + kv[1]["added"])):
+                lines.append(f"| {x} | {c['removed']} | {c['added']} | {', '.join(f'{w} ({n})' for w, n in c['words'].most_common(5))} |")
         for title, group in (("Lowered", down), ("Raised", up), ("Confirmed", same)):
             if not group:
                 continue

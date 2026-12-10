@@ -319,3 +319,5 @@ footer { color: var(--muted); font-size: 0.82rem; }
 .review-key p, .review-key ol { margin: 0; }
 .review-key ol { padding-left: 1.2rem; display: grid; gap: 2px; }
 .review-key input { font: inherit; color: var(--ink); background: var(--bg); border: 1px solid var(--line); border-radius: 8px; padding: 7px 10px; }
+.review-groups { display: flex; flex-wrap: wrap; gap: 6px 16px; }
+.review-group { display: inline-flex; gap: 6px; align-items: center; font-size: 0.88rem; cursor: pointer; }
