@@ -227,6 +227,35 @@ function ReviewForm({ b, onSave, onCancel }) {
   );
 }
 
+const quoteList = (xs) => xs.map((x, i) => <span key={x}>{i ? ", " : ""}&ldquo;{x}&rdquo;</span>);
+
+// Why the tool called this bill indirect: the rule that fired, in plain language.
+function WhyIndirect({ b }) {
+  const w = b.why;
+  if (!w || (b.tool || b.l) !== "indirect" || w.rule === "direct") return null;
+  let body;
+  if (w.rule === "strong_area") {
+    const areas = [...new Set(w.strong.map(([, a]) => AREA_NAMES[a] || a))];
+    body = <>it doesn&apos;t name domestic violence, but it uses wording that on its own marks a law survivors rely on:{" "}
+      {quoteList(w.strong.map(([t]) => t))} ({areas.join(", ")}).</>;
+  } else {
+    const byArea = {};
+    for (const [t, a] of w.areas) (byArea[a] = byArea[a] || []).push(t);
+    const parts = Object.entries(byArea).map(([a, ts], i, arr) => (
+      <span key={a}>{i ? (i === arr.length - 1 ? " and " : ", ") : ""}<b>{AREA_NAMES[a] || a}</b> ({quoteList(ts)})</span>
+    ));
+    body = <>it doesn&apos;t name domestic violence, but it changes {parts}, and it uses victim or safety language
+      ({quoteList(w.anchors.map(([t]) => t))}), adding up to {w.total} where {w.needed} is needed.</>;
+  }
+  return (
+    <div className="why-indirect">
+      <p><b>Why indirect:</b> {body}</p>
+      {w.quote && <p className="why-quote">The bill says <Quote q={w.quote.q} w={w.quote.w} /></p>}
+      {b.rv && b.l !== "indirect" && <p className="review-hint">This was the tool&apos;s reason; a review has since changed the label.</p>}
+    </div>
+  );
+}
+
 function Bill({ b, ids, reviewer, onSave }) {
   const st = stageOf(b.v);
   const law = b.v === "Chaptered";
@@ -262,6 +291,7 @@ function Bill({ b, ids, reviewer, onSave }) {
         {b.a.map((a) => <span key={a} className="tag">{AREA_NAMES[a] || a}</span>)}
         {b.p.map((p) => <span key={p} className="tag pop">{ID_NAME[p] || p}</span>)}
       </div>
+      <WhyIndirect b={b} />
       <WhyForIdentity b={b} ids={ids} />
       <details>
         <summary>Summary and why it was flagged</summary>

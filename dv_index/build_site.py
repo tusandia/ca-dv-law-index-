@@ -112,6 +112,43 @@ def codebook_html():
     return markdown.markdown(md, extensions=["tables"])
 
 
+def term_label(term):
+    """How a lexicon term reads in an explanation."""
+    return "a code section citation" if term.startswith("re:") else term.rstrip("*")
+
+
+def explain(r, lexicon, width=150):
+    """The deciding rule as data for the site, plus a quote around the deciding area term."""
+    try:
+        why = json.loads(r.get("reason") or "{}")
+    except ValueError:
+        return None
+    if why.get("rule") not in ("strong_area", "area_and_victim_language", "direct"):
+        return None
+    key = why["strong"][0][0] if why["rule"] == "strong_area" else (
+        why["areas"][0][0] if why["rule"] == "area_and_victim_language" else None)
+    quote = None
+    if key:
+        pat = next((t.pattern for t in lexicon if t.term == key), None)
+        text = r.get("digest") or ""
+        m = pat.search(text) if pat else None
+        if m:
+            a, b = max(0, m.start() - width), min(len(text), m.end() + width)
+            a = text.rfind(" ", 0, a) + 1 if a else 0
+            nb = text.find(" ", b)
+            b = nb if b < len(text) and nb != -1 else len(text)
+            quote = {"w": re.sub(r"\s+", " ", m.group(0)),
+                     "q": ("…" if a else "") + re.sub(r"\s+", " ", text[a:b]).strip() + ("…" if b < len(text) else "")}
+    out = {"rule": why["rule"], "quote": quote}
+    for k in ("strong", "areas", "anchors", "terms"):
+        if k in why:
+            out[k] = [[term_label(t), x] for t, x in why[k]]
+    for k in ("total", "needed"):
+        if k in why:
+            out[k] = why[k]
+    return out
+
+
 def bill_record(r, lexicon):
     """One flagged bill in the compact form both websites use. `r` has the flag.py columns."""
     return {
@@ -122,6 +159,7 @@ def bill_record(r, lexicon):
         "v": r["version_action"], "vid": r["version_id"], "d": r["action_date"], "u": r["url"],
         "x": excerpt(r["digest"]), "k": terms(r["matched_terms"]), "sc": float(r["score"] or 0),
         "rs": realm_snippets(f"{r['digest']} {r['subject']}", lexicon),
+        "why": explain(r, lexicon),
     }
 
 

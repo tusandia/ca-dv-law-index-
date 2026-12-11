@@ -26,6 +26,7 @@ Usage:
 
 import argparse
 import csv
+import json
 import re
 from dataclasses import dataclass
 from pathlib import Path
@@ -96,6 +97,19 @@ def classify(text, lexicon, direct_threshold=3.0, anchor_threshold=2.0):
     else:
         label = "none"
 
+    # The rule that decided the label, and the terms behind it, so a reader can see why.
+    if label == "direct":
+        reason = {"rule": "direct", "terms": [[t.term, t.weight] for t in direct],
+                  "total": direct_score, "needed": direct_threshold}
+    elif label == "indirect" and areas_strong:
+        reason = {"rule": "strong_area", "strong": [[t.term, t.area] for t in areas_strong]}
+    elif label == "indirect":
+        reason = {"rule": "area_and_victim_language", "areas": [[t.term, t.area] for t in areas_weak],
+                  "anchors": [[t.term, t.weight] for t in anchors],
+                  "total": sum(t.weight for t in anchors), "needed": anchor_threshold}
+    else:
+        reason = {"rule": "none"}
+
     areas = sorted({t.area for t in hits
                     if t.area and t.kind in ("direct", "area", "area_strong", "area_tag")})
     populations = sorted({t.area for t in hits if t.kind == "population"})
@@ -107,6 +121,7 @@ def classify(text, lexicon, direct_threshold=3.0, anchor_threshold=2.0):
         "pred_areas": ";".join(areas) if label != "none" else "",
         "populations": ";".join(populations),
         "matched_terms": "; ".join(f"{t.term} [{t.kind}]" for t in hits),
+        "reason": json.dumps(reason),
     }
 
 
