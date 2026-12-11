@@ -140,9 +140,21 @@ def explain(r, lexicon, width=150):
             quote = {"w": re.sub(r"\s+", " ", m.group(0)),
                      "q": ("…" if a else "") + re.sub(r"\s+", " ", text[a:b]).strip() + ("…" if b < len(text) else "")}
     out = {"rule": why["rule"], "quote": quote}
+    pats = {t.term: t.pattern for t in lexicon}
+    full = f"{r.get('title', '')} {r.get('subject', '')} {r.get('digest', '')}"
+
+    def shown(term):   # the bill's own word for a term, e.g. "immigration" rather than "immigra*"
+        m = pats[term].search(full) if term in pats else None
+        return re.sub(r"\s+", " ", m.group(0)).lower() if m and not term.startswith("re:") else term_label(term)
     for k in ("strong", "areas", "anchors", "terms"):
         if k in why:
-            out[k] = [[term_label(t), x] for t, x in why[k]]
+            seen, items = set(), []
+            for t, x in why[k]:
+                w = shown(t)
+                if (w, x) not in seen:
+                    seen.add((w, x))
+                    items.append([w, x])
+            out[k] = items
     for k in ("total", "needed"):
         if k in why:
             out[k] = why[k]

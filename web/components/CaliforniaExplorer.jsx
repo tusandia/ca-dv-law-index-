@@ -241,11 +241,14 @@ function WhyIndirect({ b }) {
   } else {
     const byArea = {};
     for (const [t, a] of w.areas) (byArea[a] = byArea[a] || []).push(t);
-    const parts = Object.entries(byArea).map(([a, ts], i, arr) => (
-      <span key={a}>{i ? (i === arr.length - 1 ? " and " : ", ") : ""}<b>{AREA_NAMES[a] || a}</b> ({quoteList(ts)})</span>
+    const ranked = Object.entries(byArea).sort((x, y) => y[1].length - x[1].length);
+    const top = ranked.slice(0, 3), more = ranked.length - top.length;
+    const parts = top.map(([a, ts], i) => (
+      <span key={a}>{i ? (i === top.length - 1 && !more ? " and " : ", ") : ""}<b>{AREA_NAMES[a] || a}</b> ({quoteList(ts.slice(0, 3))})</span>
     ));
+    if (more) parts.push(<span key="more">, and {more} more area{more > 1 ? "s" : ""}</span>);
     body = <>it doesn&apos;t name domestic violence, but it changes {parts}, and it uses victim or safety language
-      ({quoteList(w.anchors.map(([t]) => t))}), adding up to {w.total} where {w.needed} is needed.</>;
+      ({quoteList([...new Set(w.anchors.map(([t]) => t))].slice(0, 4))}), adding up to {w.total} where {w.needed} is needed.</>;
   }
   return (
     <div className="why-indirect">
