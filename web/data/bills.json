@@ -43,6 +43,38 @@
     "w": "Women",
     "q": "…tribunal of this state under certain conditions. The bill would expand the definition of a protection order to include any injunction or order under the federal Violence Against Women Act and would extend these provisions to orders issued by any state or other jurisdiction. The bill would make conforming changes. (7) Existing law authorizes the Department…"
    }
+  },
+  "why": {
+   "rule": "direct",
+   "quote": null,
+   "terms": [
+    [
+     "domestic violence",
+     3.0
+    ],
+    [
+     "violence against women act",
+     3.0
+    ],
+    [
+     "protective order",
+     1.0
+    ],
+    [
+     "restraining order",
+     1.0
+    ],
+    [
+     "a code section citation",
+     3.0
+    ],
+    [
+     "protection order",
+     2.0
+    ]
+   ],
+   "total": 13.0,
+   "needed": 3.0
   }
  },
  {
@@ -75,7 +107,43 @@
    "survivor"
   ],
   "sc": 22.0,
-  "rs": {}
+  "rs": {},
+  "why": {
+   "rule": "direct",
+   "quote": null,
+   "terms": [
+    [
+     "domestic violence",
+     3.0
+    ],
+    [
+     "coercive control",
+     3.0
+    ],
+    [
+     "domestic violence prevention act",
+     3.0
+    ],
+    [
+     "protective order",
+     1.0
+    ],
+    [
+     "restraining order",
+     1.0
+    ],
+    [
+     "a code section citation",
+     3.0
+    ],
+    [
+     "abusive partner",
+     1.0
+    ]
+   ],
+   "total": 15.0,
+   "needed": 3.0
+  }
  },
  {
   "id": "202520260AB2534",
@@ -113,6 +181,38 @@
     "w": "forced marriage",
     "q": "…relatives, or other sources of support. Existing law makes an intentional and knowing violation of a protective order punishable as a misdemeanor. This bill would include forced marriage for purposes of the act. The bill would define “forced marriage” as a spousal relationship in which one or both parties do not or cannot consent and one or both parties are…"
    }
+  },
+  "why": {
+   "rule": "direct",
+   "quote": null,
+   "terms": [
+    [
+     "domestic violence",
+     3.0
+    ],
+    [
+     "coercive control",
+     3.0
+    ],
+    [
+     "domestic violence prevention act",
+     3.0
+    ],
+    [
+     "protective order",
+     1.0
+    ],
+    [
+     "forced marriage",
+     3.0
+    ],
+    [
+     "a code section citation",
+     3.0
+    ]
+   ],
+   "total": 16.0,
+   "needed": 3.0
   }
  },
  {
@@ -151,6 +251,34 @@
     "w": "service members",
     "q": "…military installations located in whole or in part within the borders of its jurisdiction that govern the investigation and actions related to domestic violence involving service members assigned to units on those installations, as specified. This bill would incorporate additional changes to Section 6383 of the Family Code proposed by AB 1753 and SB 1395,…"
    }
+  },
+  "why": {
+   "rule": "direct",
+   "quote": null,
+   "terms": [
+    [
+     "domestic violence",
+     3.0
+    ],
+    [
+     "domestic violence prevention act",
+     3.0
+    ],
+    [
+     "military protective order",
+     3.0
+    ],
+    [
+     "protective order",
+     1.0
+    ],
+    [
+     "a code section citation",
+     3.0
+    ]
+   ],
+   "total": 13.0,
+   "needed": 3.0
   }
  },
  {
@@ -184,7 +312,27 @@
    "calworks"
   ],
   "sc": 17.0,
-  "rs": {}
+  "rs": {},
+  "why": {
+   "rule": "direct",
+   "quote": null,
+   "terms": [
+    [
+     "domestic violence",
+     3.0
+    ],
+    [
+     "domestic abuse",
+     3.0
+    ],
+    [
+     "abuser",
+     2.0
+    ]
+   ],
+   "total": 8.0,
+   "needed": 3.0
+  }
  },
  {
   "id": "202520260AB561",
@@ -223,6 +371,30 @@
     "w": "dependent adult",
     "q": "…court from charging a fee for a party, support person, or witness to appear remotely at a domestic violence restraining order hearing. (3) Existing law authorizes an elder or dependent adult who has suffered abuse to seek a protective order and prohibits a filing fee for a petition, response, or paper seeking the reissuance, modification, or enforcement of a…"
    }
+  },
+  "why": {
+   "rule": "direct",
+   "quote": null,
+   "terms": [
+    [
+     "domestic violence",
+     3.0
+    ],
+    [
+     "protective order",
+     1.0
+    ],
+    [
+     "restraining order",
+     1.0
+    ],
+    [
+     "a code section citation",
+     3.0
+    ]
+   ],
+   "total": 8.0,
+   "needed": 3.0
   }
  },
  {
@@ -264,6 +436,30 @@
     "w": "dependent adult",
     "q": "…person may petition the court for certain protective or restraining orders, including civil harassment restraining orders, domestic violence restraining orders, elder or dependent adult abuse restraining orders, gun violence restraining orders, postsecondary school restraining orders, and workplace violence restraining orders, to enjoin a restrained person…"
    }
+  },
+  "why": {
+   "rule": "direct",
+   "quote": null,
+   "terms": [
+    [
+     "domestic violence",
+     3.0
+    ],
+    [
+     "protective order",
+     1.0
+    ],
+    [
+     "restraining order",
+     1.0
+    ],
+    [
+     "a code section citation",
+     3.0
+    ]
+   ],
+   "total": 8.0,
+   "needed": 3.0
   }
  },
  {
@@ -296,7 +492,23 @@
    "title ix"
   ],
   "sc": 16.0,
-  "rs": {}
+  "rs": {},
+  "why": {
+   "rule": "direct",
+   "quote": null,
+   "terms": [
+    [
+     "domestic violence",
+     3.0
+    ],
+    [
+     "dating violence",
+     3.0
+    ]
+   ],
+   "total": 6.0,
+   "needed": 3.0
+  }
  },
  {
   "id": "202520260AB924",
@@ -334,6 +546,22 @@
     "w": "dependent adult",
     "q": "…household member, or immediate family member, as defined, was a victim of an act of domestic violence, sexual assault, stalking, human trafficking, abuse of an elder or a dependent adult, or of other specified crimes, and that the tenant intends to terminate the tenancy. Existing law prohibits a landlord from, due to the termination, requiring a tenant who…"
    }
+  },
+  "why": {
+   "rule": "direct",
+   "quote": null,
+   "terms": [
+    [
+     "domestic violence",
+     3.0
+    ],
+    [
+     "a code section citation",
+     3.0
+    ]
+   ],
+   "total": 6.0,
+   "needed": 3.0
   }
  },
  {
@@ -362,7 +590,35 @@
    "family code"
   ],
   "sc": 15.0,
-  "rs": {}
+  "rs": {},
+  "why": {
+   "rule": "direct",
+   "quote": null,
+   "terms": [
+    [
+     "domestic violence",
+     3.0
+    ],
+    [
+     "domestic violence prevention act",
+     3.0
+    ],
+    [
+     "strangulation",
+     1.0
+    ],
+    [
+     "a code section citation",
+     3.0
+    ],
+    [
+     "a code section citation",
+     3.0
+    ]
+   ],
+   "total": 13.0,
+   "needed": 3.0
+  }
  },
  {
   "id": "202520260SB871",
@@ -390,7 +646,35 @@
    "family code"
   ],
   "sc": 15.0,
-  "rs": {}
+  "rs": {},
+  "why": {
+   "rule": "direct",
+   "quote": null,
+   "terms": [
+    [
+     "domestic violence",
+     3.0
+    ],
+    [
+     "domestic violence prevention act",
+     3.0
+    ],
+    [
+     "strangulation",
+     1.0
+    ],
+    [
+     "a code section citation",
+     3.0
+    ],
+    [
+     "a code section citation",
+     3.0
+    ]
+   ],
+   "total": 13.0,
+   "needed": 3.0
+  }
  },
  {
   "id": "202520260AB878",
@@ -418,7 +702,27 @@
    "landlord"
   ],
   "sc": 14.0,
-  "rs": {}
+  "rs": {},
+  "why": {
+   "rule": "direct",
+   "quote": null,
+   "terms": [
+    [
+     "domestic violence",
+     3.0
+    ],
+    [
+     "a code section citation",
+     3.0
+    ],
+    [
+     "a code section citation",
+     3.0
+    ]
+   ],
+   "total": 9.0,
+   "needed": 3.0
+  }
  },
  {
   "id": "202520260SB1192",
@@ -448,7 +752,27 @@
    "family code"
   ],
   "sc": 13.0,
-  "rs": {}
+  "rs": {},
+  "why": {
+   "rule": "direct",
+   "quote": null,
+   "terms": [
+    [
+     "domestic violence",
+     3.0
+    ],
+    [
+     "restraining order",
+     1.0
+    ],
+    [
+     "a code section citation",
+     3.0
+    ]
+   ],
+   "total": 7.0,
+   "needed": 3.0
+  }
  },
  {
   "id": "202520260AB1657",
@@ -477,7 +801,27 @@
    "testimony"
   ],
   "sc": 11.0,
-  "rs": {}
+  "rs": {},
+  "why": {
+   "rule": "direct",
+   "quote": null,
+   "terms": [
+    [
+     "domestic violence",
+     3.0
+    ],
+    [
+     "restraining order",
+     1.0
+    ],
+    [
+     "a code section citation",
+     3.0
+    ]
+   ],
+   "total": 7.0,
+   "needed": 3.0
+  }
  },
  {
   "id": "202520260AB2275",
@@ -509,7 +853,23 @@
    "mental health"
   ],
   "sc": 11.0,
-  "rs": {}
+  "rs": {},
+  "why": {
+   "rule": "direct",
+   "quote": null,
+   "terms": [
+    [
+     "domestic violence",
+     3.0
+    ],
+    [
+     "protective order",
+     1.0
+    ]
+   ],
+   "total": 4.0,
+   "needed": 3.0
+  }
  },
  {
   "id": "202520260AB292",
@@ -533,7 +893,27 @@
    "probation"
   ],
   "sc": 10.0,
-  "rs": {}
+  "rs": {},
+  "why": {
+   "rule": "direct",
+   "quote": null,
+   "terms": [
+    [
+     "domestic violence",
+     3.0
+    ],
+    [
+     "a code section citation",
+     3.0
+    ],
+    [
+     "a code section citation",
+     3.0
+    ]
+   ],
+   "total": 9.0,
+   "needed": 3.0
+  }
  },
  {
   "id": "202520260SB1018",
@@ -561,7 +941,23 @@
    "grant program"
   ],
   "sc": 10.0,
-  "rs": {}
+  "rs": {},
+  "why": {
+   "rule": "direct",
+   "quote": null,
+   "terms": [
+    [
+     "domestic violence",
+     3.0
+    ],
+    [
+     "family violence",
+     3.0
+    ]
+   ],
+   "total": 6.0,
+   "needed": 3.0
+  }
  },
  {
   "id": "202520260SB50",
@@ -591,7 +987,23 @@
    "testimony"
   ],
   "sc": 10.0,
-  "rs": {}
+  "rs": {},
+  "why": {
+   "rule": "direct",
+   "quote": null,
+   "terms": [
+    [
+     "restraining order",
+     1.0
+    ],
+    [
+     "a code section citation",
+     3.0
+    ]
+   ],
+   "total": 4.0,
+   "needed": 3.0
+  }
  },
  {
   "id": "202520260SB841",
@@ -630,6 +1042,18 @@
     "w": "immigration",
     "q": "…family justice center, or human trafficking service provider from allowing access to the nonpublic areas of those facilities, except as required by state or federal law, for immigration enforcement activity, as defined, unless specified criteria are met, including a valid judicial warrant. This bill would provide that its provisions are severable. By creating…"
    }
+  },
+  "why": {
+   "rule": "direct",
+   "quote": null,
+   "terms": [
+    [
+     "domestic violence",
+     3.0
+    ]
+   ],
+   "total": 3.0,
+   "needed": 3.0
   }
  },
  {
@@ -673,6 +1097,18 @@
     "w": "youth",
     "q": "…requires the Board of State and Community Corrections to conduct a biennial inspection of each jail, juvenile hall, lockup, special purpose juvenile hall, camp, ranch, or secure youth treatment facility, as specified. Existing law specifies that a juvenile facility is unsuitable for the confinement of juveniles if the facility is not in compliance with…"
    }
+  },
+  "why": {
+   "rule": "direct",
+   "quote": null,
+   "terms": [
+    [
+     "domestic violence",
+     3.0
+    ]
+   ],
+   "total": 3.0,
+   "needed": 3.0
   }
  },
  {
@@ -706,6 +1142,22 @@
     "w": "gender-based violence",
     "q": "…bill contains costs mandated by the state, reimbursement for those costs shall be made pursuant to the statutory provisions noted above. CalWORKs: family violence option and gender-based violence information."
    }
+  },
+  "why": {
+   "rule": "direct",
+   "quote": null,
+   "terms": [
+    [
+     "domestic abuse",
+     3.0
+    ],
+    [
+     "family violence",
+     3.0
+    ]
+   ],
+   "total": 6.0,
+   "needed": 3.0
   }
  },
  {
@@ -749,6 +1201,18 @@
     "w": "youth",
     "q": "…requires the Board of State and Community Corrections to conduct a biennial inspection of each jail, juvenile hall, lockup, special purpose juvenile hall, camp, ranch, or secure youth treatment facility, as specified. Existing law specifies that a juvenile facility is unsuitable for the confinement of juveniles if the facility is not in compliance with…"
    }
+  },
+  "why": {
+   "rule": "direct",
+   "quote": null,
+   "terms": [
+    [
+     "domestic violence",
+     3.0
+    ]
+   ],
+   "total": 3.0,
+   "needed": 3.0
   }
  },
  {
@@ -784,6 +1248,26 @@
     "w": "minor",
     "q": "…determined by the court. Beginning July 1, 2027, this bill would additionally allow the court to issue a protective order, valid for up to the later of 10 years or until the minor victim reaches 18 years of age, restraining a defendant from any contact with a victim if the defendant has been convicted of a registerable sex offense involving a minor…"
    }
+  },
+  "why": {
+   "rule": "direct",
+   "quote": null,
+   "terms": [
+    [
+     "domestic violence",
+     3.0
+    ],
+    [
+     "protective order",
+     1.0
+    ],
+    [
+     "a code section citation",
+     3.0
+    ]
+   ],
+   "total": 7.0,
+   "needed": 3.0
   }
  },
  {
@@ -812,7 +1296,27 @@
    "family code"
   ],
   "sc": 9.0,
-  "rs": {}
+  "rs": {},
+  "why": {
+   "rule": "direct",
+   "quote": null,
+   "terms": [
+    [
+     "domestic violence",
+     3.0
+    ],
+    [
+     "protective order",
+     1.0
+    ],
+    [
+     "a code section citation",
+     3.0
+    ]
+   ],
+   "total": 7.0,
+   "needed": 3.0
+  }
  },
  {
   "id": "202520260AB1375",
@@ -840,7 +1344,19 @@
    "family code"
   ],
   "sc": 8.0,
-  "rs": {}
+  "rs": {},
+  "why": {
+   "rule": "direct",
+   "quote": null,
+   "terms": [
+    [
+     "domestic violence",
+     3.0
+    ]
+   ],
+   "total": 3.0,
+   "needed": 3.0
+  }
  },
  {
   "id": "202520260AB146",
@@ -877,6 +1393,18 @@
     "w": "Disability",
     "q": "…risk of, homelessness, including, among other programs, the CalWORKs Housing Support Program, the Home Safe Program, the Bringing Families Home Program, and the Housing and Disability Income Advocacy Program. This bill would require counties opting to participate in any of those programs to have written program policies and make them available to the public,…"
    }
+  },
+  "why": {
+   "rule": "direct",
+   "quote": null,
+   "terms": [
+    [
+     "domestic violence",
+     3.0
+    ]
+   ],
+   "total": 3.0,
+   "needed": 3.0
   }
  },
  {
@@ -903,7 +1431,27 @@
    "human trafficking"
   ],
   "sc": 8.0,
-  "rs": {}
+  "rs": {},
+  "why": {
+   "rule": "direct",
+   "quote": null,
+   "terms": [
+    [
+     "domestic violence",
+     3.0
+    ],
+    [
+     "protective order",
+     1.0
+    ],
+    [
+     "a code section citation",
+     3.0
+    ]
+   ],
+   "total": 7.0,
+   "needed": 3.0
+  }
  },
  {
   "id": "202520260AB1978",
@@ -937,6 +1485,18 @@
     "w": "minor",
     "q": "…provides for proceedings to determine the custody of a child, and establishes a presumption, affecting the burden of proof, that joint custody is in the best interest of a minor child, as specified. This bill would, for child custody proceedings filed on or after January 1, 2027, establish a rebuttable presumption that equal parenting time is in…"
    }
+  },
+  "why": {
+   "rule": "direct",
+   "quote": null,
+   "terms": [
+    [
+     "domestic abuse",
+     3.0
+    ]
+   ],
+   "total": 3.0,
+   "needed": 3.0
   }
  },
  {
@@ -972,6 +1532,18 @@
     "w": "women",
     "q": "…receiving state funding to address homelessness on or after January 1, 2024, to include families, people fleeing or attempting to flee domestic violence, and unaccompanied women within the vulnerable populations for whom specific system supports are developed to maintain homeless services and housing delivery. Existing law also requires the cities,…"
    }
+  },
+  "why": {
+   "rule": "direct",
+   "quote": null,
+   "terms": [
+    [
+     "domestic violence",
+     3.0
+    ]
+   ],
+   "total": 3.0,
+   "needed": 3.0
   }
  },
  {
@@ -999,7 +1571,23 @@
    "probation"
   ],
   "sc": 8.0,
-  "rs": {}
+  "rs": {},
+  "why": {
+   "rule": "direct",
+   "quote": null,
+   "terms": [
+    [
+     "intimate partner violence",
+     3.0
+    ],
+    [
+     "intimate partner",
+     2.0
+    ]
+   ],
+   "total": 5.0,
+   "needed": 3.0
+  }
  },
  {
   "id": "202520260AB919",
@@ -1025,7 +1613,19 @@
    "address confidentiality"
   ],
   "sc": 8.0,
-  "rs": {}
+  "rs": {},
+  "why": {
+   "rule": "direct",
+   "quote": null,
+   "terms": [
+    [
+     "domestic violence",
+     3.0
+    ]
+   ],
+   "total": 3.0,
+   "needed": 3.0
+  }
  },
  {
   "id": "202520260AB938",
@@ -1052,7 +1652,23 @@
    "probation"
   ],
   "sc": 8.0,
-  "rs": {}
+  "rs": {},
+  "why": {
+   "rule": "direct",
+   "quote": null,
+   "terms": [
+    [
+     "intimate partner violence",
+     3.0
+    ],
+    [
+     "intimate partner",
+     2.0
+    ]
+   ],
+   "total": 5.0,
+   "needed": 3.0
+  }
  },
  {
   "id": "202520260SB146",
@@ -1089,6 +1705,18 @@
     "w": "Disability",
     "q": "…risk of, homelessness, including, among other programs, the CalWORKs Housing Support Program, the Home Safe Program, the Bringing Families Home Program, and the Housing and Disability Income Advocacy Program. This bill would require counties opting to participate in any of those programs to have written program policies and make them available to the public,…"
    }
+  },
+  "why": {
+   "rule": "direct",
+   "quote": null,
+   "terms": [
+    [
+     "domestic violence",
+     3.0
+    ]
+   ],
+   "total": 3.0,
+   "needed": 3.0
   }
  },
  {
@@ -1121,6 +1749,22 @@
     "w": "youth",
     "q": "…internet website, and notify school districts, county offices of education, and charter schools of the availability of, a list of statewide resources that provide support to youth, and their families, who have been subjected to school-based discrimination, harassment, intimidation, or bullying. This bill would require the Superintendent, by July 1,…"
    }
+  },
+  "why": {
+   "rule": "direct",
+   "quote": null,
+   "terms": [
+    [
+     "dating violence",
+     3.0
+    ],
+    [
+     "teen dating violence",
+     1.0
+    ]
+   ],
+   "total": 4.0,
+   "needed": 3.0
   }
  },
  {
@@ -1144,7 +1788,27 @@
    "strangulation"
   ],
   "sc": 7.0,
-  "rs": {}
+  "rs": {},
+  "why": {
+   "rule": "direct",
+   "quote": null,
+   "terms": [
+    [
+     "a code section citation",
+     3.0
+    ],
+    [
+     "strangulation",
+     1.0
+    ],
+    [
+     "a code section citation",
+     3.0
+    ]
+   ],
+   "total": 7.0,
+   "needed": 3.0
+  }
  },
  {
   "id": "202520260AB2585",
@@ -1184,6 +1848,18 @@
     "w": "pregnant",
     "q": "…department to prioritize funding for pilot programs and projects California residents who age out of the extended foster care program at or after 21 years of age or who are pregnant individuals. Existing law requires the department, in determining the methodology and manner of distributing grants, to ensure that grant funds are awarded in an equitable…"
    }
+  },
+  "why": {
+   "rule": "direct",
+   "quote": null,
+   "terms": [
+    [
+     "domestic violence",
+     3.0
+    ]
+   ],
+   "total": 3.0,
+   "needed": 3.0
   }
  },
  {
@@ -1211,7 +1887,23 @@
    "family code"
   ],
   "sc": 7.0,
-  "rs": {}
+  "rs": {},
+  "why": {
+   "rule": "direct",
+   "quote": null,
+   "terms": [
+    [
+     "domestic violence",
+     3.0
+    ],
+    [
+     "protective order",
+     1.0
+    ]
+   ],
+   "total": 4.0,
+   "needed": 3.0
+  }
  },
  {
   "id": "202520260AB451",
@@ -1238,7 +1930,23 @@
    "gun violence restraining order"
   ],
   "sc": 7.0,
-  "rs": {}
+  "rs": {},
+  "why": {
+   "rule": "direct",
+   "quote": null,
+   "terms": [
+    [
+     "domestic violence",
+     3.0
+    ],
+    [
+     "restraining order",
+     1.0
+    ]
+   ],
+   "total": 4.0,
+   "needed": 3.0
+  }
  },
  {
   "id": "202520260SB768",
@@ -1265,7 +1973,23 @@
    "legal services"
   ],
   "sc": 7.0,
-  "rs": {}
+  "rs": {},
+  "why": {
+   "rule": "direct",
+   "quote": null,
+   "terms": [
+    [
+     "domestic violence",
+     3.0
+    ],
+    [
+     "restraining order",
+     1.0
+    ]
+   ],
+   "total": 4.0,
+   "needed": 3.0
+  }
  },
  {
   "id": "202520260SB857",
@@ -1301,6 +2025,18 @@
     "w": "minors",
     "q": "…Authority be deemed a reference to the California Correctional Training and Rehabilitation Authority. (3) Existing law establishes the jurisdiction of the juvenile court over minors who are between 12 and 17 years of age, who have violated a federal, state, or local law or ordinance, as specified, and over minors under 12 years of age who have been alleged…"
    }
+  },
+  "why": {
+   "rule": "direct",
+   "quote": null,
+   "terms": [
+    [
+     "a code section citation",
+     3.0
+    ]
+   ],
+   "total": 3.0,
+   "needed": 3.0
   }
  },
  {
@@ -1333,6 +2069,22 @@
     "w": "woman",
     "q": "(1) Existing law makes it a crime for a person to take a woman unlawfully, against her will, and by force, menace, or duress, compel her to marry that person, to marry any other person, or to be defiled, as specified. This bill would…"
    }
+  },
+  "why": {
+   "rule": "direct",
+   "quote": null,
+   "terms": [
+    [
+     "forced marriage",
+     3.0
+    ],
+    [
+     "coerced marriage",
+     1.0
+    ]
+   ],
+   "total": 4.0,
+   "needed": 3.0
   }
  },
  {
@@ -1357,7 +2109,23 @@
    "probation"
   ],
   "sc": 6.0,
-  "rs": {}
+  "rs": {},
+  "why": {
+   "rule": "direct",
+   "quote": null,
+   "terms": [
+    [
+     "domestic violence",
+     3.0
+    ],
+    [
+     "batterer",
+     2.0
+    ]
+   ],
+   "total": 5.0,
+   "needed": 3.0
+  }
  },
  {
   "id": "202520260AB1573",
@@ -1390,6 +2158,18 @@
     "w": "disabilities",
     "q": "…term “target population” for purposes of requirements applicable to the housing element to include certain persons, including persons with low incomes who have one or more disabilities and individuals eligible for specified developmental disability services. This bill, the Unseen and Unheard Housing Act, would provide that the definition of the term “target…"
    }
+  },
+  "why": {
+   "rule": "direct",
+   "quote": null,
+   "terms": [
+    [
+     "domestic violence",
+     3.0
+    ]
+   ],
+   "total": 3.0,
+   "needed": 3.0
   }
  },
  {
@@ -1415,7 +2195,23 @@
    "sentenc"
   ],
   "sc": 6.0,
-  "rs": {}
+  "rs": {},
+  "why": {
+   "rule": "direct",
+   "quote": null,
+   "terms": [
+    [
+     "domestic violence",
+     3.0
+    ],
+    [
+     "protective order",
+     1.0
+    ]
+   ],
+   "total": 4.0,
+   "needed": 3.0
+  }
  },
  {
   "id": "202520260AB2119",
@@ -1447,6 +2243,18 @@
     "w": "gender",
     "q": "…investigation of domestic violence complaints and sexual assault. This bill would require those courses and guidelines to include trauma-informed methods for responding to victims, gender-neutral or gender-inclusive language in reporting, and best practices for bias prevention. The bill would require the commission to prepare a course on gender bias in responding…"
    }
+  },
+  "why": {
+   "rule": "direct",
+   "quote": null,
+   "terms": [
+    [
+     "domestic violence",
+     3.0
+    ]
+   ],
+   "total": 3.0,
+   "needed": 3.0
   }
  },
  {
@@ -1472,7 +2280,23 @@
    "sentenc"
   ],
   "sc": 6.0,
-  "rs": {}
+  "rs": {},
+  "why": {
+   "rule": "direct",
+   "quote": null,
+   "terms": [
+    [
+     "domestic violence",
+     3.0
+    ],
+    [
+     "protective order",
+     1.0
+    ]
+   ],
+   "total": 4.0,
+   "needed": 3.0
+  }
  },
  {
   "id": "202520260AB479",
@@ -1494,7 +2318,23 @@
    "victim"
   ],
   "sc": 6.0,
-  "rs": {}
+  "rs": {},
+  "why": {
+   "rule": "direct",
+   "quote": null,
+   "terms": [
+    [
+     "intimate partner violence",
+     3.0
+    ],
+    [
+     "intimate partner",
+     2.0
+    ]
+   ],
+   "total": 5.0,
+   "needed": 3.0
+  }
  },
  {
   "id": "202520260AB633",
@@ -1517,7 +2357,23 @@
    "human trafficking"
   ],
   "sc": 6.0,
-  "rs": {}
+  "rs": {},
+  "why": {
+   "rule": "direct",
+   "quote": null,
+   "terms": [
+    [
+     "intimate partner violence",
+     3.0
+    ],
+    [
+     "intimate partner",
+     2.0
+    ]
+   ],
+   "total": 5.0,
+   "needed": 3.0
+  }
  },
  {
   "id": "202520260AB779",
@@ -1542,7 +2398,19 @@
    "child welfare"
   ],
   "sc": 6.0,
-  "rs": {}
+  "rs": {},
+  "why": {
+   "rule": "direct",
+   "quote": null,
+   "terms": [
+    [
+     "domestic violence",
+     3.0
+    ]
+   ],
+   "total": 3.0,
+   "needed": 3.0
+  }
  },
  {
   "id": "202520260SB623",
@@ -1591,6 +2459,18 @@
     "w": "religion",
     "q": "…the jurisdiction of this state are entitled to full and equal accommodations in all business establishments of every kind whatsoever, regardless of their sex, race, color, religion, ancestry, national origin, disability, medical condition, genetic information, marital status, sexual orientation, citizenship, primary language, or immigration status.…"
    }
+  },
+  "why": {
+   "rule": "direct",
+   "quote": null,
+   "terms": [
+    [
+     "domestic violence",
+     3.0
+    ]
+   ],
+   "total": 3.0,
+   "needed": 3.0
   }
  },
  {
@@ -1616,7 +2496,23 @@
    "family code"
   ],
   "sc": 5.0,
-  "rs": {}
+  "rs": {},
+  "why": {
+   "rule": "direct",
+   "quote": null,
+   "terms": [
+    [
+     "protective order",
+     1.0
+    ],
+    [
+     "a code section citation",
+     3.0
+    ]
+   ],
+   "total": 4.0,
+   "needed": 3.0
+  }
  },
  {
   "id": "202520260AB2261",
@@ -1641,7 +2537,23 @@
    "human trafficking"
   ],
   "sc": 5.0,
-  "rs": {}
+  "rs": {},
+  "why": {
+   "rule": "direct",
+   "quote": null,
+   "terms": [
+    [
+     "domestic violence",
+     3.0
+    ],
+    [
+     "protective order",
+     1.0
+    ]
+   ],
+   "total": 4.0,
+   "needed": 3.0
+  }
  },
  {
   "id": "202520260AB2542",
@@ -1666,7 +2578,23 @@
    "health care"
   ],
   "sc": 5.0,
-  "rs": {}
+  "rs": {},
+  "why": {
+   "rule": "direct",
+   "quote": null,
+   "terms": [
+    [
+     "domestic violence",
+     3.0
+    ],
+    [
+     "restraining order",
+     1.0
+    ]
+   ],
+   "total": 4.0,
+   "needed": 3.0
+  }
  },
  {
   "id": "202520260AB2701",
@@ -1690,7 +2618,23 @@
    "sentenc"
   ],
   "sc": 5.0,
-  "rs": {}
+  "rs": {},
+  "why": {
+   "rule": "direct",
+   "quote": null,
+   "terms": [
+    [
+     "domestic violence",
+     3.0
+    ],
+    [
+     "protective order",
+     1.0
+    ]
+   ],
+   "total": 4.0,
+   "needed": 3.0
+  }
  },
  {
   "id": "202520260SB814",
@@ -1721,6 +2665,18 @@
     "w": "women",
     "q": "…requires the council to set and measure progress toward goals to prevent and end homelessness among domestic violence survivors and their children and among unaccompanied women in California, as specified. The bill would require initial goals to be established by January 1, 2025, and those goals to be evaluated at least every 2 years to determine…"
    }
+  },
+  "why": {
+   "rule": "direct",
+   "quote": null,
+   "terms": [
+    [
+     "domestic violence",
+     3.0
+    ]
+   ],
+   "total": 3.0,
+   "needed": 3.0
   }
  },
  {
@@ -1742,7 +2698,19 @@
    "victim"
   ],
   "sc": 4.0,
-  "rs": {}
+  "rs": {},
+  "why": {
+   "rule": "direct",
+   "quote": null,
+   "terms": [
+    [
+     "domestic violence",
+     3.0
+    ]
+   ],
+   "total": 3.0,
+   "needed": 3.0
+  }
  },
  {
   "id": "202520260AB2052",
@@ -1770,6 +2738,18 @@
     "w": "dependent adult",
     "q": "…motion to suppress in progress in that court or another court. This bill would expand the types of cases that may support a finding of good cause to include a felony elder or dependent adult abuse violation where the victim is a cognitively impaired adult, as specified. The bill would define “cognitively impaired adult” for these purposes. This bill would incorporate…"
    }
+  },
+  "why": {
+   "rule": "direct",
+   "quote": null,
+   "terms": [
+    [
+     "domestic violence",
+     3.0
+    ]
+   ],
+   "total": 3.0,
+   "needed": 3.0
   }
  },
  {
@@ -1791,7 +2771,19 @@
    "victim"
   ],
   "sc": 4.0,
-  "rs": {}
+  "rs": {},
+  "why": {
+   "rule": "direct",
+   "quote": null,
+   "terms": [
+    [
+     "domestic violence",
+     3.0
+    ]
+   ],
+   "total": 3.0,
+   "needed": 3.0
+  }
  },
  {
   "id": "202520260AB1656",
@@ -1819,6 +2811,18 @@
     "w": "minor",
     "q": "…extortion, as defined, guilty of human trafficking. Existing law makes a person who causes, induces, or persuades, or attempts to cause, induce, or persuade, a person who is a minor at the time of commission of the offense to engage in a commercial sex act, with the intent to effect or maintain a violation of various felony or misdemeanor offenses, also…"
    }
+  },
+  "why": {
+   "rule": "direct",
+   "quote": null,
+   "terms": [
+    [
+     "domestic violence",
+     3.0
+    ]
+   ],
+   "total": 3.0,
+   "needed": 3.0
   }
  },
  {
@@ -1840,7 +2844,19 @@
    "human trafficking"
   ],
   "sc": 3.0,
-  "rs": {}
+  "rs": {},
+  "why": {
+   "rule": "direct",
+   "quote": null,
+   "terms": [
+    [
+     "domestic violence",
+     3.0
+    ]
+   ],
+   "total": 3.0,
+   "needed": 3.0
+  }
  },
  {
   "id": "202520260AB152",
@@ -1899,6 +2915,91 @@
     "w": "immigrants",
     "q": "…Refugee Resettlement and who are present in the state. This bill would expand eligibility for legal services provided under the latter component of the program to also include immigrants younger than 21 years of age in removal proceedings and would expand the services to which eligible individuals are entitled under that component to include social services.…"
    }
+  },
+  "why": {
+   "rule": "area_and_victim_language",
+   "quote": {
+    "w": "immigration",
+    "q": "…the California Food Assistance Program (CFAP) to provide nutrition benefits to households that are ineligible for CalFresh benefits solely due to their immigration status, as specified. Existing law requires that CFAP benefits be equivalent to SNAP benefits. Under existing law, operative on the date that the department…"
+   },
+   "areas": [
+    [
+     "immigra",
+     "immigration"
+    ],
+    [
+     "immigration status",
+     "immigration"
+    ],
+    [
+     "undocumented",
+     "immigration"
+    ],
+    [
+     "removal proceeding",
+     "immigration"
+    ],
+    [
+     "child custody",
+     "custody"
+    ],
+    [
+     "custody of the child",
+     "custody"
+    ],
+    [
+     "calworks",
+     "benefits"
+    ],
+    [
+     "calfresh",
+     "benefits"
+    ],
+    [
+     "medi-cal",
+     "benefits"
+    ],
+    [
+     "legal services",
+     "courts"
+    ],
+    [
+     "mental health",
+     "health"
+    ],
+    [
+     "grant program",
+     "services"
+    ],
+    [
+     "child welfare",
+     "child_welfare"
+    ],
+    [
+     "dependency",
+     "child_welfare"
+    ],
+    [
+     "foster",
+     "child_welfare"
+    ],
+    [
+     "juvenile court",
+     "child_welfare"
+    ]
+   ],
+   "anchors": [
+    [
+     "victim",
+     1.0
+    ],
+    [
+     "survivor",
+     1.0
+    ]
+   ],
+   "total": 2.0,
+   "needed": 2.0
   }
  },
  {
@@ -1958,6 +3059,91 @@
     "w": "immigrants",
     "q": "…Refugee Resettlement and who are present in the state. This bill would expand eligibility for legal services provided under the latter component of the program to also include immigrants younger than 21 years of age in removal proceedings and would expand the services to which eligible individuals are entitled under that component to include social services.…"
    }
+  },
+  "why": {
+   "rule": "area_and_victim_language",
+   "quote": {
+    "w": "immigration",
+    "q": "…the California Food Assistance Program (CFAP) to provide nutrition benefits to households that are ineligible for CalFresh benefits solely due to their immigration status, as specified. Existing law requires that CFAP benefits be equivalent to SNAP benefits. Under existing law, operative on the date that the department…"
+   },
+   "areas": [
+    [
+     "immigra",
+     "immigration"
+    ],
+    [
+     "immigration status",
+     "immigration"
+    ],
+    [
+     "undocumented",
+     "immigration"
+    ],
+    [
+     "removal proceeding",
+     "immigration"
+    ],
+    [
+     "child custody",
+     "custody"
+    ],
+    [
+     "custody of the child",
+     "custody"
+    ],
+    [
+     "calworks",
+     "benefits"
+    ],
+    [
+     "calfresh",
+     "benefits"
+    ],
+    [
+     "medi-cal",
+     "benefits"
+    ],
+    [
+     "legal services",
+     "courts"
+    ],
+    [
+     "mental health",
+     "health"
+    ],
+    [
+     "grant program",
+     "services"
+    ],
+    [
+     "child welfare",
+     "child_welfare"
+    ],
+    [
+     "dependency",
+     "child_welfare"
+    ],
+    [
+     "foster",
+     "child_welfare"
+    ],
+    [
+     "juvenile court",
+     "child_welfare"
+    ]
+   ],
+   "anchors": [
+    [
+     "victim",
+     1.0
+    ],
+    [
+     "survivor",
+     1.0
+    ]
+   ],
+   "total": 2.0,
+   "needed": 2.0
   }
  },
  {
@@ -2001,6 +3187,51 @@
     "w": "minors",
     "q": "…governmental body and a local educational agency, as those terms are defined, to each adopt codes of conduct and a sexual assault prevention plan that promote a safe environment for minors, as specified. The bill would require a local governmental body and a local educational agency to each adopt written policies, plans, or specifications regarding how grooming…"
    }
+  },
+  "why": {
+   "rule": "area_and_victim_language",
+   "quote": {
+    "w": "lease",
+    "q": "…to the Superintendent for approval. Existing law authorizes emergency apportionments to be provided through an interim loan from the General Fund and lease financing to be made available by the California Infrastructure and Economic Development Bank, which is authorized to issue bonds for purposes of the…"
+   },
+   "areas": [
+    [
+     "lease",
+     "housing"
+    ],
+    [
+     "mental health",
+     "health"
+    ],
+    [
+     "child welfare",
+     "child_welfare"
+    ],
+    [
+     "foster",
+     "child_welfare"
+    ],
+    [
+     "debt",
+     "financial"
+    ]
+   ],
+   "anchors": [
+    [
+     "victim",
+     1.0
+    ],
+    [
+     "abuse",
+     1.0
+    ],
+    [
+     "sexual assault",
+     1.0
+    ]
+   ],
+   "total": 3.0,
+   "needed": 2.0
   }
  },
  {
@@ -2040,6 +3271,19 @@
     "w": "minor",
     "q": "…$10,000 or as a felony by imprisonment in the county jail for 16 months or 2 or 3 years. This bill would additionally make that increased punishment applicable if the solicited minor was more than 3 years younger than the defendant at the time of the offense. The bill would require a defendant subject to that increased punishment, if granted probation,…"
    }
+  },
+  "why": {
+   "rule": "strong_area",
+   "quote": {
+    "w": "Victim Compensation",
+    "q": "…$1,000, and would establish the Survivor Support Fund and require that additional fine be deposited in the fund. The bill would require the California Victim Compensation Board to establish a grant program to provide grants to community-based organizations that provide direct services and outreach to victims of sex trafficking…"
+   },
+   "strong": [
+    [
+     "victim compensation",
+     "benefits"
+    ]
+   ]
   }
  },
  {
@@ -2078,6 +3322,19 @@
     "w": "youth",
     "q": "…legislation establishing a pilot program, administered by the State Department of Health Care Services, to provide grants to fund mental health and counseling services for youth survivors of gun violence and to reduce barriers to accessing these services. The bill would further state the intent of the Legislature to enact legislation establishing…"
    }
+  },
+  "why": {
+   "rule": "strong_area",
+   "quote": {
+    "w": "Victim Compensation",
+    "q": "Existing law generally provides for the compensation of victims and derivative victims of specified types of crimes by the California Victim Compensation Board from the Restitution Fund, a continuously appropriated fund, for specified losses suffered as a result of those crimes. Existing law sets forth…"
+   },
+   "strong": [
+    [
+     "victim compensation",
+     "benefits"
+    ]
+   ]
   }
  },
  {
@@ -2109,7 +3366,20 @@
    "juvenile court"
   ],
   "sc": 7.0,
-  "rs": {}
+  "rs": {},
+  "why": {
+   "rule": "strong_area",
+   "quote": {
+    "w": "gun violence restraining order",
+    "q": "…maintained by the department, except in specified circumstances, including, among others, for use by a state law enforcement agency seeking the issuance of a gun violence restraining order, and would make a violation of these provisions a misdemeanor. The bill would require notices or reports submitted pursuant to these provisions to include…"
+   },
+   "strong": [
+    [
+     "gun violence restraining order",
+     "firearms"
+    ]
+   ]
+  }
  },
  {
   "id": "202520260AB82",
@@ -2151,6 +3421,19 @@
     "w": "reproductive",
     "q": "(1) Existing law authorizes reproductive health care service providers, employees, volunteers, and patients, and individuals who face threats of violence or violence or harassment from the public because of their…"
    }
+  },
+  "why": {
+   "rule": "strong_area",
+   "quote": {
+    "w": "address confidentiality",
+    "q": "…specified conditions. Under existing law, any person who makes a false statement in an application is guilty of a misdemeanor. This bill would expand the address confidentiality program to a gender-affirming health care provider, employee, or volunteer, as defined, who faces threats of violence or harassment from the public because…"
+   },
+   "strong": [
+    [
+     "address confidentiality",
+     "privacy"
+    ]
+   ]
   }
  },
  {
@@ -2186,6 +3469,47 @@
     "w": "gender identity",
     "q": "…consider written reports from specified entities, including law enforcement and child protective services. Existing law prohibits the court from considering a person’s sex, gender identity, gender expression, or sexual orientation when determining the best interests of the child. The bill would also require the court to consider abuse that resulted in the conception…"
    }
+  },
+  "why": {
+   "rule": "area_and_victim_language",
+   "quote": {
+    "w": "child custody",
+    "q": "Existing law governs the determination of child custody and visitation in contested proceedings and requires the court, for purposes of deciding custody, to determine the best interests of the child based on…"
+   },
+   "areas": [
+    [
+     "child custody",
+     "custody"
+    ],
+    [
+     "legal custody",
+     "custody"
+    ],
+    [
+     "custody of the child",
+     "custody"
+    ],
+    [
+     "visitation",
+     "custody"
+    ],
+    [
+     "family code",
+     "custody"
+    ]
+   ],
+   "anchors": [
+    [
+     "abuse",
+     1.0
+    ],
+    [
+     "sexual assault",
+     1.0
+    ]
+   ],
+   "total": 2.0,
+   "needed": 2.0
   }
  },
  {
@@ -2214,7 +3538,20 @@
    "gun violence restraining order"
   ],
   "sc": 6.0,
-  "rs": {}
+  "rs": {},
+  "why": {
+   "rule": "strong_area",
+   "quote": {
+    "w": "gun violence restraining order",
+    "q": "Existing law authorizes a court to issue a gun violence restraining order to prohibit a person from purchasing or possessing a firearm or ammunition for a period of one to 5 years, subject to renewal for additional one- to 5-year…"
+   },
+   "strong": [
+    [
+     "gun violence restraining order",
+     "firearms"
+    ]
+   ]
+  }
  },
  {
   "id": "202520260AB2247",
@@ -2250,6 +3587,19 @@
     "w": "minors",
     "q": "…distributing funds to meet certain requirements, including, among other things, allowing youth survivors of gun violence, or their parents or guardians for survivors who are minors, to attest to their experiences of gun violence without requiring external documentation of the gun violence incident. The bill would create the Trauma Healing and Resilience…"
    }
+  },
+  "why": {
+   "rule": "strong_area",
+   "quote": {
+    "w": "Victim Compensation",
+    "q": "Existing law generally provides for the compensation of victims and derivative victims of specified types of crimes by the California Victim Compensation Board from the Restitution Fund, a continuously appropriated fund, for specified losses suffered as a result of those crimes. Existing law sets forth…"
+   },
+   "strong": [
+    [
+     "victim compensation",
+     "benefits"
+    ]
+   ]
   }
  },
  {
@@ -2296,6 +3646,19 @@
     "w": "reproductive",
     "q": "…confidentiality of identity for that person, subject to specified conditions. Existing law defines “designated health care services” to mean gender-affirming health care services or reproductive health care services. Under existing law, any person who makes a false statement in an application is guilty of a misdemeanor. Existing law prohibits a person, business,…"
    }
+  },
+  "why": {
+   "rule": "strong_area",
+   "quote": {
+    "w": "address confidentiality",
+    "q": "…patient, provider, or assistant, or other individuals residing at the same home address. This bill would, commencing October 1, 2027, similarly establish an address confidentiality program for a designated immigration support services provider, employee, or volunteer, as defined, who faces threats of violence or harassment from the…"
+   },
+   "strong": [
+    [
+     "address confidentiality",
+     "privacy"
+    ]
+   ]
   }
  },
  {
@@ -2325,7 +3688,44 @@
    "health care"
   ],
   "sc": 6.0,
-  "rs": {}
+  "rs": {},
+  "why": {
+   "rule": "area_and_victim_language",
+   "quote": {
+    "w": "Medi-Cal",
+    "q": "…establishes, within the agency, a number of departments and other entities, including the State Department of Health Care Services. Existing law provides for the Medi-Cal program, which is administered by the State Department of Health Care Services, and under which qualified low-income persons receive health care benefits.…"
+   },
+   "areas": [
+    [
+     "medi-cal",
+     "benefits"
+    ],
+    [
+     "unemployment insurance",
+     "benefits"
+    ],
+    [
+     "time off",
+     "employment"
+    ],
+    [
+     "health care",
+     "health"
+    ]
+   ],
+   "anchors": [
+    [
+     "victim",
+     1.0
+    ],
+    [
+     "abuse",
+     1.0
+    ]
+   ],
+   "total": 2.0,
+   "needed": 2.0
+  }
  },
  {
   "id": "202520260SB248",
@@ -2354,7 +3754,20 @@
    "personal information"
   ],
   "sc": 6.0,
-  "rs": {}
+  "rs": {},
+  "why": {
+   "rule": "strong_area",
+   "quote": {
+    "w": "gun violence restraining orders",
+    "q": "…includes certain information relevant to firearm ownership, such as information on how to legally transfer or relinquish a firearm and resources regarding gun violence restraining orders, among others."
+   },
+   "strong": [
+    [
+     "gun violence restraining order",
+     "firearms"
+    ]
+   ]
+  }
  },
  {
   "id": "202520260AB1078",
@@ -2382,7 +3795,36 @@
    "hospital"
   ],
   "sc": 5.0,
-  "rs": {}
+  "rs": {},
+  "why": {
+   "rule": "area_and_victim_language",
+   "quote": {
+    "w": "firearm",
+    "q": "(1) Existing law prohibits a person from carrying a concealed firearm or carrying a loaded firearm in public. Existing law authorizes a licensing authority, as specified, if certain requirements and other criteria are met,…"
+   },
+   "areas": [
+    [
+     "firearm",
+     "firearms"
+    ],
+    [
+     "hospital",
+     "health"
+    ]
+   ],
+   "anchors": [
+    [
+     "protective order",
+     1.0
+    ],
+    [
+     "restraining order",
+     1.0
+    ]
+   ],
+   "total": 2.0,
+   "needed": 2.0
+  }
  },
  {
   "id": "202520260AB1716",
@@ -2410,7 +3852,20 @@
    "student"
   ],
   "sc": 5.0,
-  "rs": {}
+  "rs": {},
+  "why": {
+   "rule": "strong_area",
+   "quote": {
+    "w": "Victim Compensation",
+    "q": "Existing law generally provides for the compensation of victims and derivative victims of specified types of crimes by the California Victim Compensation Board from the Restitution Fund, which is continuously appropriated to the board. Existing law authorizes the board to grant for pecuniary loss, when…"
+   },
+   "strong": [
+    [
+     "victim compensation",
+     "benefits"
+    ]
+   ]
+  }
  },
  {
   "id": "202520260AB2014",
@@ -2443,6 +3898,31 @@
     "w": "gender",
     "q": "…proceedings would have been different. This bill would additionally authorize a writ of habeas corpus to be prosecuted on the basis that evidence or argument likely to trigger gender-based stereotypes was admitted or relied upon by the prosecution at trial in a manner that created a reasonable probability that the outcome would have been different if…"
    }
+  },
+  "why": {
+   "rule": "area_and_victim_language",
+   "quote": {
+    "w": "testimony",
+    "q": "…that imprisonment or restraint. Existing law also authorizes a writ of habeas corpus to be prosecuted on the basis that competent and substantial expert testimony relating to intimate partner battering and its effects was not presented to the trier of fact at the trial court proceedings and is of such substance…"
+   },
+   "areas": [
+    [
+     "testimony",
+     "courts"
+    ],
+    [
+     "reproductive",
+     "health"
+    ]
+   ],
+   "anchors": [
+    [
+     "intimate partner",
+     2.0
+    ]
+   ],
+   "total": 2.0,
+   "needed": 2.0
   }
  },
  {
@@ -2480,6 +3960,35 @@
     "w": "gender",
     "q": "…discrimination and harassment, and that postsecondary educational institutions have an affirmative obligation to combat discrimination on the basis of, among other things, disability, gender, race, or ethnicity, and a responsibility to provide equal educational opportunity. A provision of the act applies to the University of California only to the extent that…"
    }
+  },
+  "why": {
+   "rule": "area_and_victim_language",
+   "quote": {
+    "w": "campus",
+    "q": "…the University of California to have the primary responsibility to prevent and address conduct that either creates a hostile environment for students on campus or results in differential treatment of students on campus, as specified. The act requires the trustees to, among other things, adopt rules and procedures…"
+   },
+   "areas": [
+    [
+     "campus",
+     "education"
+    ],
+    [
+     "student",
+     "education"
+    ]
+   ],
+   "anchors": [
+    [
+     "intimidat",
+     2.0
+    ],
+    [
+     "harassment",
+     1.0
+    ]
+   ],
+   "total": 3.0,
+   "needed": 2.0
   }
  },
  {
@@ -2507,7 +4016,36 @@
    "hospital"
   ],
   "sc": 5.0,
-  "rs": {}
+  "rs": {},
+  "why": {
+   "rule": "area_and_victim_language",
+   "quote": {
+    "w": "hospital",
+    "q": "…sentencing. This bill would require, in the case of a felony conviction for a violation of these provisions, the fact that the defendant was employed at a hospital where the offense occurred and the victim was in the defendant’s care or seeking medical care at the hospital to be a factor in aggravation in sentencing.…"
+   },
+   "areas": [
+    [
+     "hospital",
+     "health"
+    ]
+   ],
+   "anchors": [
+    [
+     "victim",
+     1.0
+    ],
+    [
+     "abuse",
+     1.0
+    ],
+    [
+     "perpetrator",
+     1.0
+    ]
+   ],
+   "total": 3.0,
+   "needed": 2.0
+  }
  },
  {
   "id": "202520260SB1217",
@@ -2534,7 +4072,40 @@
    "intimate image"
   ],
   "sc": 5.0,
-  "rs": {}
+  "rs": {},
+  "why": {
+   "rule": "area_and_victim_language",
+   "quote": {
+    "w": "Firearms",
+    "q": "…information centers relating to the identification, apprehension, and prevention of crimes, including the Violent Crime Information Center and the Automated Firearms System, among others. Existing law requires a business that controls the collection of a consumer’s personal information to delete that information upon…"
+   },
+   "areas": [
+    [
+     "firearm",
+     "firearms"
+    ],
+    [
+     "personal information",
+     "privacy"
+    ],
+    [
+     "intimate image",
+     "privacy"
+    ]
+   ],
+   "anchors": [
+    [
+     "victim",
+     1.0
+    ],
+    [
+     "violent crime",
+     1.0
+    ]
+   ],
+   "total": 2.0,
+   "needed": 2.0
+  }
  },
  {
   "id": "202520260SB289",
@@ -2567,6 +4138,39 @@
     "w": "Gender",
     "q": "…the campus’ implementation of and compliance with systemwide nondiscrimination policies, as provided. This bill would require the Attorney General to establish a statewide Gender and Sex Discrimination Educational Oversight Office. The bill would require the office to serve as a point of contact for students who are dissatisfied with their campus-based…"
    }
+  },
+  "why": {
+   "rule": "area_and_victim_language",
+   "quote": {
+    "w": "Title IX",
+    "q": "…adopt and implement a rape and sexual assault education program at each of their respective campuses or other facilities. Existing federal law, known as Title IX, prohibits a person, on the basis of sex, from being excluded from participation in, being denied the benefits of, or being subject to discrimination,…"
+   },
+   "areas": [
+    [
+     "title ix",
+     "education"
+    ],
+    [
+     "campus",
+     "education"
+    ],
+    [
+     "student",
+     "education"
+    ]
+   ],
+   "anchors": [
+    [
+     "sexual assault",
+     1.0
+    ],
+    [
+     "harassment",
+     1.0
+    ]
+   ],
+   "total": 2.0,
+   "needed": 2.0
   }
  },
  {
@@ -2600,6 +4204,19 @@
     "w": "minor",
     "q": "…specified law, including authorization to compensate an adult derivative victim for loss of income if certain conditions are satisfied and to compensate a victim who is a minor at the time of the crime, as specified. Existing law prohibits the amount payable to derivative victims pursuant to these provisions from exceeding $100,000. This bill would…"
    }
+  },
+  "why": {
+   "rule": "strong_area",
+   "quote": {
+    "w": "Victim Compensation",
+    "q": "Existing law generally provides for the compensation of victims and derivative victims of specified types of crimes by the California Victim Compensation Board from the Restitution Fund, which is continuously appropriated to the California Victim Compensation Board. Existing law defines terms for the purpose…"
+   },
+   "strong": [
+    [
+     "victim compensation",
+     "benefits"
+    ]
+   ]
   }
  },
  {
@@ -2625,7 +4242,36 @@
    "grant fund"
   ],
   "sc": 4.0,
-  "rs": {}
+  "rs": {},
+  "why": {
+   "rule": "area_and_victim_language",
+   "quote": {
+    "w": "grant program",
+    "q": "…underground storage tanks, as defined, by the State Water Resources Control Board. Existing law, until January 1, 2036, requires the board to conduct a loan and grant program to assist small businesses in upgrading, replacing, or removing project tanks to comply with underground storage tank and gasoline vapor control requirements.…"
+   },
+   "areas": [
+    [
+     "grant program",
+     "services"
+    ],
+    [
+     "grant fund",
+     "services"
+    ]
+   ],
+   "anchors": [
+    [
+     "victim",
+     1.0
+    ],
+    [
+     "survivor",
+     1.0
+    ]
+   ],
+   "total": 2.0,
+   "needed": 2.0
+  }
  },
  {
   "id": "202520260AB1775",
@@ -2663,6 +4309,35 @@
     "w": "Armed Forces",
     "q": "…them to assist, the initial licensure process for an applicant who supplies satisfactory evidence to the board that the applicant has served as an active duty member of the Armed Forces of the United States and was honorably discharged. This bill would extend that requirement and authorization to also include members who were discharged or received a discharge…"
    }
+  },
+  "why": {
+   "rule": "area_and_victim_language",
+   "quote": {
+    "w": "mental health",
+    "q": "…recipients of the services, such as prioritizing those who are able to demonstrate their less than honorable characterization of service was connected to a mental health condition, traumatic brain injury, sexual assault or harassment, or sexual orientation. This bill would instead require the program to help fund service…"
+   },
+   "areas": [
+    [
+     "mental health",
+     "health"
+    ],
+    [
+     "grant program",
+     "services"
+    ]
+   ],
+   "anchors": [
+    [
+     "sexual assault",
+     1.0
+    ],
+    [
+     "harassment",
+     1.0
+    ]
+   ],
+   "total": 2.0,
+   "needed": 2.0
   }
  },
  {
@@ -2689,7 +4364,32 @@
    "workplace"
   ],
   "sc": 4.0,
-  "rs": {}
+  "rs": {},
+  "why": {
+   "rule": "area_and_victim_language",
+   "quote": {
+    "w": "remote appearances",
+    "q": "…hearing and would prohibit any fee for appearing remotely. The bill would require the court of each county to develop rules and instructions for such remote appearances and post them on its website. The bill would also, commencing on January 1, 2028, require courts to allow filings related to such protective orders to…"
+   },
+   "areas": [
+    [
+     "remote appearance",
+     "courts"
+    ]
+   ],
+   "anchors": [
+    [
+     "protective order",
+     1.0
+    ],
+    [
+     "restraining order",
+     1.0
+    ]
+   ],
+   "total": 2.0,
+   "needed": 2.0
+  }
  },
  {
   "id": "202520260AB2212",
@@ -2713,7 +4413,32 @@
    "student"
   ],
   "sc": 4.0,
-  "rs": {}
+  "rs": {},
+  "why": {
+   "rule": "area_and_victim_language",
+   "quote": {
+    "w": "students",
+    "q": "The Equity in Higher Education Act provides, among other things, that all students have the right to participate fully in the educational process, free from discrimination and harassment. Existing law provides that sexual harassment…"
+   },
+   "areas": [
+    [
+     "student",
+     "education"
+    ]
+   ],
+   "anchors": [
+    [
+     "intimidat",
+     2.0
+    ],
+    [
+     "harassment",
+     1.0
+    ]
+   ],
+   "total": 3.0,
+   "needed": 2.0
+  }
  },
  {
   "id": "202520260AB2727",
@@ -2746,6 +4471,31 @@
     "w": "Elderly",
     "q": "…Parole Hearings, among other responsibilities, to conduct parole suitability hearings and determine whether an individual is suitable for parole. Existing law establishes the Elderly Parole Program for the purpose of reviewing parole suitability of inmates who are 50 years of age or older and who have served a minimum of 20 years of continuous incarceration…"
    }
+  },
+  "why": {
+   "rule": "area_and_victim_language",
+   "quote": {
+    "w": "Hospitals",
+    "q": "…to refer a person whose sexual dangerousness screening indicates that they may qualify as a sexually violent predator to the State Department of State Hospitals for further evaluation, as described. The bill would require commissioners who conduct hearings to undergo training in sex offender behaviors and risks.…"
+   },
+   "areas": [
+    [
+     "hospital",
+     "health"
+    ]
+   ],
+   "anchors": [
+    [
+     "victim",
+     1.0
+    ],
+    [
+     "sexual assault",
+     1.0
+    ]
+   ],
+   "total": 2.0,
+   "needed": 2.0
   }
  },
  {
@@ -2784,6 +4534,31 @@
     "w": "minor",
     "q": "…pretenses, or rape accomplished by threat of incarceration, arrest, or deportation. This bill would also include specified crimes involving the rape or sexual assault of a minor who has a developmental disability in the list of violent felonies. By expanding the scope of an enhancement, this bill would impose a state-mandated local program. The California…"
    }
+  },
+  "why": {
+   "rule": "area_and_victim_language",
+   "quote": {
+    "w": "deportation",
+    "q": "…include rape of a person unable to give consent due to disability, rape under false pretenses, or rape accomplished by threat of incarceration, arrest, or deportation. This bill would also include specified crimes involving the rape or sexual assault of a minor who has a developmental disability in the list of violent…"
+   },
+   "areas": [
+    [
+     "deportation",
+     "immigration"
+    ]
+   ],
+   "anchors": [
+    [
+     "victim",
+     1.0
+    ],
+    [
+     "sexual assault",
+     1.0
+    ]
+   ],
+   "total": 2.0,
+   "needed": 2.0
   }
  },
  {
@@ -2809,7 +4584,17 @@
    "code section citation"
   ],
   "sc": 4.0,
-  "rs": {}
+  "rs": {},
+  "why": {
+   "rule": "strong_area",
+   "quote": null,
+   "strong": [
+    [
+     "a code section citation",
+     "employment"
+    ]
+   ]
+  }
  },
  {
   "id": "202520260AB772",
@@ -2840,6 +4625,31 @@
     "w": "youth",
     "q": "…internet website and notify local educational agencies of the availability of a list of statewide resources, including community-based organizations, that provide support to youth, and their families, who have been subjected to school-based discrimination, harassment, intimidation, or bullying, as provided. Existing law requires a local educational…"
    }
+  },
+  "why": {
+   "rule": "area_and_victim_language",
+   "quote": {
+    "w": "campus",
+    "q": "…educational agency, as defined, a model policy on how to address certain reported acts of cyberbullying occurring outside of school hours and outside of the campus, as specified. The bill would require the model policy to clarify that local educational agencies are authorized, but not required, to address those acts.…"
+   },
+   "areas": [
+    [
+     "campus",
+     "education"
+    ]
+   ],
+   "anchors": [
+    [
+     "intimidat",
+     2.0
+    ],
+    [
+     "harassment",
+     1.0
+    ]
+   ],
+   "total": 3.0,
+   "needed": 2.0
   }
  },
  {
@@ -2872,6 +4682,35 @@
     "w": "Elder",
     "q": "…department has charge of the execution of specified laws relating to various financial institutions and financial products and services. This bill would enact the California Elder Financial Abuse Prevention Act, which would authorize a depository institution, as defined, to take specified actions when, based on their own observations or information…"
    }
+  },
+  "why": {
+   "rule": "area_and_victim_language",
+   "quote": {
+    "w": "financial institutions",
+    "q": "…Commissioner of Financial Protection and Innovation. Under existing law, the department has charge of the execution of specified laws relating to various financial institutions and financial products and services. This bill would enact the California Elder Financial Abuse Prevention Act, which would authorize a depository institution,…"
+   },
+   "areas": [
+    [
+     "financial institution",
+     "financial"
+    ]
+   ],
+   "anchors": [
+    [
+     "financial abuse",
+     1.0
+    ],
+    [
+     "victim",
+     1.0
+    ],
+    [
+     "abuse",
+     1.0
+    ]
+   ],
+   "total": 3.0,
+   "needed": 2.0
   }
  },
  {
@@ -2904,6 +4743,35 @@
     "w": "dependent adult",
     "q": "…principles of law and equity. Existing law requires all officers and employees of a financial institution to report known or suspected instances of financial abuse of an elder or dependent adult, as specified. Existing law imposes a civil penalty for violation of this prohibition in an amount not exceeding $1,000 or, if the failure to report is willful, a civil penalty…"
    }
+  },
+  "why": {
+   "rule": "area_and_victim_language",
+   "quote": {
+    "w": "financial institution",
+    "q": "…specify that those fund transfer provisions do not displace those principles of law and equity. Existing law requires all officers and employees of a financial institution to report known or suspected instances of financial abuse of an elder or dependent adult, as specified. Existing law imposes a civil penalty for violation…"
+   },
+   "areas": [
+    [
+     "financial institution",
+     "financial"
+    ]
+   ],
+   "anchors": [
+    [
+     "financial abuse",
+     1.0
+    ],
+    [
+     "victim",
+     1.0
+    ],
+    [
+     "abuse",
+     1.0
+    ]
+   ],
+   "total": 3.0,
+   "needed": 2.0
   }
  },
  {
@@ -2929,7 +4797,36 @@
    "grant fund"
   ],
   "sc": 4.0,
-  "rs": {}
+  "rs": {},
+  "why": {
+   "rule": "area_and_victim_language",
+   "quote": {
+    "w": "grant program",
+    "q": "…underground storage tanks, as defined, by the State Water Resources Control Board. Existing law, until January 1, 2036, requires the board to conduct a loan and grant program to assist small businesses in upgrading, replacing, or removing project tanks to comply with underground storage tank and gasoline vapor control requirements.…"
+   },
+   "areas": [
+    [
+     "grant program",
+     "services"
+    ],
+    [
+     "grant fund",
+     "services"
+    ]
+   ],
+   "anchors": [
+    [
+     "victim",
+     1.0
+    ],
+    [
+     "survivor",
+     1.0
+    ]
+   ],
+   "total": 2.0,
+   "needed": 2.0
+  }
  },
  {
   "id": "202520260SB334",
@@ -2967,6 +4864,39 @@
     "w": "Deaf",
     "q": "…the California Healthy Youth Act, requires school districts, charter schools, county boards of education, county superintendents of schools, the California School for the Deaf, and the California School for the Blind to ensure that all pupils in grades 7 to 12, inclusive, receive comprehensive sexual health education and human immunodeficiency…"
    }
+  },
+  "why": {
+   "rule": "area_and_victim_language",
+   "quote": {
+    "w": "Title IX",
+    "q": "(1) Existing federal law, known as Title IX, prohibits a person, on the basis of sex, from being excluded from participation in, being denied the benefits of, or being subject to discrimination…"
+   },
+   "areas": [
+    [
+     "title ix",
+     "education"
+    ]
+   ],
+   "anchors": [
+    [
+     "abuse",
+     1.0
+    ],
+    [
+     "sexual assault",
+     1.0
+    ],
+    [
+     "human trafficking",
+     0.0
+    ],
+    [
+     "harassment",
+     1.0
+    ]
+   ],
+   "total": 3.0,
+   "needed": 2.0
   }
  },
  {
@@ -2991,7 +4921,32 @@
    "shelter"
   ],
   "sc": 3.0,
-  "rs": {}
+  "rs": {},
+  "why": {
+   "rule": "area_and_victim_language",
+   "quote": {
+    "w": "shelter",
+    "q": "…situation such that their person or health is endangered as proscribed by specified law, including the intentional failure to provide adequate food, clothing, shelter, or medical care. Under existing law, prosecution of a misdemeanor must generally be commenced within one year of the commission of the offense, unless…"
+   },
+   "areas": [
+    [
+     "shelter",
+     "housing"
+    ]
+   ],
+   "anchors": [
+    [
+     "victim",
+     1.0
+    ],
+    [
+     "abuse",
+     1.0
+    ]
+   ],
+   "total": 2.0,
+   "needed": 2.0
+  }
  },
  {
   "id": "202520260AB1946",
@@ -3022,6 +4977,19 @@
     "w": "minor",
     "q": "…enable the platform to contact, as specified, a reporting user. Existing law defines child sexual abuse material for these purposes to include obscene matter that depicts a minor personally engaging in, or personally simulating, sexual conduct. This bill would revise the definition of child sexual abuse material to instead include an intimate visual…"
    }
+  },
+  "why": {
+   "rule": "strong_area",
+   "quote": {
+    "w": "Victim Compensation",
+    "q": "…Survivor Support Fund within the state treasury and makes moneys in the fund available, upon appropriation by the Legislature, for grants by the California Victim Compensation Board to community-based organizations that provide direct services to vulnerable individuals in areas with a high concentration of sex trafficking. This…"
+   },
+   "strong": [
+    [
+     "victim compensation",
+     "benefits"
+    ]
+   ]
   }
  },
  {
@@ -3047,7 +5015,20 @@
    "gun violence restraining order"
   ],
   "sc": 3.0,
-  "rs": {}
+  "rs": {},
+  "why": {
+   "rule": "strong_area",
+   "quote": {
+    "w": "gun violence restraining orders",
+    "q": "…of law enforcement agencies and requires specified law enforcement agencies to maintain policies on, among other things, use of force, hate crimes, and gun violence restraining orders. Existing law requires the Commission on Peace Officer Standards and Training to establish and keep updated a field training officer course relating to…"
+   },
+   "strong": [
+    [
+     "gun violence restraining order",
+     "firearms"
+    ]
+   ]
+  }
  },
  {
   "id": "202520260AB871",
@@ -3078,6 +5059,31 @@
     "w": "Dependent Adult",
     "q": "Existing law, the Elder Abuse and Dependent Adult Civil Protection Act, establishes procedures for the reporting, investigation, and prosecution of elder and dependent adult abuse. Existing law requires a mandated reporter…"
    }
+  },
+  "why": {
+   "rule": "area_and_victim_language",
+   "quote": {
+    "w": "financial institution",
+    "q": "…the local adult protective services agency or the local law enforcement agency within 2 working days. Existing law deems all officers and employees of a financial institution to be mandated reporters of suspected financial abuse of an elder or dependent adult. A mandated reporter who fails to report financial abuse of an elder…"
+   },
+   "areas": [
+    [
+     "financial institution",
+     "financial"
+    ]
+   ],
+   "anchors": [
+    [
+     "financial abuse",
+     1.0
+    ],
+    [
+     "abuse",
+     1.0
+    ]
+   ],
+   "total": 2.0,
+   "needed": 2.0
   }
  },
  {
@@ -3103,6 +5109,35 @@
    "office of emergency services"
   ],
   "sc": 3.0,
-  "rs": {}
+  "rs": {},
+  "why": {
+   "rule": "area_and_victim_language",
+   "quote": {
+    "w": "Office of Emergency Services",
+    "q": "…times. The bill would require the task force to, on or before January 1, 2029, and annually thereafter, report its findings and recommendations to the Office of Emergency Services, the Governor, the Attorney General, and the Legislature. The bill would make related findings and declarations."
+   },
+   "areas": [
+    [
+     "office of emergency services",
+     "services"
+    ]
+   ],
+   "anchors": [
+    [
+     "victim",
+     1.0
+    ],
+    [
+     "survivor",
+     1.0
+    ],
+    [
+     "human trafficking",
+     0.0
+    ]
+   ],
+   "total": 2.0,
+   "needed": 2.0
+  }
  }
 ]

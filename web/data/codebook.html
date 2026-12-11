@@ -115,6 +115,44 @@ rows coded afterward are the held-out check.</p>
 </table>
 <p>Rows 1–65 after these changes: relevant precision 0.67 → 0.83, recall 0.94 → 0.88;
 direct unchanged at 0.85 / 0.79. Across all 4,262 bills, see the "Latest changes" log on the website.</p>
+<h3>Automatic tuning from human labels</h3>
+<p>Every label a person gives is training data: the hand-coded sample and every
+review on the website. The latest review wins over a coded label. Each weekly full rebuild runs
+<code>auto_tune.py</code> before re-scoring the bills:</p>
+<ul>
+<li>
+<p>For each term, it counts how often bills containing the term got a label the
+  person rejected: flagged but labeled <em>none</em> (a false alarm), or unflagged but
+  labeled relevant (a miss). Rates are smoothed as (k+1)/(n+2), so a few labels
+  can't move a term. A label whose comment names the term counts twice for it.</p>
+</li>
+<li>
+<p>Identity corrections in reviews (ticking or unticking who a bill applies to)
+  replace the bill's identity tags on the site. They don't move weights
+  automatically; <code>review_report.py</code> lists the words behind removed tags as
+  candidates for narrowing the population terms.</p>
+</li>
+<li>
+<p>A term moves <strong>one step</strong> only with at least <strong>5</strong> labeled bills on that side
+  and a smoothed rate of at least <strong>0.65</strong>. One step means a weight −1 or +1, or
+  an impact-area term switching between counting toward <code>indirect</code> and tag-only.
+  After a move, the term waits <strong>28 days</strong> before it can move again. At most <strong>3</strong>
+  terms move per week.</p>
+</li>
+<li>
+<p><strong>Protected terms never move automatically:</strong> core names for DV, statutory
+  terms, and the relationship + abuse patterns. Changing those is a codebook
+  decision.</p>
+</li>
+<li>
+<p>Every move is noted on the term's row in <code>lexicon.csv</code> and logged with its
+  evidence in <code>reference/tuning_log.json</code>. To undo one, edit the row back and
+  delete the log entry.</p>
+</li>
+</ul>
+<p>Because tuning uses the coded sample, scores on that sample become optimistic
+over time. Keep a held-out set (rows coded after a change) for the evaluation
+you report.</p>
 <h2>2. <code>areas</code> (any that apply, separated by <code>;</code>)</h2>
 <p>Code every area the law <em>changes</em> for survivors. Use these exact codes so they
 can be compared with the tool's predictions:</p>
@@ -309,12 +347,23 @@ call went to <code>none</code>. These notes are what you'll use to revise the le
 <li>
 <p>Keep a log of rule changes; if a rule changes, re-check rows already coded.</p>
 </li>
-<li>Outside check: <code>python legiscan_check.py</code> runs LegiScan's full-text search for
+<li>
+<p>Reviews on the website: corrections made with the site's Review button are
+   committed to <code>web/data/reviews.json</code> (or, if a review sheet is connected,
+   copied daily to <code>web/data/visitor_reviews.json</code>) and override the tool's
+   label on the site.
+   <code>review_report.py</code> turns them into suggested term changes; apply a change
+   only when a pattern holds, and log it under "Revisions from hand-coding".
+   Reviews aren't a random sample, so don't count them in precision or recall.</p>
+</li>
+<li>
+<p>Outside check: <code>python legiscan_check.py</code> runs LegiScan's full-text search for
    each codebook concept and lists bills it finds that the tool did not flag.
    Code those bills by these same rules. A relevant one means a missing term or
    rule: add it to <code>lexicon.csv</code> and note it in the change log. LegiScan is a
    second keyword system, not a gold standard, so report it next to the
-   hand-coded evaluation, not instead of it.</li>
+   hand-coded evaluation, not instead of it.</p>
+</li>
 </ol>
 <h2>The federal layer</h2>
 <p>Federal law sets a floor that California builds on, and many state bills only
