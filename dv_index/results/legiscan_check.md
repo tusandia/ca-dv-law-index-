@@ -1,11 +1,11 @@
 # LegiScan full-text search vs. the flagging tool
 
-432 AB/SB bills returned by 12 LegiScan searches (CA, year code 2); 98 bills flagged by the tool.
+433 AB/SB bills returned by 12 LegiScan searches (CA, year code 2); 98 bills flagged by the tool.
 
 | | Bills |
 |---|---|
 | Found by both | 86 |
-| LegiScan only (candidate misses) | 346 |
+| LegiScan only (candidate misses) | 347 |
 | Tool only | 12 |
 
 LegiScan is a second keyword system, not a gold standard. Read the "LegiScan only" bills and code them: each one that is truly relevant points to a missing term or rule; each one that isn't shows a false hit the tool avoided.
@@ -44,13 +44,10 @@ LegiScan is a second keyword system, not a gold standard. Read the "LegiScan onl
 | [SB 431](https://legiscan.com/CA/bill/SB431/2025) | 98 | domestic violence; interpreters for victims; victims and custody | Assault and battery: utility workers. |
 | [SB 479](https://legiscan.com/CA/bill/SB479/2025) | 98 | domestic violence | Homeless adult and family multidisciplinary personnel teams. |
 | [AB 1109](https://legiscan.com/CA/bill/AB1109/2025) | 97 | domestic violence | Evidentiary privileges: union agent-represented worker privilege. |
-| [AB 112](https://legiscan.com/CA/bill/AB112/2025) | 97 | domestic violence; interpreters for victims; survivors; victims and custody; victims and housing | Budget Acts of 2022, 2023, 2024, and 2025. |
 | [AB 1318](https://legiscan.com/CA/bill/AB1318/2025) | 97 | domestic violence | Public social services: tax-exempt nonprofit organizations. |
-| [AB 1928](https://legiscan.com/CA/bill/AB1928/2025) | 97 | domestic violence; interpreters for victims | Sex equity: sexual harassment complaints. |
 | [AB 2066](https://legiscan.com/CA/bill/AB2066/2025) | 97 | domestic violence | Triggering event: pregnancy. |
 | [AB 2434](https://legiscan.com/CA/bill/AB2434/2025) | 97 | victims and custody | Inmates: visitation. |
 | [AB 2478](https://legiscan.com/CA/bill/AB2478/2025) | 97 | domestic violence; interpreters for victims; intimate partner / dating / family violence; protective and restraining orders; survivors; victims and custody; victims and housing | Kinship family approval. |
-| [AB 2767](https://legiscan.com/CA/bill/AB2767/2025) | 97 | domestic violence; interpreters for victims; victims and custody | Juveniles: family finding. |
 | [AB 383](https://legiscan.com/CA/bill/AB383/2025) | 97 | domestic violence; protective and restraining orders | Firearms: prohibition: minors. |
 | [AB 594](https://legiscan.com/CA/bill/AB594/2025) | 97 | domestic violence | Student health insurance. |
 | [AB 601](https://legiscan.com/CA/bill/AB601/2025) | 97 | domestic violence; interpreters for victims; victims and custody | Child abuse: reporting. |
@@ -61,12 +58,15 @@ LegiScan is a second keyword system, not a gold standard. Read the "LegiScan onl
 | [SB 459](https://legiscan.com/CA/bill/SB459/2025) | 97 | domestic violence | Peace officers: confidential communications: exceptions: group peer support services. |
 | [AB 1006](https://legiscan.com/CA/bill/AB1006/2025) | 96 | protective and restraining orders; victims and firearms | Firearms: concealed carry. |
 | [AB 1097](https://legiscan.com/CA/bill/AB1097/2025) | 96 | domestic violence; victims and firearms; victims and housing | Trespass. |
+| [AB 112](https://legiscan.com/CA/bill/AB112/2025) | 96 | domestic violence; interpreters for victims; survivors; victims and custody; victims and housing | Budget Acts of 2022, 2023, 2024, and 2025. |
 | [AB 114](https://legiscan.com/CA/bill/AB114/2025) | 96 | domestic violence; forced marriage, dowry, abandonment; interpreters for victims; intimate partner / dating / family violence; survivors; victims and housing | Budget Acts of 2022, 2023, 2024, and 2025. |
 | [AB 1162](https://legiscan.com/CA/bill/AB1162/2025) | 96 | domestic violence; victims and housing | Challenges to housing and community-serving projects. |
 | [AB 1324](https://legiscan.com/CA/bill/AB1324/2025) | 96 | domestic violence | CalWORKs. |
 | [AB 1875](https://legiscan.com/CA/bill/AB1875/2025) | 96 | domestic violence | Dissolution of marriage. |
+| [AB 1928](https://legiscan.com/CA/bill/AB1928/2025) | 96 | domestic violence; interpreters for victims | Sex equity: sexual harassment complaints. |
 | [AB 1959](https://legiscan.com/CA/bill/AB1959/2025) | 96 | intimate partner / dating / family violence; victims and custody; victims and firearms | Juvenile justice. |
 | [AB 2573](https://legiscan.com/CA/bill/AB2573/2025) | 96 | address confidentiality; domestic violence; interpreters for victims | Voter registration information: confidentiality. |
+| [AB 2767](https://legiscan.com/CA/bill/AB2767/2025) | 96 | domestic violence; interpreters for victims; victims and custody | Juveniles: family finding. |
 | [AB 329](https://legiscan.com/CA/bill/AB329/2025) | 96 | domestic violence; intimate partner / dating / family violence | California Healthy Youth Act: adoption. |
 | [AB 409](https://legiscan.com/CA/bill/AB409/2025) | 96 | domestic violence; protective and restraining orders | Open meetings: teleconferences: community college student body associations and student-run organizations. |
 | [SB 1433](https://legiscan.com/CA/bill/SB1433/2025) | 96 | U and T visas, VAWA; address confidentiality; domestic violence; interpreters for victims; intimate partner / dating / family violence; protective and restraining orders; survivors; victims and custody; victims and firearms; victims and housing | Maintenance of the codes. |
@@ -79,13 +79,11 @@ LegiScan is a second keyword system, not a gold standard. Read the "LegiScan onl
 | [AB 1267](https://legiscan.com/CA/bill/AB1267/2025) | 95 | domestic violence; interpreters for victims; protective and restraining orders | Marriage: prohibition on minors. |
 | [AB 14](https://legiscan.com/CA/bill/AB14/2027) | 95 | domestic violence | Triggering event: pregnancy. |
 | [AB 1483](https://legiscan.com/CA/bill/AB1483/2025) | 95 | victims and custody; victims and firearms | Supervision: violations. |
-| [AB 1521](https://legiscan.com/CA/bill/AB1521/2025) | 95 | interpreters for victims; protective and restraining orders; victims and custody; victims and housing | Committee on Judiciary: judiciary omnibus. |
 | [AB 2147](https://legiscan.com/CA/bill/AB2147/2025) | 95 | domestic violence | Criminal procedure: jurisdiction of public offenses. |
 | [AB 2165](https://legiscan.com/CA/bill/AB2165/2025) | 95 | domestic violence | Triggering event: loss of minimum essential coverage. |
 | [AB 2555](https://legiscan.com/CA/bill/AB2555/2025) | 95 | protective and restraining orders | English learners: reclassification. |
 | [AB 342](https://legiscan.com/CA/bill/AB342/2025) | 95 | domestic violence | Alcoholic beverages: hours of sale: hospitality zones. |
 | [AB 37](https://legiscan.com/CA/bill/AB37/2027) | 95 | interpreters for victims | Commission on Middle Eastern and North African American Affairs. |
-| [AB 461](https://legiscan.com/CA/bill/AB461/2025) | 95 | domestic violence | Truancy. |
 | [AB 562](https://legiscan.com/CA/bill/AB562/2025) | 95 | domestic violence | Foster care: placement: family finding. |
 | [SB 112](https://legiscan.com/CA/bill/SB112/2025) | 95 | domestic violence; interpreters for victims; survivors; victims and custody; victims and housing | Budget Acts of 2022, 2023, 2024, and 2025. |
 | [SB 113](https://legiscan.com/CA/bill/SB113/2025) | 95 | domestic violence; interpreters for victims; survivors; victims and custody; victims and firearms; victims and housing | Budget Act of 2026. |
@@ -94,6 +92,7 @@ LegiScan is a second keyword system, not a gold standard. Read the "LegiScan onl
 | [SB 378](https://legiscan.com/CA/bill/SB378/2025) | 95 | interpreters for victims; victims and custody | Online marketplaces: illicit cannabis: reporting and liability. |
 | [SB 873](https://legiscan.com/CA/bill/SB873/2025) | 95 | domestic violence; interpreters for victims; victims and custody | Courthouses: privilege from civil arrest. |
 | [AB 1187](https://legiscan.com/CA/bill/AB1187/2025) | 94 | domestic violence | Firearms: safety certificates. |
+| [AB 1521](https://legiscan.com/CA/bill/AB1521/2025) | 94 | interpreters for victims; protective and restraining orders; victims and custody; victims and housing | Committee on Judiciary: judiciary omnibus. |
 | [AB 1701](https://legiscan.com/CA/bill/AB1701/2025) | 94 | intimate partner / dating / family violence; victims and custody; victims and firearms | Recall and resentencing: school shootings. |
 | [AB 1730](https://legiscan.com/CA/bill/AB1730/2025) | 94 | U and T visas, VAWA; domestic violence | Community colleges: external resolution services for civil rights compliance: managing entity and civil rights coordinator. |
 | [AB 1824](https://legiscan.com/CA/bill/AB1824/2025) | 94 | domestic violence; protective and restraining orders | Indian children: guardianship or conservatorship proceedings. |
@@ -101,8 +100,8 @@ LegiScan is a second keyword system, not a gold standard. Read the "LegiScan onl
 | [AB 2510](https://legiscan.com/CA/bill/AB2510/2025) | 94 | domestic violence; interpreters for victims; victims and custody | CalWORKs. |
 | [AB 2764](https://legiscan.com/CA/bill/AB2764/2025) | 94 | interpreters for victims; victims and custody | Extended foster care. |
 | [AB 2796](https://legiscan.com/CA/bill/AB2796/2025) | 94 | domestic violence; survivors; victims and custody; victims and firearms | Criminal history information: background checks. |
+| [AB 461](https://legiscan.com/CA/bill/AB461/2025) | 94 | domestic violence | Truancy. |
 | [AB 579](https://legiscan.com/CA/bill/AB579/2025) | 94 | domestic violence; victims and custody | Yaeli’s Law. |
-| [AB 722](https://legiscan.com/CA/bill/AB722/2025) | 94 | domestic violence; intimate partner / dating / family violence; victims and housing | Reentry Housing and Workforce Development Program. |
 | [AB 926](https://legiscan.com/CA/bill/AB926/2025) | 94 | victims and custody | Juvenile court: visitation. |
 | [SB 103](https://legiscan.com/CA/bill/SB103/2025) | 94 | domestic violence; interpreters for victims; survivors; victims and custody; victims and housing | Budget Acts of 2022, 2023, and 2024. |
 | [SB 19](https://legiscan.com/CA/bill/SB19/2025) | 94 | domestic violence; protective and restraining orders; victims and custody; victims and firearms | Crimes: threats. |
@@ -120,27 +119,28 @@ LegiScan is a second keyword system, not a gold standard. Read the "LegiScan onl
 | [AB 2299](https://legiscan.com/CA/bill/AB2299/2025) | 93 | domestic violence | California Antihunger Response and Employment Training Act of 2026. |
 | [AB 2600](https://legiscan.com/CA/bill/AB2600/2025) | 93 | domestic violence | Immigration: access to legal counsel. |
 | [AB 548](https://legiscan.com/CA/bill/AB548/2025) | 93 | domestic violence | Enhanced Services for Asylees and Vulnerable Noncitizens program. |
+| [AB 722](https://legiscan.com/CA/bill/AB722/2025) | 93 | domestic violence; intimate partner / dating / family violence; victims and housing | Reentry Housing and Workforce Development Program. |
 | [AB 896](https://legiscan.com/CA/bill/AB896/2025) | 93 | domestic violence; interpreters for victims; survivors; victims and custody | Foster care: placement transition planning. |
-| [SB 109](https://legiscan.com/CA/bill/SB109/2025) | 93 | U and T visas, VAWA; domestic violence; interpreters for victims; protective and restraining orders; survivors; victims and custody; victims and firearms; victims and housing | Budget Act of 2026. |
 | [SB 290](https://legiscan.com/CA/bill/SB290/2025) | 93 | domestic violence | CalWORKs. |
-| [SB 862](https://legiscan.com/CA/bill/SB862/2025) | 93 | domestic violence; interpreters for victims; survivors; victims and custody | Health. |
-| [AB 1563](https://legiscan.com/CA/bill/AB1563/2025) | 92 | U and T visas, VAWA; domestic violence; interpreters for victims; protective and restraining orders; survivors; victims and custody; victims and firearms; victims and housing | Budget Act of 2026. |
 | [AB 20](https://legiscan.com/CA/bill/AB20/2025) | 92 | domestic violence; interpreters for victims; survivors; victims and housing | Homelessness: People First Housing Act of 2025. |
 | [AB 227](https://legiscan.com/CA/bill/AB227/2025) | 92 | U and T visas, VAWA; domestic violence; interpreters for victims; protective and restraining orders; survivors; victims and custody; victims and firearms; victims and housing | Budget Act of 2025. |
 | [SB 105](https://legiscan.com/CA/bill/SB105/2025) | 92 | domestic violence; forced marriage, dowry, abandonment; interpreters for victims; intimate partner / dating / family violence; survivors; victims and custody; victims and firearms; victims and housing | Budget Acts of 2021, 2023, 2024, and 2025. |
-| [SB 879](https://legiscan.com/CA/bill/SB879/2025) | 92 | U and T visas, VAWA; domestic violence; interpreters for victims; protective and restraining orders; survivors; victims and custody; victims and firearms; victims and housing | Budget Act of 2026. |
+| [SB 109](https://legiscan.com/CA/bill/SB109/2025) | 92 | U and T visas, VAWA; domestic violence; interpreters for victims; protective and restraining orders; survivors; victims and custody; victims and firearms; victims and housing | Budget Act of 2026. |
+| [SB 862](https://legiscan.com/CA/bill/SB862/2025) | 92 | domestic violence; interpreters for victims; survivors; victims and custody | Health. |
 | [AB 102](https://legiscan.com/CA/bill/AB102/2025) | 91 | domestic violence; forced marriage, dowry, abandonment; interpreters for victims; intimate partner / dating / family violence; survivors; victims and custody; victims and firearms; victims and housing | Budget Act of 2025. |
 | [AB 105](https://legiscan.com/CA/bill/AB105/2025) | 91 | domestic violence; forced marriage, dowry, abandonment; interpreters for victims; intimate partner / dating / family violence; survivors; victims and custody; victims and firearms; victims and housing | Budget Acts of 2021, 2023, 2024, and 2025. |
 | [AB 1170](https://legiscan.com/CA/bill/AB1170/2025) | 91 | domestic violence; interpreters for victims; protective and restraining orders; victims and custody; victims and firearms; victims and housing | Maintenance of the codes. |
+| [AB 1563](https://legiscan.com/CA/bill/AB1563/2025) | 91 | U and T visas, VAWA; domestic violence; interpreters for victims; protective and restraining orders; survivors; victims and custody; victims and firearms; victims and housing | Budget Act of 2026. |
 | [AB 2146](https://legiscan.com/CA/bill/AB2146/2025) | 91 | domestic violence; survivors | Coordinated Entry System: study. |
 | [AB 256](https://legiscan.com/CA/bill/AB256/2025) | 91 | domestic violence; protective and restraining orders | Crimes: intoxication and firearms. |
-| [SB 101](https://legiscan.com/CA/bill/SB101/2025) | 91 | U and T visas, VAWA; domestic violence; interpreters for victims; protective and restraining orders; survivors; victims and custody; victims and firearms; victims and housing | Budget Act of 2025. |
-| [SB 111](https://legiscan.com/CA/bill/SB111/2025) | 91 | domestic violence; interpreters for victims; survivors; victims and custody; victims and firearms; victims and housing | Budget Act of 2026. |
 | [SB 170](https://legiscan.com/CA/bill/SB170/2025) | 91 | interpreters for victims; protective and restraining orders; victims and housing | Governor’s Reorganization Plan No. 1 of 2025: codification. |
 | [SB 65](https://legiscan.com/CA/bill/SB65/2025) | 91 | U and T visas, VAWA; domestic violence; interpreters for victims; protective and restraining orders; survivors; victims and custody; victims and firearms; victims and housing | Budget Act of 2025. |
+| [SB 879](https://legiscan.com/CA/bill/SB879/2025) | 91 | U and T visas, VAWA; domestic violence; interpreters for victims; protective and restraining orders; survivors; victims and custody; victims and firearms; victims and housing | Budget Act of 2026. |
 | [AB 101](https://legiscan.com/CA/bill/AB101/2025) | 90 | U and T visas, VAWA; domestic violence; interpreters for victims; protective and restraining orders; survivors; victims and custody; victims and firearms; victims and housing | Budget Act of 2025. |
-| [SB 102](https://legiscan.com/CA/bill/SB102/2025) | 90 | domestic violence; forced marriage, dowry, abandonment; interpreters for victims; intimate partner / dating / family violence; survivors; victims and custody; victims and firearms; victims and housing | Budget Act of 2025. |
+| [SB 101](https://legiscan.com/CA/bill/SB101/2025) | 90 | U and T visas, VAWA; domestic violence; interpreters for victims; protective and restraining orders; survivors; victims and custody; victims and firearms; victims and housing | Budget Act of 2025. |
+| [SB 111](https://legiscan.com/CA/bill/SB111/2025) | 90 | domestic violence; interpreters for victims; survivors; victims and custody; victims and firearms; victims and housing | Budget Act of 2026. |
 | [AB 111](https://legiscan.com/CA/bill/AB111/2025) | 89 | domestic violence; interpreters for victims; survivors; victims and custody; victims and firearms; victims and housing | Budget Act of 2026. |
+| [SB 102](https://legiscan.com/CA/bill/SB102/2025) | 89 | domestic violence; forced marriage, dowry, abandonment; interpreters for victims; intimate partner / dating / family violence; survivors; victims and custody; victims and firearms; victims and housing | Budget Act of 2025. |
 | [AB 1401](https://legiscan.com/CA/bill/AB1401/2025) | 88 | protective and restraining orders | Pupil records: parental access. |
 | [AB 170](https://legiscan.com/CA/bill/AB170/2025) | 88 | interpreters for victims; protective and restraining orders; victims and housing | Governor’s Reorganization Plan No. 1 of 2025: codification. |
 | [AB 1464](https://legiscan.com/CA/bill/AB1464/2025) | 87 | domestic violence; victims and custody | Housing preferences. |
@@ -151,10 +151,10 @@ LegiScan is a second keyword system, not a gold standard. Read the "LegiScan onl
 | [AB 121](https://legiscan.com/CA/bill/AB121/2025) | 86 | interpreters for victims; victims and custody; victims and housing | Education finance: education omnibus budget trailer bill. |
 | [SB 672](https://legiscan.com/CA/bill/SB672/2025) | 86 | domestic violence | The Youth Rehabilitation and Opportunity Act. |
 | [SB 121](https://legiscan.com/CA/bill/SB121/2025) | 84 | interpreters for victims; victims and custody; victims and housing | Education finance: education omnibus budget trailer bill. |
-| [AB 104](https://legiscan.com/CA/bill/AB104/2025) | 83 | survivors; victims and firearms | Budget Act of 2025. |
 | [SB 775](https://legiscan.com/CA/bill/SB775/2025) | 83 | interpreters for victims; victims and custody; victims and housing | Board of Psychology and Board of Behavioral Sciences. |
-| [AB 150](https://legiscan.com/CA/bill/AB150/2025) | 82 | domestic violence | Early care and education. |
+| [AB 104](https://legiscan.com/CA/bill/AB104/2025) | 82 | survivors; victims and firearms | Budget Act of 2025. |
 | [AB 179](https://legiscan.com/CA/bill/AB179/2025) | 82 | interpreters for victims; survivors; victims and housing | Housing. |
+| [AB 150](https://legiscan.com/CA/bill/AB150/2025) | 81 | domestic violence | Early care and education. |
 | [SB 957](https://legiscan.com/CA/bill/SB957/2025) | 81 | domestic violence | Civil detention facilities. |
 | [AB 1037](https://legiscan.com/CA/bill/AB1037/2025) | 80 | domestic violence; interpreters for victims; victims and custody | Public health: substance use disorder. |
 | [SB 104](https://legiscan.com/CA/bill/SB104/2025) | 79 | survivors; victims and firearms | Budget Act of 2025. |
@@ -163,15 +163,15 @@ LegiScan is a second keyword system, not a gold standard. Read the "LegiScan onl
 | [SB 150](https://legiscan.com/CA/bill/SB150/2025) | 77 | domestic violence | Early care and education. |
 | [SB 934](https://legiscan.com/CA/bill/SB934/2025) | 76 | survivors | Sexual orientation or gender identity change efforts. |
 | [SB 133](https://legiscan.com/CA/bill/SB133/2025) | 75 | domestic violence | Education finance: education omnibus trailer bill. |
-| [AB 144](https://legiscan.com/CA/bill/AB144/2025) | 74 | domestic violence; survivors | Health. |
+| [AB 144](https://legiscan.com/CA/bill/AB144/2025) | 73 | domestic violence; survivors | Health. |
 | [AB 100](https://legiscan.com/CA/bill/AB100/2025) | 70 | interpreters for victims; survivors; victims and housing | Budget Acts of 2023 and 2024. |
-| [AB 133](https://legiscan.com/CA/bill/AB133/2025) | 70 | domestic violence | Education finance: education omnibus trailer bill. |
-| [SB 144](https://legiscan.com/CA/bill/SB144/2025) | 69 | domestic violence; survivors | Health. |
+| [AB 133](https://legiscan.com/CA/bill/AB133/2025) | 69 | domestic violence | Education finance: education omnibus trailer bill. |
 | [AB 1932](https://legiscan.com/CA/bill/AB1932/2025) | 68 | intimate partner / dating / family violence; survivors; victims and firearms | Department of Social Services: C.R.I.S.E.S. Grant Pilot Program 2.0. |
+| [SB 144](https://legiscan.com/CA/bill/SB144/2025) | 68 | domestic violence; survivors | Health. |
 | [SB 100](https://legiscan.com/CA/bill/SB100/2025) | 67 | interpreters for victims; survivors; victims and housing | Budget Acts of 2023 and 2024. |
-| [SB 164](https://legiscan.com/CA/bill/SB164/2025) | 65 | interpreters for victims; survivors; victims and custody; victims and housing | Health. |
 | [AB 164](https://legiscan.com/CA/bill/AB164/2025) | 64 | interpreters for victims; survivors; victims and custody; victims and housing | Health. |
 | [SB 1421](https://legiscan.com/CA/bill/SB1421/2025) | 64 | victims and custody | California Child and Family Service Review System: nonminor dependents. |
+| [SB 164](https://legiscan.com/CA/bill/SB164/2025) | 64 | interpreters for victims; survivors; victims and custody; victims and housing | Health. |
 | [AB 1011](https://legiscan.com/CA/bill/AB1011/2025) | 63 | victims and custody | Crimes: child abuse and neglect: sentence credits. |
 | [AB 1094](https://legiscan.com/CA/bill/AB1094/2025) | 63 | victims and custody | Crimes: torture of a minor: parole. |
 | [AB 1178](https://legiscan.com/CA/bill/AB1178/2025) | 63 | victims and custody; victims and firearms | Peace officers: confidentiality of records. |
@@ -184,6 +184,7 @@ LegiScan is a second keyword system, not a gold standard. Read the "LegiScan onl
 | [AB 2273](https://legiscan.com/CA/bill/AB2273/2025) | 63 | victims and custody; victims and firearms | Crimes: SCRIVNER Act. |
 | [AB 2274](https://legiscan.com/CA/bill/AB2274/2025) | 63 | victims and custody; victims and firearms | Crimes: plea deals. |
 | [AB 2405](https://legiscan.com/CA/bill/AB2405/2025) | 63 | victims and custody | Mental health. |
+| [AB 46](https://legiscan.com/CA/bill/AB46/2025) | 63 | victims and custody; victims and firearms | Diversion. |
 | [AB 568](https://legiscan.com/CA/bill/AB568/2025) | 63 | interpreters for victims; victims and custody; victims and firearms | Tule East Groundwater Sustainability Agency Act. |
 | [AB 572](https://legiscan.com/CA/bill/AB572/2025) | 63 | victims and custody | Criminal procedure: interrogations. |
 | [AB 812](https://legiscan.com/CA/bill/AB812/2025) | 63 | intimate partner / dating / family violence; victims and custody | Recall and resentencing: incarcerated firefighters. |
@@ -197,23 +198,23 @@ LegiScan is a second keyword system, not a gold standard. Read the "LegiScan onl
 | [AB 1071](https://legiscan.com/CA/bill/AB1071/2025) | 62 | interpreters for victims; protective and restraining orders; victims and custody | Criminal procedure: discrimination. |
 | [AB 1245](https://legiscan.com/CA/bill/AB1245/2025) | 62 | interpreters for victims | State contracts: certification process: forced labor and human trafficking. |
 | [AB 1504](https://legiscan.com/CA/bill/AB1504/2025) | 62 | survivors; victims and custody | California Massage Therapy Council. |
+| [AB 1647](https://legiscan.com/CA/bill/AB1647/2025) | 62 | victims and firearms | Juveniles: transfer to criminal court: criminal procedure. |
 | [AB 1667](https://legiscan.com/CA/bill/AB1667/2025) | 62 | victims and custody; victims and firearms | Serious felonies: furnishing fentanyl to a minor. |
 | [AB 1676](https://legiscan.com/CA/bill/AB1676/2025) | 62 | victims and custody | Mental health services: assisted outpatient treatment: involuntary medication. |
 | [AB 1688](https://legiscan.com/CA/bill/AB1688/2025) | 62 | interpreters for victims; victims and custody | Child abuse or neglect: reporting. |
 | [AB 17](https://legiscan.com/CA/bill/AB17/2027) | 62 | victims and custody | Sex offenses: registration. |
 | [AB 1897](https://legiscan.com/CA/bill/AB1897/2025) | 62 | victims and custody; victims and firearms | Mentally disordered offenders: criteria for commitment. |
+| [AB 1968](https://legiscan.com/CA/bill/AB1968/2025) | 62 | victims and firearms | Juveniles: transfer to court of criminal jurisdiction: offense. |
 | [AB 2342](https://legiscan.com/CA/bill/AB2342/2025) | 62 | interpreters for victims; survivors; victims and housing | Parole. |
 | [AB 2393](https://legiscan.com/CA/bill/AB2393/2025) | 62 | victims and custody; victims and firearms | False imprisonment: false arrest: remedies. |
 | [AB 2582](https://legiscan.com/CA/bill/AB2582/2025) | 62 | victims and custody; victims and housing | Crimes: prostitution. |
 | [AB 2636](https://legiscan.com/CA/bill/AB2636/2025) | 62 | victims and custody; victims and firearms | Juveniles. |
 | [AB 2683](https://legiscan.com/CA/bill/AB2683/2025) | 62 | protective and restraining orders; victims and custody; victims and firearms | Crimes: child endangerment. |
 | [AB 381](https://legiscan.com/CA/bill/AB381/2025) | 62 | interpreters for victims | State contracts: certification process: forced labor and human trafficking. |
-| [AB 46](https://legiscan.com/CA/bill/AB46/2025) | 62 | victims and custody; victims and firearms | Diversion. |
 | [AB 464](https://legiscan.com/CA/bill/AB464/2025) | 62 | victims and custody | Sexual assault in prison. |
 | [AB 528](https://legiscan.com/CA/bill/AB528/2025) | 62 | victims and custody | Criminal procedure: child pornography. |
 | [AB 63](https://legiscan.com/CA/bill/AB63/2025) | 62 | victims and custody | Loitering with intent to commit prostitution. |
 | [AB 991](https://legiscan.com/CA/bill/AB991/2025) | 62 | intimate partner / dating / family violence; victims and firearms | Sentencing: dismissal of enhancements. |
-| [SB 1264](https://legiscan.com/CA/bill/SB1264/2025) | 62 | interpreters for victims | Probate: notice of death for child support obligations. |
 | [SB 1446](https://legiscan.com/CA/bill/SB1446/2025) | 62 | victims and custody | Incarcerated persons: release and parole. |
 | [SB 396](https://legiscan.com/CA/bill/SB396/2025) | 62 | protective and restraining orders; victims and custody | Corrections: supervision. |
 | [SB 423](https://legiscan.com/CA/bill/SB423/2025) | 62 | victims and custody; victims and housing | California Public Records Act: private detention facilities. |
@@ -222,13 +223,11 @@ LegiScan is a second keyword system, not a gold standard. Read the "LegiScan onl
 | [SB 552](https://legiscan.com/CA/bill/SB552/2025) | 62 | victims and custody | Juveniles: wards: case plans. |
 | [SB 733](https://legiscan.com/CA/bill/SB733/2025) | 62 | survivors; victims and custody | Sexual assault forensic evidence: testing. |
 | [SB 734](https://legiscan.com/CA/bill/SB734/2025) | 62 | protective and restraining orders; victims and custody | Criminal procedure: discrimination. |
-| [AB 1647](https://legiscan.com/CA/bill/AB1647/2025) | 61 | victims and firearms | Juveniles: transfer to criminal court: criminal procedure. |
 | [AB 1681](https://legiscan.com/CA/bill/AB1681/2025) | 61 | victims and custody | Victim’s and witness’ rights. |
 | [AB 1763](https://legiscan.com/CA/bill/AB1763/2025) | 61 | victims and custody | Pupil attendance: excused absences: religious observance. |
 | [AB 1825](https://legiscan.com/CA/bill/AB1825/2025) | 61 | victims and custody; victims and firearms | Health care: state hospitals. |
 | [AB 184](https://legiscan.com/CA/bill/AB184/2025) | 61 | victims and custody; victims and housing | State government. |
 | [AB 1884](https://legiscan.com/CA/bill/AB1884/2025) | 61 | protective and restraining orders; victims and custody; victims and firearms | Interscholastic athletics: drug testing: suspensions: nicotine use. |
-| [AB 1968](https://legiscan.com/CA/bill/AB1968/2025) | 61 | victims and firearms | Juveniles: transfer to court of criminal jurisdiction: offense. |
 | [AB 2104](https://legiscan.com/CA/bill/AB2104/2025) | 61 | victims and custody | Sexually violent predators. |
 | [AB 2232](https://legiscan.com/CA/bill/AB2232/2025) | 61 | victims and custody | Parole advancement hearings: reporting. |
 | [AB 2251](https://legiscan.com/CA/bill/AB2251/2025) | 61 | interpreters for victims | Student financial aid: Cal Grant Program: cost of attendance. |
@@ -238,36 +237,38 @@ LegiScan is a second keyword system, not a gold standard. Read the "LegiScan onl
 | [AB 637](https://legiscan.com/CA/bill/AB637/2025) | 61 | interpreters for victims | False or misleading commercial disaster communication. |
 | [SB 1143](https://legiscan.com/CA/bill/SB1143/2025) | 61 | protective and restraining orders; victims and custody | Children’s advocacy centers: recordings. |
 | [SB 1157](https://legiscan.com/CA/bill/SB1157/2025) | 61 | victims and custody | Juveniles: secure youth treatment facilities: less restrictive programs. |
+| [SB 1264](https://legiscan.com/CA/bill/SB1264/2025) | 61 | interpreters for victims | Probate: notice of death for child support obligations. |
 | [SB 1266](https://legiscan.com/CA/bill/SB1266/2025) | 61 | interpreters for victims | Crimes: theft. |
 | [SB 1401](https://legiscan.com/CA/bill/SB1401/2025) | 61 | victims and custody | Criminal procedure: competence to stand trial. |
 | [SB 554](https://legiscan.com/CA/bill/SB554/2025) | 61 | U and T visas, VAWA; interpreters for victims; victims and custody | Law enforcement: immigration enforcement. |
 | [SB 574](https://legiscan.com/CA/bill/SB574/2025) | 61 | victims and custody | Attorneys, arbitrators, judicial officers, and alternative resolution providers. |
-| [SB 758](https://legiscan.com/CA/bill/SB758/2025) | 61 | interpreters for victims | Public health: nitrous oxide. |
 | [AB 126](https://legiscan.com/CA/bill/AB126/2025) | 60 | domestic violence | Education finance: education omnibus trailer bill. |
 | [AB 1958](https://legiscan.com/CA/bill/AB1958/2025) | 60 | interpreters for victims; protective and restraining orders | Criminal procedure: discrimination. |
 | [AB 2040](https://legiscan.com/CA/bill/AB2040/2025) | 60 | victims and firearms | Juveniles: transfer to court of criminal jurisdiction. |
+| [AB 233](https://legiscan.com/CA/bill/AB233/2027) | 60 | victims and firearms | Juveniles: transfer to court of criminal jurisdiction. |
 | [AB 2570](https://legiscan.com/CA/bill/AB2570/2025) | 60 | victims and custody | Elderly Parole Program. |
 | [AB 284](https://legiscan.com/CA/bill/AB284/2025) | 60 | victims and custody | Law enforcement: Racial and Identity Profiling Advisory Board (RIPA). |
 | [AB 433](https://legiscan.com/CA/bill/AB433/2025) | 60 | victims and custody; victims and firearms | Mental health diversion. |
 | [SB 260](https://legiscan.com/CA/bill/SB260/2025) | 60 | victims and custody; victims and housing | Unmanned aircraft. |
 | [SB 48](https://legiscan.com/CA/bill/SB48/2025) | 60 | U and T visas, VAWA; interpreters for victims; victims and custody | Educational equity: discrimination prevention coordinators. |
+| [SB 758](https://legiscan.com/CA/bill/SB758/2025) | 60 | interpreters for victims | Public health: nitrous oxide. |
 | [SB 81](https://legiscan.com/CA/bill/SB81/2025) | 60 | intimate partner / dating / family violence; victims and custody | Health and care facilities: information sharing. |
 | [SB 98](https://legiscan.com/CA/bill/SB98/2025) | 60 | interpreters for victims; victims and custody | Elementary, secondary, and postsecondary education: immigration enforcement: notification. |
 | [AB 1396](https://legiscan.com/CA/bill/AB1396/2025) | 59 | victims and custody | Crimes: sexual assault. |
 | [AB 2073](https://legiscan.com/CA/bill/AB2073/2025) | 59 | victims and custody | Child protection: safe surrender. |
 | [AB 791](https://legiscan.com/CA/bill/AB791/2025) | 59 | interpreters for victims | Student financial aid: Cal Grant Program: cost of attendance. |
 | [SB 1027](https://legiscan.com/CA/bill/SB1027/2025) | 59 | interpreters for victims; survivors | California Street Prostitution Issues and Options Task Force. |
-| [SB 1445](https://legiscan.com/CA/bill/SB1445/2025) | 59 | interpreters for victims | Healing arts. |
 | [SB 172](https://legiscan.com/CA/bill/SB172/2025) | 59 | interpreters for victims; victims and housing | State government. |
-| [SB 184](https://legiscan.com/CA/bill/SB184/2025) | 59 | victims and custody; victims and housing | State government. |
-| [SB 728](https://legiscan.com/CA/bill/SB728/2025) | 59 | interpreters for victims; victims and housing | California Consumer Financial Protection Law: commercial financing. |
 | [AB 1782](https://legiscan.com/CA/bill/AB1782/2025) | 58 | victims and firearms | Incarcerated persons: mental health evaluations. |
-| [AB 2017](https://legiscan.com/CA/bill/AB2017/2025) | 58 | interpreters for victims; victims and custody | State holidays: Eid. |
 | [AB 2450](https://legiscan.com/CA/bill/AB2450/2025) | 58 | intimate partner / dating / family violence; victims and firearms | Sentencing: dismissal of enhancements. |
 | [AB 302](https://legiscan.com/CA/bill/AB302/2025) | 58 | victims and custody | Pupil and parental communication: extracurricular activities: addictive feeds. |
 | [AB 324](https://legiscan.com/CA/bill/AB324/2025) | 58 | U and T visas, VAWA; interpreters for victims; victims and custody | California Values Act: exception. |
 | [AB 421](https://legiscan.com/CA/bill/AB421/2025) | 58 | U and T visas, VAWA; interpreters for victims; victims and custody | Immigration enforcement: prohibitions on access, sharing information, and law enforcement collaboration. |
+| [SB 1445](https://legiscan.com/CA/bill/SB1445/2025) | 58 | interpreters for victims | Healing arts. |
+| [SB 184](https://legiscan.com/CA/bill/SB184/2025) | 58 | victims and custody; victims and housing | State government. |
+| [SB 728](https://legiscan.com/CA/bill/SB728/2025) | 58 | interpreters for victims; victims and housing | California Consumer Financial Protection Law: commercial financing. |
 | [AB 172](https://legiscan.com/CA/bill/AB172/2025) | 57 | interpreters for victims; victims and housing | State government. |
+| [AB 2017](https://legiscan.com/CA/bill/AB2017/2025) | 57 | interpreters for victims; victims and custody | State holidays: Eid. |
 | [AB 32](https://legiscan.com/CA/bill/AB32/2025) | 57 | victims and custody | Tribal judges. |
 | [SB 126](https://legiscan.com/CA/bill/SB126/2025) | 57 | domestic violence | Education finance: education omnibus trailer bill. |
 | [SB 20](https://legiscan.com/CA/bill/SB20/2027) | 57 | victims and custody | Sex Offender Registration Act. |
@@ -275,7 +276,6 @@ LegiScan is a second keyword system, not a gold standard. Read the "LegiScan onl
 | [AB 1192](https://legiscan.com/CA/bill/AB1192/2025) | 55 | victims and custody | Child abuse or neglect: reporting. |
 | [AB 1297](https://legiscan.com/CA/bill/AB1297/2025) | 55 | protective and restraining orders | Automatic temporary restraining orders. |
 | [AB 1979](https://legiscan.com/CA/bill/AB1979/2025) | 55 | intimate partner / dating / family violence; protective and restraining orders | Health care services: artificial intelligence. |
-| [AB 686](https://legiscan.com/CA/bill/AB686/2025) | 55 | protective and restraining orders | Elections: deceptive audio or visual media. |
 | [SB 1142](https://legiscan.com/CA/bill/SB1142/2025) | 55 | protective and restraining orders | Digital Dignity Act. |
 | [SB 416](https://legiscan.com/CA/bill/SB416/2025) | 55 | interpreters for victims | Student financial aid: Cal Grants: qualifying institutions: financial aid offer letter template. |
 | [SB 683](https://legiscan.com/CA/bill/SB683/2025) | 55 | protective and restraining orders | Privacy: use of a person’s name, voice, signature, photograph, or likeness: injunctive relief. |
@@ -284,6 +284,7 @@ LegiScan is a second keyword system, not a gold standard. Read the "LegiScan onl
 | [AB 2682](https://legiscan.com/CA/bill/AB2682/2025) | 54 | protective and restraining orders | Transportation network company drivers: labor relations: appeals. |
 | [AB 489](https://legiscan.com/CA/bill/AB489/2025) | 54 | protective and restraining orders | Health care professions: deceptive terms or letters: artificial intelligence. |
 | [AB 672](https://legiscan.com/CA/bill/AB672/2025) | 54 | protective and restraining orders | Real property tax: welfare exemption: community land trusts. |
+| [AB 686](https://legiscan.com/CA/bill/AB686/2025) | 54 | protective and restraining orders | Elections: deceptive audio or visual media. |
 | [AB 708](https://legiscan.com/CA/bill/AB708/2025) | 54 | protective and restraining orders | California Youth Football Act: safety equipment. |
 | [SB 1166](https://legiscan.com/CA/bill/SB1166/2025) | 54 | protective and restraining orders | Alameda-Contra Costa Transit District: employee relations. |
 | [AB 1355](https://legiscan.com/CA/bill/AB1355/2025) | 53 | protective and restraining orders | Location privacy. |
@@ -295,26 +296,26 @@ LegiScan is a second keyword system, not a gold standard. Read the "LegiScan onl
 | [AB 1957](https://legiscan.com/CA/bill/AB1957/2025) | 52 | protective and restraining orders | Mortgages: foreclosure. |
 | [AB 67](https://legiscan.com/CA/bill/AB67/2025) | 52 | protective and restraining orders | Attorney General: Reproductive Privacy Act: enforcement. |
 | [AB 1689](https://legiscan.com/CA/bill/AB1689/2025) | 51 | protective and restraining orders | Juvenile courts: temporary probate guardianship. |
-| [SB 135](https://legiscan.com/CA/bill/SB135/2025) | 51 | interpreters for victims; victims and housing | Higher education budget trailer bill. |
-| [AB 1594](https://legiscan.com/CA/bill/AB1594/2025) | 50 | protective and restraining orders; victims and housing | Surplus nonresidential property: sales by the Department of Transportation: net equity. |
+| [AB 1766](https://legiscan.com/CA/bill/AB1766/2025) | 50 | survivors | Health curriculum framework: human trafficking and online safety. |
 | [AB 2042](https://legiscan.com/CA/bill/AB2042/2025) | 50 | victims and housing | Civil actions: setting aside default or default judgment. |
 | [AB 2344](https://legiscan.com/CA/bill/AB2344/2025) | 50 | protective and restraining orders; victims and firearms | Animal abuse: forfeiture. |
 | [SB 11](https://legiscan.com/CA/bill/SB11/2025) | 50 | protective and restraining orders | Artificial intelligence technology. |
 | [SB 123](https://legiscan.com/CA/bill/SB123/2025) | 50 | interpreters for victims; victims and custody; victims and housing | Higher education budget trailer bill. |
+| [SB 135](https://legiscan.com/CA/bill/SB135/2025) | 50 | interpreters for victims; victims and housing | Higher education budget trailer bill. |
 | [SB 447](https://legiscan.com/CA/bill/SB447/2025) | 50 | survivors | Workers’ compensation: death benefits. |
 | [SB 711](https://legiscan.com/CA/bill/SB711/2025) | 50 | interpreters for victims; victims and custody; victims and housing | Taxation: federal conformity. |
 | [AB 1146](https://legiscan.com/CA/bill/AB1146/2025) | 49 | protective and restraining orders | Water infrastructure: dams and reservoirs: water release: false pretenses. |
 | [AB 1261](https://legiscan.com/CA/bill/AB1261/2025) | 49 | U and T visas, VAWA | Immigration: immigrant youth: access to legal counsel. |
 | [AB 1317](https://legiscan.com/CA/bill/AB1317/2025) | 49 | protective and restraining orders | Asset forfeiture: human trafficking. |
 | [AB 1325](https://legiscan.com/CA/bill/AB1325/2025) | 49 | protective and restraining orders | Lubricants and waste oil: producer responsibility. |
-| [AB 135](https://legiscan.com/CA/bill/AB135/2025) | 49 | interpreters for victims; victims and housing | Higher education budget trailer bill. |
-| [AB 1766](https://legiscan.com/CA/bill/AB1766/2025) | 49 | survivors | Health curriculum framework: human trafficking and online safety. |
+| [AB 1594](https://legiscan.com/CA/bill/AB1594/2025) | 49 | protective and restraining orders; victims and housing | Surplus nonresidential property: sales by the Department of Transportation: net equity. |
 | [AB 2217](https://legiscan.com/CA/bill/AB2217/2025) | 49 | protective and restraining orders | Criminal procedure: alternatives to arrest. |
 | [AB 2416](https://legiscan.com/CA/bill/AB2416/2025) | 49 | protective and restraining orders | Privacy: use of a person’s name, voice, signature, photograph, or likeness. |
 | [AB 283](https://legiscan.com/CA/bill/AB283/2025) | 49 | protective and restraining orders | In-Home Supportive Services Employer-Employee Relations Act. |
 | [AB 603](https://legiscan.com/CA/bill/AB603/2025) | 49 | protective and restraining orders | Asset forfeiture: human trafficking. |
 | [SB 254](https://legiscan.com/CA/bill/SB254/2025) | 49 | interpreters for victims; victims and custody; victims and housing | Energy. |
 | [SB 510](https://legiscan.com/CA/bill/SB510/2025) | 49 | survivors | Pupil instruction: treatment of African Americans. |
+| [AB 135](https://legiscan.com/CA/bill/AB135/2025) | 48 | interpreters for victims; victims and housing | Higher education budget trailer bill. |
 | [AB 268](https://legiscan.com/CA/bill/AB268/2025) | 48 | survivors | State holidays: Diwali. |
 | [SB 501](https://legiscan.com/CA/bill/SB501/2025) | 48 | protective and restraining orders | Responsible Battery Recycling Act of 2022: covered batteries. |
 | [SB 600](https://legiscan.com/CA/bill/SB600/2025) | 48 | protective and restraining orders | Public Employment Relations Board: powers and duties. |
